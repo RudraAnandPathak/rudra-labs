@@ -1,0 +1,3 @@
+[submodule "predictai"]
+	path = predictai
+	url = https://github.com/RudraAnandPathak/PredictAI_Production.git
