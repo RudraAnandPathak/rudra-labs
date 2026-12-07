@@ -1,0 +1,25 @@
+name: Deploy synbiox
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'synbiox/**'
+      - '.github/workflows/deploy-synbiox.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-synbiox
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    permissions:
+      contents: read
+      deployments: write
+    uses: ./.github/workflows/_deploy.yml
+    with:
+      folder: synbiox
+      project: synbiox
+      out_dir: out
+    secrets: inherit

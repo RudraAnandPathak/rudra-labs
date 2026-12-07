@@ -1,0 +1,25 @@
+name: Deploy tenderlens
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tenderlens/**'
+      - '.github/workflows/deploy-tenderlens.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-tenderlens
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    permissions:
+      contents: read
+      deployments: write
+    uses: ./.github/workflows/_deploy.yml
+    with:
+      folder: tenderlens
+      project: tenderlens
+      out_dir: out
+    secrets: inherit

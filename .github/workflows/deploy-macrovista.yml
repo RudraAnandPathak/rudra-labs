@@ -1,0 +1,25 @@
+name: Deploy macrovista
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'macrovista/**'
+      - '.github/workflows/deploy-macrovista.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-macrovista
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    permissions:
+      contents: read
+      deployments: write
+    uses: ./.github/workflows/_deploy.yml
+    with:
+      folder: macrovista
+      project: macrovista
+      out_dir: dist
+    secrets: inherit

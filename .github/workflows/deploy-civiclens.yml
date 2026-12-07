@@ -1,0 +1,26 @@
+name: Deploy civiclens
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'civiclens/**'
+      - '.github/workflows/deploy-civiclens.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-civiclens
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    permissions:
+      contents: read
+      deployments: write
+    uses: ./.github/workflows/_deploy.yml
+    with:
+      folder: civiclens
+      project: civic-lens
+      out_dir: .
+      static: true
+    secrets: inherit

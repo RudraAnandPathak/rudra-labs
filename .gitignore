@@ -12,3 +12,4 @@ playwright-report/
 .dev.vars
 *.log
 .DS_Store
+out/

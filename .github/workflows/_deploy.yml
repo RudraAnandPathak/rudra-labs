@@ -1,0 +1,93 @@
+# Shared deploy job. Each deploy-<project>.yml calls this with its folder,
+# its Cloudflare Pages project name and its build output folder.
+name: deploy (shared)
+
+on:
+  workflow_call:
+    inputs:
+      folder:
+        description: Project folder in this repo
+        required: true
+        type: string
+      project:
+        description: Cloudflare Pages project name
+        required: true
+        type: string
+      out_dir:
+        description: Folder to upload, relative to the project folder
+        required: true
+        type: string
+      static:
+        description: true = no npm build; upload the folder as it is
+        required: false
+        type: boolean
+        default: false
+      remove_before_deploy:
+        description: Space-separated files to leave out of a static upload
+        required: false
+        type: string
+        default: ""
+    secrets:
+      CLOUDFLARE_API_TOKEN:
+        required: true
+      CLOUDFLARE_ACCOUNT_ID:
+        required: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      deployments: write
+    defaults:
+      run:
+        working-directory: ${{ inputs.folder }}
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Set up Node
+        if: ${{ !inputs.static }}
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: ${{ inputs.folder }}/package-lock.json
+
+      - name: Install dependencies
+        if: ${{ !inputs.static }}
+        run: npm ci
+
+      - name: Build
+        if: ${{ !inputs.static }}
+        run: npm run build
+
+      - name: Leave out non-site files
+        if: ${{ inputs.static && inputs.remove_before_deploy != '' }}
+        run: rm -f ${{ inputs.remove_before_deploy }}
+
+      # Deploy to whatever Cloudflare calls this project's production branch,
+      # so the live site updates rather than a preview.
+      - name: Find the production branch
+        id: prod
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          branch=$(curl -fsS -H "Authorization: Bearer $CF_TOKEN" \
+            "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT/pages/projects/${{ inputs.project }}" \
+            | jq -r '.result.production_branch')
+          if [ -z "$branch" ] || [ "$branch" = "null" ]; then
+            echo "Could not read the production branch for ${{ inputs.project }}" >&2
+            exit 1
+          fi
+          echo "Production branch: $branch"
+          echo "branch=$branch" >> "$GITHUB_OUTPUT"
+
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: ${{ inputs.folder }}
+          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
+          command: pages deploy ${{ inputs.out_dir }} --project-name=${{ inputs.project }} --branch=${{ steps.prod.outputs.branch }} --commit-dirty=true

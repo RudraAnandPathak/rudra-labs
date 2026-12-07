@@ -1,0 +1,25 @@
+name: Deploy eduroute
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'eduroute/**'
+      - '.github/workflows/deploy-eduroute.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-eduroute
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    permissions:
+      contents: read
+      deployments: write
+    uses: ./.github/workflows/_deploy.yml
+    with:
+      folder: eduroute
+      project: eduroute
+      out_dir: dist
+    secrets: inherit

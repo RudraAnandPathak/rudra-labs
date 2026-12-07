@@ -1,0 +1,25 @@
+name: Deploy terrapulse
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'terrapulse/**'
+      - '.github/workflows/deploy-terrapulse.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-terrapulse
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    permissions:
+      contents: read
+      deployments: write
+    uses: ./.github/workflows/_deploy.yml
+    with:
+      folder: terrapulse
+      project: terrapulse
+      out_dir: dist
+    secrets: inherit

@@ -1,0 +1,25 @@
+name: Deploy circuitforge
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'circuitforge/**'
+      - '.github/workflows/deploy-circuitforge.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-circuitforge
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    permissions:
+      contents: read
+      deployments: write
+    uses: ./.github/workflows/_deploy.yml
+    with:
+      folder: circuitforge
+      project: circuitforge
+      out_dir: dist
+    secrets: inherit

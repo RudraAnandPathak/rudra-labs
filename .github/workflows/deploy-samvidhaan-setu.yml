@@ -1,0 +1,25 @@
+name: Deploy samvidhaan-setu
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'samvidhaan-setu/**'
+      - '.github/workflows/deploy-samvidhaan-setu.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-samvidhaan-setu
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    permissions:
+      contents: read
+      deployments: write
+    uses: ./.github/workflows/_deploy.yml
+    with:
+      folder: samvidhaan-setu
+      project: samvidhaan-setu
+      out_dir: dist
+    secrets: inherit

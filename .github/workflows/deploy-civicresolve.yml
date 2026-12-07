@@ -1,0 +1,25 @@
+name: Deploy civicresolve
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'civicresolve/**'
+      - '.github/workflows/deploy-civicresolve.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-civicresolve
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    permissions:
+      contents: read
+      deployments: write
+    uses: ./.github/workflows/_deploy.yml
+    with:
+      folder: civicresolve
+      project: civicresolve
+      out_dir: out
+    secrets: inherit

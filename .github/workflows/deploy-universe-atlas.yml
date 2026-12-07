@@ -1,0 +1,25 @@
+name: Deploy universe-atlas
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'universe-atlas/**'
+      - '.github/workflows/deploy-universe-atlas.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-universe-atlas
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    permissions:
+      contents: read
+      deployments: write
+    uses: ./.github/workflows/_deploy.yml
+    with:
+      folder: universe-atlas
+      project: universe-atlas
+      out_dir: dist
+    secrets: inherit

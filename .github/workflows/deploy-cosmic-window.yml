@@ -1,0 +1,27 @@
+name: Deploy cosmic-window
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'cosmic-window/**'
+      - '.github/workflows/deploy-cosmic-window.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-cosmic-window
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    permissions:
+      contents: read
+      deployments: write
+    uses: ./.github/workflows/_deploy.yml
+    with:
+      folder: cosmic-window
+      project: cosmicwindow1
+      out_dir: .
+      static: true
+      remove_before_deploy: "README.md package-lock.json"
+    secrets: inherit

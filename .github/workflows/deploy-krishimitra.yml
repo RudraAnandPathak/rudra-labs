@@ -1,0 +1,25 @@
+name: Deploy krishimitra
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'krishimitra/**'
+      - '.github/workflows/deploy-krishimitra.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-krishimitra
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    permissions:
+      contents: read
+      deployments: write
+    uses: ./.github/workflows/_deploy.yml
+    with:
+      folder: krishimitra
+      project: krishimitra
+      out_dir: out
+    secrets: inherit

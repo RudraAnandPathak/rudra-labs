@@ -1,0 +1,25 @@
+name: Deploy chronoverse
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'chronoverse/**'
+      - '.github/workflows/deploy-chronoverse.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-chronoverse
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    permissions:
+      contents: read
+      deployments: write
+    uses: ./.github/workflows/_deploy.yml
+    with:
+      folder: chronoverse
+      project: chronoverse
+      out_dir: dist
+    secrets: inherit

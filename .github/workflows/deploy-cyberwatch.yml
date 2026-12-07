@@ -1,0 +1,25 @@
+name: Deploy cyberwatch
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'cyberwatch/**'
+      - '.github/workflows/deploy-cyberwatch.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-cyberwatch
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    permissions:
+      contents: read
+      deployments: write
+    uses: ./.github/workflows/_deploy.yml
+    with:
+      folder: cyberwatch
+      project: cyberwatch
+      out_dir: dist
+    secrets: inherit

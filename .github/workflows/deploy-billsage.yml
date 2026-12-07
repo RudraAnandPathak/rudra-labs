@@ -1,0 +1,25 @@
+name: Deploy billsage
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'billsage/**'
+      - '.github/workflows/deploy-billsage.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-billsage
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    permissions:
+      contents: read
+      deployments: write
+    uses: ./.github/workflows/_deploy.yml
+    with:
+      folder: billsage
+      project: billsage
+      out_dir: out
+    secrets: inherit

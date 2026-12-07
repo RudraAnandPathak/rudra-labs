@@ -1,0 +1,25 @@
+name: Deploy neuroscope
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'neuroscope/**'
+      - '.github/workflows/deploy-neuroscope.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-neuroscope
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    permissions:
+      contents: read
+      deployments: write
+    uses: ./.github/workflows/_deploy.yml
+    with:
+      folder: neuroscope
+      project: neuroscope
+      out_dir: dist
+    secrets: inherit

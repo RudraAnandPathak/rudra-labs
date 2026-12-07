@@ -1,0 +1,25 @@
+name: Deploy orbitwatch
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'orbitwatch/**'
+      - '.github/workflows/deploy-orbitwatch.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-orbitwatch
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    permissions:
+      contents: read
+      deployments: write
+    uses: ./.github/workflows/_deploy.yml
+    with:
+      folder: orbitwatch
+      project: orbitwatch
+      out_dir: dist
+    secrets: inherit
