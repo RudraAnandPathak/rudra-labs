@@ -1,0 +1,3572 @@
+[
+  {
+    "id": "egypt-unification",
+    "title": "Unification of Upper and Lower Egypt",
+    "category": "Political",
+    "region": "Africa",
+    "date": {
+      "start": -3100,
+      "approx": true
+    },
+    "location": "Nile valley, Egypt",
+    "coords": [
+      31.25,
+      29.85
+    ],
+    "summary": "The traditional beginning of dynastic Egypt, when Upper and Lower Egypt came under a single ruler, symbolised on the Narmer Palette.",
+    "background": "Predynastic communities along the Nile developed regional centres such as Hierakonpolis, Naqada and Abydos.",
+    "causes": [
+      "Competition between regional elites",
+      "Growing agricultural surplus and trade"
+    ],
+    "developments": [
+      "Kings of the 'Dynasty 0' and 1st Dynasty consolidated rule",
+      "Early hieroglyphic writing appears on royal objects"
+    ],
+    "participants": [
+      "Narmer (traditionally identified with Menes)"
+    ],
+    "consequences": [
+      "Emergence of a centralised kingship",
+      "Foundation of Memphis as an administrative centre"
+    ],
+    "significance": "Marks the start of a state that lasted, with interruptions, for three thousand years.",
+    "interpretations": [
+      {
+        "topic": "A single event or a process?",
+        "views": [
+          "Tradition credits one king (Menes).",
+          "Archaeologists see a gradual process over several generations."
+        ]
+      }
+    ],
+    "civs": [
+      "egypt"
+    ],
+    "sources": [
+      "wp:Narmer_Palette",
+      "brit:Menes",
+      "src:shaw-2000"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "hammurabi-code",
+    "title": "Code of Hammurabi",
+    "category": "Political",
+    "region": "Middle East",
+    "date": {
+      "start": -1754,
+      "approx": true,
+      "debated": "Middle chronology; within Hammurabi's reign (c. 1792–1750 BCE)."
+    },
+    "location": "Babylon, Mesopotamia",
+    "coords": [
+      44.42,
+      32.54
+    ],
+    "summary": "A collection of 282 laws inscribed on a basalt stele, presenting Hammurabi as a just king; one of the best-preserved ancient legal texts.",
+    "background": "Earlier Mesopotamian law collections existed (e.g. Ur-Nammu, Lipit-Ishtar).",
+    "causes": [
+      "Legitimation of Hammurabi's rule after unifying Mesopotamia"
+    ],
+    "developments": [
+      "Laws on trade, property, family, labour and penalties, often graded by social status"
+    ],
+    "participants": [
+      "Hammurabi"
+    ],
+    "consequences": [
+      "Copies were made for centuries in scribal schools"
+    ],
+    "significance": "A key source for social and legal history of the ancient Near East.",
+    "interpretations": [
+      {
+        "topic": "Was it applied law?",
+        "views": [
+          "Some scholars see it as a statutory code.",
+          "Many argue it was a royal display of justice, rarely cited in actual court records."
+        ]
+      }
+    ],
+    "people": [
+      "hammurabi"
+    ],
+    "civs": [
+      "babylon"
+    ],
+    "sources": [
+      "wp:Code_of_Hammurabi",
+      "src:louvre-hammurabi",
+      "brit:Code of Hammurabi"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "marathon",
+    "title": "Battle of Marathon",
+    "category": "War",
+    "region": "Europe",
+    "date": {
+      "start": -490,
+      "debated": "Month and day uncertain; often placed in August or September 490 BCE."
+    },
+    "location": "Marathon, Attica, Greece",
+    "coords": [
+      23.97,
+      38.15
+    ],
+    "summary": "Athenian and Plataean forces defeated a Persian expedition sent by Darius I during the first Persian invasion of Greece.",
+    "background": "Athens had supported the Ionian Revolt against Persian rule (499–493 BCE).",
+    "causes": [
+      "Persian retaliation for Athenian support of the Ionian Revolt",
+      "Persian expansion into the Aegean"
+    ],
+    "developments": [
+      "Persian landing at Marathon",
+      "Greek hoplite charge led by the strategoi including Miltiades"
+    ],
+    "participants": [
+      "Athens",
+      "Plataea",
+      "Achaemenid Empire"
+    ],
+    "consequences": [
+      "Persian withdrawal",
+      "Boost to Athenian confidence and democracy"
+    ],
+    "significance": "Remembered as a defining moment of Greek independence; the account comes mainly from Herodotus.",
+    "civs": [
+      "ancient-greece",
+      "achaemenid"
+    ],
+    "related": [
+      "peloponnesian-war"
+    ],
+    "sources": [
+      "wp:Battle_of_Marathon",
+      "src:herodotus",
+      "brit:Battle of Marathon"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "peloponnesian-war",
+    "title": "Peloponnesian War",
+    "category": "War",
+    "region": "Europe",
+    "date": {
+      "start": -431,
+      "end": -404
+    },
+    "location": "Greece and the Aegean",
+    "coords": [
+      22.5,
+      37.8
+    ],
+    "summary": "Long war between the Athenian empire and the Peloponnesian League led by Sparta, ending in Athens' defeat.",
+    "background": "After the Persian Wars, Athens turned the Delian League into an empire, alarming Sparta and its allies.",
+    "causes": [
+      "Fear of growing Athenian power (Thucydides' explanation)",
+      "Disputes over Corcyra, Potidaea and Megara"
+    ],
+    "developments": [
+      "Plague in Athens (430 BCE) killed Pericles",
+      "Sicilian Expedition disaster (415–413 BCE)",
+      "Persian funding of the Spartan fleet"
+    ],
+    "participants": [
+      "Athens and its allies",
+      "Sparta and the Peloponnesian League",
+      "Achaemenid Persia"
+    ],
+    "consequences": [
+      "Spartan hegemony",
+      "Temporary oligarchic rule in Athens (Thirty Tyrants)"
+    ],
+    "significance": "Thucydides' history of the war became a foundational text of political realism.",
+    "civs": [
+      "ancient-greece"
+    ],
+    "related": [
+      "marathon"
+    ],
+    "sources": [
+      "wp:Peloponnesian_War",
+      "src:thucydides",
+      "brit:Peloponnesian War"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "kalinga-war",
+    "title": "Kalinga War",
+    "category": "War",
+    "region": "South Asia",
+    "date": {
+      "start": -261,
+      "approx": true,
+      "debated": "Dated to about eight years after Ashoka's consecration, i.e. c. 262–261 BCE."
+    },
+    "location": "Kalinga (coastal Odisha)",
+    "coords": [
+      85.83,
+      20.25
+    ],
+    "summary": "Ashoka's conquest of Kalinga, which his Thirteenth Major Rock Edict describes as causing great loss of life and leading him to embrace dhamma.",
+    "background": "Kalinga was an independent region on the east coast controlling trade routes.",
+    "causes": [
+      "Mauryan expansion",
+      "Control of eastern trade routes"
+    ],
+    "developments": [
+      "Ashoka's own edict reports 150,000 deported and 100,000 killed — figures that may be rhetorical"
+    ],
+    "participants": [
+      "Ashoka",
+      "Mauryan Empire",
+      "Kalinga"
+    ],
+    "consequences": [
+      "Kalinga incorporated into the empire",
+      "Ashoka's turn to a policy of dhamma"
+    ],
+    "significance": "A rare case of an ancient ruler publicly expressing remorse for war.",
+    "interpretations": [
+      {
+        "topic": "Ashoka's 'conversion'",
+        "views": [
+          "Traditional accounts present a dramatic conversion to Buddhism after the war.",
+          "Historians note that Ashoka was already a lay Buddhist and that dhamma was also a political ideology for a diverse empire.",
+          "The edict was not inscribed in Kalinga itself, where separate edicts were issued."
+        ]
+      }
+    ],
+    "people": [
+      "ashoka"
+    ],
+    "civs": [
+      "maurya"
+    ],
+    "sources": [
+      "wp:Kalinga_War",
+      "src:ashoka-edicts",
+      "src:thapar-2002"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "qin-unification",
+    "title": "Qin unification of China",
+    "category": "Political",
+    "region": "East Asia",
+    "date": {
+      "start": -230,
+      "end": -221
+    },
+    "location": "China",
+    "coords": [
+      108.7,
+      34.33
+    ],
+    "summary": "The state of Qin conquered the six other Warring States between 230 and 221 BCE, and its king proclaimed himself the first emperor.",
+    "background": "Legalist reforms under Shang Yang had made Qin a highly centralised military state.",
+    "causes": [
+      "Qin's legalist administration and mobilisation",
+      "Exhaustion of rival states"
+    ],
+    "developments": [
+      "Conquest of Han (230 BCE) through Qi (221 BCE)",
+      "Standardisation of writing, currency and measures"
+    ],
+    "participants": [
+      "Qin Shi Huang",
+      "Li Si"
+    ],
+    "consequences": [
+      "Creation of the imperial system",
+      "Qin collapse in 206 BCE and rise of the Han"
+    ],
+    "significance": "Beginning of two thousand years of imperial China.",
+    "people": [
+      "qin-shi-huang"
+    ],
+    "civs": [
+      "qin",
+      "zhou"
+    ],
+    "sources": [
+      "wp:Qin's_wars_of_unification",
+      "src:sima-qian"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "caesar-assassination",
+    "title": "Assassination of Julius Caesar",
+    "category": "Political",
+    "region": "Europe",
+    "date": {
+      "start": -44,
+      "md": "03-15"
+    },
+    "location": "Theatre of Pompey, Rome",
+    "coords": [
+      12.47,
+      41.9
+    ],
+    "summary": "Caesar was stabbed by a group of senators led by Brutus and Cassius, who feared his permanent dictatorship.",
+    "background": "Caesar had been named dictator perpetuo in early 44 BCE.",
+    "causes": [
+      "Fear of monarchy",
+      "Resentment among senators of Caesar's dominance"
+    ],
+    "developments": [
+      "Civil war between the assassins and Caesar's supporters",
+      "Formation of the Second Triumvirate"
+    ],
+    "participants": [
+      "Julius Caesar",
+      "Marcus Junius Brutus",
+      "Gaius Cassius Longinus"
+    ],
+    "consequences": [
+      "End of the Republic and rise of Octavian (Augustus)"
+    ],
+    "significance": "Turning point between the Roman Republic and Empire.",
+    "people": [
+      "julius-caesar"
+    ],
+    "civs": [
+      "roman-republic"
+    ],
+    "related": [
+      "fall-western-rome"
+    ],
+    "sources": [
+      "wp:Assassination_of_Julius_Caesar",
+      "brit:Julius Caesar"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "fall-western-rome",
+    "title": "End of the Western Roman Empire",
+    "category": "Political",
+    "region": "Europe",
+    "date": {
+      "start": 476,
+      "debated": "476 is conventional; many historians see a long transformation from the 3rd to 6th centuries."
+    },
+    "location": "Ravenna, Italy",
+    "coords": [
+      12.2,
+      44.42
+    ],
+    "summary": "The Germanic commander Odoacer deposed the last Western emperor, Romulus Augustulus, and did not appoint a successor.",
+    "background": "Centuries of fiscal strain, civil wars, migrations and loss of provinces had weakened the Western Empire.",
+    "causes": [
+      "Military and fiscal pressures",
+      "Migrations and settlement of Gothic, Vandal and other groups",
+      "Political fragmentation"
+    ],
+    "developments": [
+      "Sack of Rome by the Visigoths (410) and Vandals (455)",
+      "Loss of North Africa to the Vandals (439)"
+    ],
+    "participants": [
+      "Odoacer",
+      "Romulus Augustulus"
+    ],
+    "consequences": [
+      "Successor kingdoms in Italy, Gaul and Spain",
+      "Eastern Roman Empire continued"
+    ],
+    "significance": "Conventional boundary between antiquity and the Middle Ages in Western Europe.",
+    "interpretations": [
+      {
+        "topic": "Fall or transformation?",
+        "views": [
+          "Decline-and-fall narratives emphasise collapse (e.g. Bryan Ward-Perkins).",
+          "Transformation narratives emphasise continuity (e.g. Peter Brown's 'Late Antiquity')."
+        ]
+      }
+    ],
+    "civs": [
+      "roman-empire",
+      "byzantine"
+    ],
+    "related": [
+      "caesar-assassination"
+    ],
+    "sources": [
+      "wp:Fall_of_the_Western_Roman_Empire",
+      "brit:ancient Rome",
+      "src:beard-spqr"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "talas",
+    "title": "Battle of Talas",
+    "category": "War",
+    "region": "Central Asia",
+    "date": {
+      "start": 751
+    },
+    "location": "Talas river, present-day Kazakhstan/Kyrgyzstan",
+    "coords": [
+      72.0,
+      42.5
+    ],
+    "summary": "Abbasid and Tang forces fought in Central Asia; the Tang defeat limited Chinese expansion westward.",
+    "background": "Tang China and the Abbasid Caliphate competed for influence over Central Asian city-states.",
+    "causes": [
+      "Rivalry over Central Asian trade cities"
+    ],
+    "developments": [
+      "Defection of Karluk troops from the Tang side"
+    ],
+    "participants": [
+      "Abbasid Caliphate",
+      "Tang dynasty"
+    ],
+    "consequences": [
+      "Abbasid influence in Central Asia consolidated",
+      "Tang withdrew after the An Lushan rebellion began in 755"
+    ],
+    "significance": "Often linked to the spread of paper-making westward, though this story is debated.",
+    "interpretations": [
+      {
+        "topic": "Paper-making transfer",
+        "views": [
+          "Traditionally, Chinese prisoners taught paper-making in Samarkand.",
+          "Some historians argue paper was already known in Central Asia before 751."
+        ]
+      }
+    ],
+    "civs": [
+      "tang",
+      "abbasid"
+    ],
+    "sources": [
+      "wp:Battle_of_Talas",
+      "brit:Battle of Talas"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "baghdad-founded",
+    "title": "Founding of Baghdad",
+    "category": "Cultural",
+    "region": "Middle East",
+    "date": {
+      "start": 762
+    },
+    "location": "Baghdad, Iraq",
+    "coords": [
+      44.36,
+      33.31
+    ],
+    "summary": "Caliph al-Mansur founded Baghdad as the round city capital of the Abbasid Caliphate; it became a centre of translation and science.",
+    "background": "The Abbasids had overthrown the Umayyads in 750.",
+    "causes": [
+      "Need for a new capital near the empire's Persian heartland and trade routes"
+    ],
+    "developments": [
+      "Translation of Greek, Persian and Indian works into Arabic",
+      "Scholarly institutions later known as the House of Wisdom (Bayt al-Hikma)"
+    ],
+    "participants": [
+      "al-Mansur",
+      "Harun al-Rashid",
+      "al-Ma'mun"
+    ],
+    "consequences": [
+      "Baghdad became one of the largest cities in the world"
+    ],
+    "significance": "Symbol of the Islamic Golden Age of learning.",
+    "interpretations": [
+      {
+        "topic": "The House of Wisdom",
+        "views": [
+          "Popularly described as a great academy.",
+          "Some historians argue it was mainly a palace library and translation bureau."
+        ]
+      }
+    ],
+    "people": [
+      "al-khwarizmi"
+    ],
+    "civs": [
+      "abbasid"
+    ],
+    "sources": [
+      "wp:Baghdad",
+      "wp:House_of_Wisdom",
+      "brit:Baghdad"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "magna-carta",
+    "title": "Magna Carta",
+    "category": "Constitutional",
+    "region": "Europe",
+    "date": {
+      "start": 1215,
+      "md": "06-15",
+      "debated": "15 June 1215 is the date given in the charter; it was reissued in 1216, 1217 and 1225."
+    },
+    "location": "Runnymede, England",
+    "coords": [
+      -0.56,
+      51.44
+    ],
+    "summary": "A charter agreed by King John with rebel barons, setting limits on royal power; annulled by the Pope within weeks but reissued and later revered as a symbol of the rule of law.",
+    "background": "King John faced military defeat in France, high taxation and baronial rebellion.",
+    "causes": [
+      "Baronial opposition to arbitrary taxation and justice"
+    ],
+    "developments": [
+      "Clauses on lawful judgement and limits on feudal dues",
+      "Annulled by Pope Innocent III in August 1215"
+    ],
+    "participants": [
+      "King John",
+      "English barons",
+      "Archbishop Stephen Langton"
+    ],
+    "consequences": [
+      "Civil war (First Barons' War)",
+      "Reissues became part of English law"
+    ],
+    "significance": "Later invoked in constitutional struggles in England, the American colonies and beyond.",
+    "civs": [],
+    "sources": [
+      "wp:Magna_Carta",
+      "src:british-library",
+      "brit:Magna Carta"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "panipat-1526",
+    "title": "First Battle of Panipat",
+    "category": "War",
+    "region": "South Asia",
+    "featured": true,
+    "date": {
+      "start": 1526,
+      "md": "04-21"
+    },
+    "location": "Panipat, Haryana",
+    "coords": [
+      76.97,
+      29.39
+    ],
+    "summary": "Babur defeated Sultan Ibrahim Lodi of Delhi, ending the Delhi Sultanate and founding the Mughal Empire.",
+    "background": "Babur, a Timurid prince who had lost his Central Asian homeland, ruled Kabul and raided the Punjab.",
+    "causes": [
+      "Babur's ambitions in Hindustan",
+      "Divisions within the Lodi nobility, some of whom invited Babur"
+    ],
+    "developments": [
+      "Use of field artillery and matchlocks behind a barrier of carts",
+      "Flanking cavalry tactics (tulughma)"
+    ],
+    "participants": [
+      "Babur",
+      "Ibrahim Lodi"
+    ],
+    "consequences": [
+      "Ibrahim Lodi killed",
+      "Mughal rule established at Delhi and Agra",
+      "Further battles at Khanwa (1527) against Rana Sanga"
+    ],
+    "significance": "Beginning of the Mughal Empire.",
+    "civs": [
+      "mughal",
+      "delhi-sultanate"
+    ],
+    "india": [
+      "dynasties"
+    ],
+    "related": [
+      "panipat-1761"
+    ],
+    "sources": [
+      "wp:First_Battle_of_Panipat",
+      "src:baburnama",
+      "brit:Battles of Panipat"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "talikota",
+    "title": "Battle of Talikota (Rakkasa-Tangadi)",
+    "category": "War",
+    "region": "South Asia",
+    "date": {
+      "start": 1565,
+      "md": "01-23"
+    },
+    "location": "Near Talikota, Karnataka",
+    "coords": [
+      76.3,
+      16.47
+    ],
+    "summary": "An alliance of Deccan sultanates defeated Vijayanagara; the capital was then sacked and abandoned.",
+    "background": "Aliya Rama Raya had exploited rivalries among the Deccan sultanates.",
+    "causes": [
+      "Alliance of Bijapur, Ahmadnagar, Golconda and Bidar against Vijayanagara"
+    ],
+    "developments": [
+      "Rama Raya captured and killed during the battle"
+    ],
+    "participants": [
+      "Aliya Rama Raya",
+      "Deccan sultanates"
+    ],
+    "consequences": [
+      "Sack of Vijayanagara city",
+      "Shift of the empire's capital to Penukonda"
+    ],
+    "significance": "End of Vijayanagara's dominance in South India.",
+    "interpretations": [
+      {
+        "topic": "Religious framing",
+        "views": [
+          "Older histories framed it as a Hindu–Muslim conflict.",
+          "Recent scholarship stresses shifting alliances among Deccan states of all faiths."
+        ]
+      }
+    ],
+    "civs": [
+      "vijayanagara",
+      "bahmani"
+    ],
+    "india": [
+      "dynasties"
+    ],
+    "sources": [
+      "wp:Battle_of_Talikota",
+      "brit:Battle of Talikota"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "fall-constantinople",
+    "title": "Fall of Constantinople",
+    "category": "War",
+    "region": "Europe",
+    "featured": true,
+    "date": {
+      "start": 1453,
+      "md": "05-29"
+    },
+    "location": "Constantinople (Istanbul)",
+    "coords": [
+      28.98,
+      41.01
+    ],
+    "summary": "Ottoman forces under Mehmed II captured Constantinople after a siege of about seven weeks, ending the Byzantine Empire.",
+    "background": "By 1453 the Byzantine Empire had shrunk to little more than the city and a few territories.",
+    "causes": [
+      "Ottoman expansion into the Balkans and Anatolia",
+      "Strategic value of the city"
+    ],
+    "developments": [
+      "Use of large cannon against the Theodosian Walls",
+      "Ottoman ships moved overland into the Golden Horn"
+    ],
+    "participants": [
+      "Mehmed II",
+      "Constantine XI Palaiologos"
+    ],
+    "consequences": [
+      "Constantinople became the Ottoman capital",
+      "Greek scholars moved to Italy, contributing to Renaissance learning"
+    ],
+    "significance": "Often used to mark the end of the Middle Ages.",
+    "civs": [
+      "ottoman",
+      "byzantine"
+    ],
+    "sources": [
+      "wp:Fall_of_Constantinople",
+      "brit:Fall of Constantinople"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "printing-press",
+    "title": "Gutenberg's printing press",
+    "category": "Technological",
+    "region": "Europe",
+    "date": {
+      "start": 1450,
+      "approx": true,
+      "debated": "The Gutenberg Bible was completed by c. 1455."
+    },
+    "location": "Mainz, Germany",
+    "coords": [
+      8.27,
+      50.0
+    ],
+    "summary": "Johannes Gutenberg developed movable metal type printing in Europe, producing the Gutenberg Bible.",
+    "background": "Movable type had earlier been used in China (Bi Sheng, 11th century) and metal type in Korea (Jikji, 1377).",
+    "causes": [
+      "Demand for books",
+      "Advances in metalworking and paper production"
+    ],
+    "developments": [
+      "Printing spread to over 200 European cities by 1500"
+    ],
+    "participants": [
+      "Johannes Gutenberg"
+    ],
+    "consequences": [
+      "Rapid spread of texts",
+      "Supported the Reformation and Scientific Revolution"
+    ],
+    "significance": "Transformed communication in Europe.",
+    "related": [
+      "reformation"
+    ],
+    "sources": [
+      "wp:Printing_press",
+      "brit:Johannes Gutenberg"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "columbus-1492",
+    "title": "Columbus reaches the Caribbean",
+    "category": "Political",
+    "region": "Americas",
+    "date": {
+      "start": 1492,
+      "md": "10-12"
+    },
+    "location": "The Bahamas (Guanahani)",
+    "coords": [
+      -74.5,
+      24.05
+    ],
+    "summary": "A Spanish-sponsored expedition led by Christopher Columbus reached the Caribbean, beginning sustained contact between Europe and the Americas.",
+    "background": "Iberian states sought sea routes to Asian trade.",
+    "causes": [
+      "Search for a westward route to Asia",
+      "Spanish royal sponsorship"
+    ],
+    "developments": [
+      "Landfall in the Bahamas, then Cuba and Hispaniola"
+    ],
+    "participants": [
+      "Christopher Columbus",
+      "Taíno peoples"
+    ],
+    "consequences": [
+      "Spanish colonisation",
+      "The Columbian exchange of crops, animals and diseases",
+      "Catastrophic population decline among Indigenous peoples"
+    ],
+    "significance": "Beginning of European colonisation of the Americas.",
+    "interpretations": [
+      {
+        "topic": "Commemoration",
+        "views": [
+          "Traditionally celebrated as 'discovery'.",
+          "Many now emphasise its devastating consequences for Indigenous peoples."
+        ]
+      }
+    ],
+    "civs": [
+      "aztec",
+      "inca"
+    ],
+    "sources": [
+      "wp:Voyages_of_Christopher_Columbus",
+      "brit:Christopher Columbus"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "reformation",
+    "title": "Protestant Reformation begins",
+    "category": "Religious",
+    "region": "Europe",
+    "date": {
+      "start": 1517,
+      "md": "10-31",
+      "debated": "31 October 1517 is when Luther sent his Ninety-five Theses; the posting on the church door is traditional."
+    },
+    "location": "Wittenberg, Germany",
+    "coords": [
+      12.65,
+      51.87
+    ],
+    "summary": "Martin Luther's Ninety-five Theses against the sale of indulgences sparked a movement that split Western Christianity.",
+    "background": "Criticism of church practices had grown; printing enabled rapid circulation of ideas.",
+    "causes": [
+      "Sale of indulgences",
+      "Theological disputes",
+      "Political interests of German princes"
+    ],
+    "developments": [
+      "Luther's excommunication (1521)",
+      "Spread of Protestant churches"
+    ],
+    "participants": [
+      "Martin Luther",
+      "Catholic Church",
+      "German princes"
+    ],
+    "consequences": [
+      "Religious wars in Europe",
+      "Catholic Counter-Reformation"
+    ],
+    "significance": "Reshaped religion and politics in Europe.",
+    "related": [
+      "printing-press",
+      "westphalia"
+    ],
+    "civs": [
+      "hre"
+    ],
+    "sources": [
+      "wp:Reformation",
+      "brit:Reformation"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "westphalia",
+    "title": "Peace of Westphalia",
+    "category": "Treaty",
+    "region": "Europe",
+    "date": {
+      "start": 1648,
+      "md": "10-24",
+      "debated": "Treaties of Osnabrück and Münster; the Spanish–Dutch Peace of Münster was signed earlier in 1648."
+    },
+    "location": "Osnabrück and Münster, Germany",
+    "coords": [
+      7.63,
+      51.96
+    ],
+    "summary": "Treaties that ended the Thirty Years' War in the Holy Roman Empire and the Eighty Years' War between Spain and the Dutch Republic.",
+    "background": "The Thirty Years' War (1618–1648) devastated central Europe.",
+    "causes": [
+      "Exhaustion of the warring powers"
+    ],
+    "developments": [
+      "Recognition of Calvinism alongside Lutheranism and Catholicism",
+      "Territorial gains for France and Sweden",
+      "Dutch independence recognised"
+    ],
+    "participants": [
+      "Holy Roman Emperor",
+      "France",
+      "Sweden",
+      "Spain",
+      "Dutch Republic",
+      "German princes"
+    ],
+    "consequences": [
+      "Greater autonomy for imperial princes"
+    ],
+    "significance": "Often cited as the origin of the modern system of sovereign states.",
+    "interpretations": [
+      {
+        "topic": "'Westphalian sovereignty'",
+        "views": [
+          "Popular in international relations theory.",
+          "Many historians argue the treaties did not create the modern sovereign-state system."
+        ]
+      }
+    ],
+    "civs": [
+      "hre"
+    ],
+    "related": [
+      "reformation"
+    ],
+    "sources": [
+      "wp:Peace_of_Westphalia",
+      "brit:Peace of Westphalia"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "plassey",
+    "title": "Battle of Plassey",
+    "category": "War",
+    "region": "South Asia",
+    "date": {
+      "start": 1757,
+      "md": "06-23"
+    },
+    "location": "Palashi, West Bengal",
+    "coords": [
+      88.25,
+      23.8
+    ],
+    "summary": "East India Company forces under Robert Clive defeated Siraj-ud-Daulah, Nawab of Bengal, helped by the defection of Mir Jafar.",
+    "background": "Conflict over fortifications and trade privileges; the capture of Calcutta in 1756.",
+    "causes": [
+      "Company commercial and political ambitions",
+      "Conspiracy among Bengal nobles and bankers"
+    ],
+    "developments": [
+      "Most of the Nawab's army did not fight"
+    ],
+    "participants": [
+      "Robert Clive",
+      "Siraj-ud-Daulah",
+      "Mir Jafar",
+      "Jagat Seth bankers"
+    ],
+    "consequences": [
+      "Mir Jafar installed as Nawab",
+      "Company control over Bengal's revenues began"
+    ],
+    "significance": "Start of British territorial power in India.",
+    "civs": [
+      "british-india",
+      "british-empire"
+    ],
+    "india": [
+      "freedom",
+      "dynasties"
+    ],
+    "related": [
+      "buxar"
+    ],
+    "sources": [
+      "wp:Battle_of_Plassey",
+      "brit:Battle of Plassey",
+      "src:bose-jalal"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "panipat-1761",
+    "title": "Third Battle of Panipat",
+    "category": "War",
+    "region": "South Asia",
+    "date": {
+      "start": 1761,
+      "md": "01-14"
+    },
+    "location": "Panipat, Haryana",
+    "coords": [
+      76.97,
+      29.39
+    ],
+    "summary": "Ahmad Shah Durrani's Afghan army and allies defeated the Marathas in one of the largest battles of the 18th century.",
+    "background": "The Marathas had expanded into northern India and the Punjab.",
+    "causes": [
+      "Competition for control of northern India"
+    ],
+    "developments": [
+      "Maratha army under Sadashivrao Bhau cut off from supplies"
+    ],
+    "participants": [
+      "Ahmad Shah Durrani",
+      "Sadashivrao Bhau",
+      "Najib-ud-Daula"
+    ],
+    "consequences": [
+      "Heavy Maratha losses",
+      "Power vacuum in the north that aided British expansion"
+    ],
+    "significance": "Checked Maratha expansion for a decade.",
+    "civs": [
+      "maratha"
+    ],
+    "india": [
+      "dynasties"
+    ],
+    "related": [
+      "panipat-1526"
+    ],
+    "sources": [
+      "wp:Third_Battle_of_Panipat",
+      "brit:Battles of Panipat",
+      "src:gordon-1993"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "buxar",
+    "title": "Battle of Buxar",
+    "category": "War",
+    "region": "South Asia",
+    "date": {
+      "start": 1764,
+      "md": "10-22"
+    },
+    "location": "Buxar, Bihar",
+    "coords": [
+      83.98,
+      25.57
+    ],
+    "summary": "The Company defeated the combined forces of Mir Qasim, Shuja-ud-Daula of Awadh and Mughal emperor Shah Alam II.",
+    "background": "Mir Qasim had resisted Company abuse of trade privileges.",
+    "causes": [
+      "Disputes over duty-free private trade by Company servants"
+    ],
+    "developments": [
+      "Company victory under Hector Munro"
+    ],
+    "participants": [
+      "Hector Munro",
+      "Mir Qasim",
+      "Shuja-ud-Daula",
+      "Shah Alam II"
+    ],
+    "consequences": [
+      "Treaty of Allahabad (1765) granted the Company the diwani (revenue rights) of Bengal, Bihar and Orissa"
+    ],
+    "significance": "Consolidated Company power in eastern India.",
+    "civs": [
+      "british-india",
+      "mughal"
+    ],
+    "india": [
+      "freedom"
+    ],
+    "related": [
+      "plassey"
+    ],
+    "sources": [
+      "wp:Battle_of_Buxar",
+      "brit:Battle of Buxar"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "us-declaration",
+    "title": "United States Declaration of Independence",
+    "category": "Independence",
+    "region": "Americas",
+    "date": {
+      "start": 1776,
+      "md": "07-04"
+    },
+    "location": "Philadelphia",
+    "coords": [
+      -75.15,
+      39.95
+    ],
+    "summary": "The Second Continental Congress adopted the Declaration announcing the independence of thirteen colonies from Britain.",
+    "background": "Disputes over taxation and representation escalated into war in 1775.",
+    "causes": [
+      "Opposition to British taxation and policies",
+      "Enlightenment ideas of natural rights"
+    ],
+    "developments": [
+      "Drafted mainly by Thomas Jefferson",
+      "Independence voted on 2 July and the text adopted on 4 July"
+    ],
+    "participants": [
+      "Thomas Jefferson",
+      "John Adams",
+      "Benjamin Franklin",
+      "Continental Congress"
+    ],
+    "consequences": [
+      "American Revolutionary War continued until 1783"
+    ],
+    "significance": "An influential statement of popular sovereignty and rights, though it coexisted with slavery.",
+    "related": [
+      "bastille"
+    ],
+    "sources": [
+      "wp:United_States_Declaration_of_Independence",
+      "src:us-national-archives"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "industrial-revolution",
+    "title": "Industrial Revolution",
+    "category": "Economic",
+    "region": "Europe",
+    "date": {
+      "start": 1760,
+      "end": 1840,
+      "approx": true
+    },
+    "location": "Britain, spreading to Europe and North America",
+    "coords": [
+      -2.24,
+      53.48
+    ],
+    "summary": "A shift to mechanised production, factories and fossil-fuel power, beginning in Britain's textile and iron industries.",
+    "background": "Britain had coal deposits, colonial markets and capital from trade, including the slave trade.",
+    "causes": [
+      "Coal and iron resources",
+      "Agricultural changes",
+      "Capital and markets",
+      "Technical innovation"
+    ],
+    "developments": [
+      "Spinning jenny and water frame",
+      "James Watt's improved steam engine (patented 1769)",
+      "Railways from the 1820s"
+    ],
+    "participants": [
+      "Inventors, entrepreneurs, factory workers"
+    ],
+    "consequences": [
+      "Urbanisation",
+      "New working classes and labour movements",
+      "Deindustrialisation of some colonised economies"
+    ],
+    "significance": "Transformed economies and societies worldwide.",
+    "interpretations": [
+      {
+        "topic": "Why Britain?",
+        "views": [
+          "Resource and institutional explanations.",
+          "The 'Great Divergence' debate (Kenneth Pomeranz) stresses coal and colonies.",
+          "Others emphasise high wages and cheap energy (Robert Allen)."
+        ]
+      }
+    ],
+    "sources": [
+      "wp:Industrial_Revolution",
+      "brit:Industrial Revolution"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "bastille",
+    "title": "Storming of the Bastille",
+    "category": "Revolution",
+    "region": "Europe",
+    "date": {
+      "start": 1789,
+      "md": "07-14"
+    },
+    "location": "Paris",
+    "coords": [
+      2.37,
+      48.85
+    ],
+    "summary": "Parisians stormed the royal fortress-prison of the Bastille, a defining moment of the French Revolution.",
+    "background": "Fiscal crisis and the meeting of the Estates-General in May 1789.",
+    "causes": [
+      "Royal debt and taxation",
+      "Food prices",
+      "Political demands of the Third Estate"
+    ],
+    "developments": [
+      "Declaration of the Rights of Man and of the Citizen (August 1789)",
+      "Abolition of feudal privileges"
+    ],
+    "participants": [
+      "Parisian crowds",
+      "National Assembly",
+      "Louis XVI"
+    ],
+    "consequences": [
+      "Collapse of royal authority",
+      "Spread of revolutionary ideas across Europe"
+    ],
+    "significance": "Symbol of popular revolution; 14 July is France's national day.",
+    "related": [
+      "us-declaration"
+    ],
+    "people": [
+      "napoleon"
+    ],
+    "sources": [
+      "wp:Storming_of_the_Bastille",
+      "brit:French Revolution"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "revolt-1857",
+    "title": "Revolt of 1857",
+    "category": "Revolution",
+    "region": "South Asia",
+    "featured": true,
+    "date": {
+      "start": 1857,
+      "end": 1858,
+      "md": "05-10"
+    },
+    "location": "Northern and central India; began at Meerut",
+    "coords": [
+      77.71,
+      28.98
+    ],
+    "summary": "A widespread uprising against East India Company rule that began with sepoys at Meerut and spread to Delhi, Kanpur, Lucknow, Jhansi and elsewhere.",
+    "background": "Annexations (including under the doctrine of lapse), economic grievances and military discontent.",
+    "causes": [
+      "Greased cartridges rumoured to use cow and pig fat",
+      "Annexation of Awadh (1856)",
+      "Land revenue policies",
+      "Disregard for Indian rulers' claims"
+    ],
+    "developments": [
+      "Bahadur Shah II proclaimed leader at Delhi",
+      "Sieges of Lucknow and Kanpur",
+      "Recapture of Delhi by the British (September 1857)"
+    ],
+    "participants": [
+      "Sepoys of the Bengal Army",
+      "Bahadur Shah II",
+      "Rani Lakshmibai",
+      "Nana Sahib",
+      "Tantia Tope",
+      "Begum Hazrat Mahal"
+    ],
+    "consequences": [
+      "Government of India Act 1858 transferred rule to the British Crown",
+      "End of the Mughal dynasty"
+    ],
+    "significance": "The largest challenge to British rule in 19th-century India.",
+    "interpretations": [
+      {
+        "topic": "What to call it",
+        "views": [
+          "Colonial accounts called it the 'Sepoy Mutiny'.",
+          "V. D. Savarkar called it the 'First War of Independence' (1909).",
+          "Many historians use 'Revolt' or 'Rebellion of 1857' and stress its diverse, regional character."
+        ]
+      }
+    ],
+    "people": [
+      "lakshmibai"
+    ],
+    "civs": [
+      "british-india",
+      "mughal"
+    ],
+    "india": [
+      "freedom"
+    ],
+    "related": [
+      "plassey",
+      "inc-founded"
+    ],
+    "sources": [
+      "wp:Indian_Rebellion_of_1857",
+      "brit:Indian Mutiny",
+      "src:national-archives-india",
+      "src:bose-jalal"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "inc-founded",
+    "title": "Founding of the Indian National Congress",
+    "category": "Political",
+    "region": "South Asia",
+    "date": {
+      "start": 1885,
+      "md": "12-28"
+    },
+    "location": "Bombay (Mumbai)",
+    "coords": [
+      72.88,
+      19.08
+    ],
+    "summary": "The Indian National Congress held its first session in Bombay, presided over by W. C. Bonnerjee, with A. O. Hume as a founding organiser.",
+    "background": "Growth of an educated middle class and regional political associations.",
+    "causes": [
+      "Demand for a greater Indian role in government"
+    ],
+    "developments": [
+      "Early 'moderate' phase petitioning for reforms"
+    ],
+    "participants": [
+      "W. C. Bonnerjee",
+      "A. O. Hume",
+      "Dadabhai Naoroji"
+    ],
+    "consequences": [
+      "Became the main organisation of the independence movement"
+    ],
+    "significance": "Central institution of Indian nationalism.",
+    "interpretations": [
+      {
+        "topic": "The 'safety valve' theory",
+        "views": [
+          "Some argued Hume founded Congress to defuse unrest.",
+          "Most historians now see it as the product of Indian political initiative."
+        ]
+      }
+    ],
+    "civs": [
+      "british-india"
+    ],
+    "india": [
+      "freedom"
+    ],
+    "related": [
+      "revolt-1857",
+      "bengal-partition"
+    ],
+    "sources": [
+      "wp:Indian_National_Congress",
+      "brit:Indian National Congress"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "bengal-partition",
+    "title": "Partition of Bengal and the Swadeshi Movement",
+    "category": "Political",
+    "region": "South Asia",
+    "date": {
+      "start": 1905,
+      "end": 1911,
+      "md": "10-16"
+    },
+    "location": "Bengal",
+    "coords": [
+      88.36,
+      22.57
+    ],
+    "summary": "Viceroy Curzon's partition of Bengal took effect on 16 October 1905, provoking the Swadeshi movement and boycott of British goods; it was annulled in 1911.",
+    "background": "Administrative justifications were combined with a desire to weaken Bengali nationalism.",
+    "causes": [
+      "Colonial administrative policy",
+      "Division along religious lines"
+    ],
+    "developments": [
+      "Boycott of foreign goods",
+      "Growth of national education and industries"
+    ],
+    "participants": [
+      "Lord Curzon",
+      "Surendranath Banerjea",
+      "Rabindranath Tagore",
+      "Bal Gangadhar Tilak"
+    ],
+    "consequences": [
+      "Partition reversed in 1911; capital moved to Delhi"
+    ],
+    "significance": "First mass movement of Indian nationalism.",
+    "civs": [
+      "british-india"
+    ],
+    "india": [
+      "freedom"
+    ],
+    "related": [
+      "inc-founded",
+      "jallianwala"
+    ],
+    "sources": [
+      "wp:Partition_of_Bengal_(1905)",
+      "brit:Swadeshi movement"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "ww1",
+    "title": "First World War",
+    "category": "War",
+    "region": "Global",
+    "date": {
+      "start": 1914,
+      "end": 1918,
+      "md": "07-28",
+      "endMd": "11-11"
+    },
+    "location": "Europe, Middle East, Africa, Asia and the oceans",
+    "coords": [
+      3.0,
+      50.0
+    ],
+    "summary": "A global war between the Allied Powers and the Central Powers, with about 9 million military deaths.",
+    "background": "Alliance systems, imperial rivalries and an arms race in Europe.",
+    "causes": [
+      "Assassination of Archduke Franz Ferdinand (28 June 1914)",
+      "Alliance commitments",
+      "Militarism and nationalism"
+    ],
+    "developments": [
+      "Trench warfare on the Western Front",
+      "Entry of the Ottoman Empire and the United States",
+      "About 1.3 million Indian soldiers served"
+    ],
+    "participants": [
+      "Britain and its empire",
+      "France",
+      "Russia",
+      "Germany",
+      "Austria-Hungary",
+      "Ottoman Empire",
+      "United States"
+    ],
+    "consequences": [
+      "Collapse of four empires",
+      "Treaty of Versailles (1919)",
+      "League of Nations"
+    ],
+    "significance": "Reshaped the political map of Europe and the Middle East.",
+    "civs": [
+      "ottoman",
+      "british-empire"
+    ],
+    "related": [
+      "ww2",
+      "russian-revolution"
+    ],
+    "sources": [
+      "wp:World_War_I",
+      "brit:World War I"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "russian-revolution",
+    "title": "Russian Revolution",
+    "category": "Revolution",
+    "region": "Europe",
+    "date": {
+      "start": 1917,
+      "md": "11-07",
+      "debated": "The October Revolution took place on 25 October in the Julian calendar (7 November Gregorian); the February Revolution preceded it."
+    },
+    "location": "Petrograd (St Petersburg)",
+    "coords": [
+      30.31,
+      59.94
+    ],
+    "summary": "The Bolsheviks led by Lenin seized power in Petrograd, leading to civil war and the creation of the Soviet state.",
+    "background": "War losses, food shortages and the fall of the Tsar in February 1917.",
+    "causes": [
+      "Strains of the First World War",
+      "Weakness of the Provisional Government"
+    ],
+    "developments": [
+      "Russian Civil War (1917–1922)",
+      "Formation of the USSR (1922)"
+    ],
+    "participants": [
+      "Vladimir Lenin",
+      "Leon Trotsky",
+      "Provisional Government"
+    ],
+    "consequences": [
+      "First communist state",
+      "Ideological rivalry that shaped the 20th century"
+    ],
+    "significance": "One of the most consequential political revolutions of the modern era.",
+    "related": [
+      "ww1",
+      "ussr-dissolution"
+    ],
+    "sources": [
+      "wp:October_Revolution",
+      "brit:Russian Revolution"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "jallianwala",
+    "title": "Jallianwala Bagh massacre",
+    "category": "Political",
+    "region": "South Asia",
+    "date": {
+      "start": 1919,
+      "md": "04-13"
+    },
+    "location": "Amritsar, Punjab",
+    "coords": [
+      74.88,
+      31.62
+    ],
+    "summary": "Troops under Brigadier-General Reginald Dyer fired on an unarmed gathering in Amritsar, killing hundreds.",
+    "background": "Protests against the Rowlatt Act and the arrest of local leaders.",
+    "causes": [
+      "Rowlatt Act (1919)",
+      "Martial law atmosphere in Punjab"
+    ],
+    "developments": [
+      "The official Hunter Committee figure was 379 deaths; Indian estimates were far higher"
+    ],
+    "participants": [
+      "Reginald Dyer",
+      "Unarmed civilians"
+    ],
+    "consequences": [
+      "Rabindranath Tagore renounced his knighthood",
+      "Moved many Indians towards demanding full independence"
+    ],
+    "significance": "Turning point in Indian opinion against British rule.",
+    "civs": [
+      "british-india"
+    ],
+    "india": [
+      "freedom"
+    ],
+    "related": [
+      "non-cooperation",
+      "bengal-partition"
+    ],
+    "sources": [
+      "wp:Jallianwala_Bagh_massacre",
+      "brit:Massacre of Amritsar"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "non-cooperation",
+    "title": "Non-Cooperation Movement",
+    "category": "Independence",
+    "region": "South Asia",
+    "date": {
+      "start": 1920,
+      "end": 1922
+    },
+    "location": "India",
+    "coords": [
+      78.0,
+      22.0
+    ],
+    "summary": "Gandhi's mass campaign of boycotting British institutions, goods and honours, withdrawn after the violence at Chauri Chaura in February 1922.",
+    "background": "Jallianwala Bagh and the Khilafat issue.",
+    "causes": [
+      "Jallianwala Bagh massacre",
+      "Khilafat movement",
+      "Rowlatt Act"
+    ],
+    "developments": [
+      "Boycott of schools, courts and foreign cloth",
+      "Alliance with the Khilafat movement"
+    ],
+    "participants": [
+      "Mahatma Gandhi",
+      "Ali brothers",
+      "Indian National Congress"
+    ],
+    "consequences": [
+      "Movement suspended after Chauri Chaura",
+      "Congress became a mass organisation"
+    ],
+    "significance": "First nationwide nonviolent mass movement.",
+    "people": [
+      "gandhi"
+    ],
+    "civs": [
+      "british-india"
+    ],
+    "india": [
+      "freedom"
+    ],
+    "related": [
+      "jallianwala",
+      "salt-march"
+    ],
+    "sources": [
+      "wp:Non-cooperation_movement",
+      "brit:noncooperation movement"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "salt-march",
+    "title": "Salt March (Dandi March)",
+    "category": "Independence",
+    "region": "South Asia",
+    "featured": true,
+    "date": {
+      "start": 1930,
+      "end": 1930,
+      "md": "03-12",
+      "endMd": "04-06"
+    },
+    "location": "Sabarmati Ashram to Dandi, Gujarat",
+    "coords": [
+      72.8,
+      20.89
+    ],
+    "summary": "Gandhi and followers marched about 385 km to Dandi to make salt in defiance of the British salt monopoly, launching the Civil Disobedience Movement.",
+    "background": "Congress declared purna swaraj (complete independence) as its goal in December 1929.",
+    "causes": [
+      "Salt tax affecting all Indians",
+      "Demand for complete independence"
+    ],
+    "developments": [
+      "Mass salt-making and boycotts",
+      "Tens of thousands arrested"
+    ],
+    "participants": [
+      "Mahatma Gandhi",
+      "Sarojini Naidu",
+      "Satyagrahis"
+    ],
+    "consequences": [
+      "Gandhi–Irwin Pact (1931)",
+      "International attention to Indian independence"
+    ],
+    "significance": "A model of symbolic nonviolent protest.",
+    "people": [
+      "gandhi"
+    ],
+    "civs": [
+      "british-india"
+    ],
+    "india": [
+      "freedom"
+    ],
+    "related": [
+      "non-cooperation",
+      "quit-india"
+    ],
+    "sources": [
+      "wp:Salt_March",
+      "brit:Salt March",
+      "src:gandhi-cwmg"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "goi-act-1935",
+    "title": "Government of India Act 1935",
+    "category": "Constitutional",
+    "region": "South Asia",
+    "date": {
+      "start": 1935,
+      "md": "08-02"
+    },
+    "location": "London / India",
+    "coords": [
+      77.21,
+      28.61
+    ],
+    "summary": "British legislation granting provincial autonomy and proposing an all-India federation; much of its structure influenced the later Constitution of India.",
+    "background": "Round Table Conferences (1930–32) and the White Paper of 1933.",
+    "causes": [
+      "Pressure from the national movement",
+      "British attempt to retain central control"
+    ],
+    "developments": [
+      "Provincial elections in 1937",
+      "The federation was never implemented"
+    ],
+    "participants": [
+      "British Parliament",
+      "Indian political parties"
+    ],
+    "consequences": [
+      "Congress formed ministries in several provinces (1937–39)"
+    ],
+    "significance": "A major source of the administrative provisions of the 1950 Constitution.",
+    "civs": [
+      "british-india"
+    ],
+    "india": [
+      "constitution"
+    ],
+    "related": [
+      "constituent-assembly"
+    ],
+    "sources": [
+      "wp:Government_of_India_Act_1935",
+      "src:legislative-dept"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "ww2",
+    "title": "Second World War",
+    "category": "War",
+    "region": "Global",
+    "date": {
+      "start": 1939,
+      "end": 1945,
+      "md": "09-01",
+      "endMd": "09-02"
+    },
+    "location": "Global",
+    "coords": [
+      15.0,
+      50.0
+    ],
+    "summary": "The deadliest war in history, between the Allies and the Axis powers, with an estimated 70–85 million deaths including the Holocaust.",
+    "background": "The Treaty of Versailles, the Great Depression and the rise of fascist and militarist regimes.",
+    "causes": [
+      "German expansion and the invasion of Poland",
+      "Japanese expansion in Asia"
+    ],
+    "developments": [
+      "The Holocaust",
+      "Battle of Stalingrad",
+      "Atomic bombings of Hiroshima and Nagasaki",
+      "About 2.5 million Indians served in the British Indian Army"
+    ],
+    "participants": [
+      "United Kingdom and empire",
+      "Soviet Union",
+      "United States",
+      "China",
+      "Germany",
+      "Italy",
+      "Japan"
+    ],
+    "consequences": [
+      "United Nations founded",
+      "Beginning of the Cold War",
+      "Acceleration of decolonisation"
+    ],
+    "significance": "Reshaped the global order.",
+    "related": [
+      "ww1",
+      "un-founded",
+      "quit-india"
+    ],
+    "sources": [
+      "wp:World_War_II",
+      "brit:World War II"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "quit-india",
+    "title": "Quit India Movement",
+    "category": "Independence",
+    "region": "South Asia",
+    "date": {
+      "start": 1942,
+      "md": "08-08"
+    },
+    "location": "Bombay (Gowalia Tank Maidan) and across India",
+    "coords": [
+      72.81,
+      18.96
+    ],
+    "summary": "Congress demanded an immediate end to British rule; Gandhi called on Indians to 'Do or Die'. Leaders were arrested within hours and the movement was suppressed.",
+    "background": "Failure of the Cripps Mission (1942) during the Second World War.",
+    "causes": [
+      "Failure of the Cripps Mission",
+      "Wartime hardship"
+    ],
+    "developments": [
+      "Arrest of Congress leaders on 9 August",
+      "Strikes, sabotage and parallel governments in some areas"
+    ],
+    "participants": [
+      "Mahatma Gandhi",
+      "Aruna Asaf Ali",
+      "Jayaprakash Narayan"
+    ],
+    "consequences": [
+      "Over 100,000 arrests",
+      "Strengthened the demand for independence after the war"
+    ],
+    "significance": "Last major mass movement before independence.",
+    "people": [
+      "gandhi"
+    ],
+    "civs": [
+      "british-india"
+    ],
+    "india": [
+      "freedom"
+    ],
+    "related": [
+      "salt-march",
+      "independence-1947"
+    ],
+    "sources": [
+      "wp:Quit_India_Movement",
+      "brit:Quit India Movement"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "un-founded",
+    "title": "United Nations founded",
+    "category": "Political",
+    "region": "Global",
+    "date": {
+      "start": 1945,
+      "md": "10-24"
+    },
+    "location": "San Francisco / New York",
+    "coords": [
+      -73.97,
+      40.75
+    ],
+    "summary": "The UN Charter came into force after ratification by the five permanent Security Council members and a majority of signatories; India was a founding member.",
+    "background": "Failure of the League of Nations and the devastation of the Second World War.",
+    "causes": [
+      "Desire for collective security"
+    ],
+    "developments": [
+      "Charter signed in San Francisco on 26 June 1945"
+    ],
+    "participants": [
+      "51 founding states"
+    ],
+    "consequences": [
+      "Universal Declaration of Human Rights (1948)",
+      "Framework for decolonisation and international cooperation"
+    ],
+    "significance": "Central institution of the post-war international order.",
+    "related": [
+      "ww2",
+      "udhr"
+    ],
+    "sources": [
+      "wp:United_Nations",
+      "src:un"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "constituent-assembly",
+    "title": "First sitting of the Constituent Assembly of India",
+    "category": "Constitutional",
+    "region": "South Asia",
+    "date": {
+      "start": 1946,
+      "md": "12-09"
+    },
+    "location": "Constitution Hall (Central Hall of Parliament), New Delhi",
+    "coords": [
+      77.21,
+      28.62
+    ],
+    "summary": "The Constituent Assembly, elected indirectly by provincial legislatures under the Cabinet Mission Plan, met for the first time; Rajendra Prasad was elected its president on 11 December.",
+    "background": "Cabinet Mission Plan (1946).",
+    "causes": [
+      "Transfer of power negotiations"
+    ],
+    "developments": [
+      "Objectives Resolution moved by Nehru (13 December 1946)",
+      "Drafting Committee appointed on 29 August 1947 with B. R. Ambedkar as chairman"
+    ],
+    "participants": [
+      "Rajendra Prasad",
+      "Jawaharlal Nehru",
+      "B. R. Ambedkar",
+      "B. N. Rau (constitutional adviser)"
+    ],
+    "consequences": [
+      "Drafting of the Constitution over nearly three years"
+    ],
+    "significance": "Beginning of Indian constitution-making.",
+    "people": [
+      "nehru",
+      "ambedkar"
+    ],
+    "civs": [
+      "british-india",
+      "republic-india"
+    ],
+    "india": [
+      "constitution"
+    ],
+    "related": [
+      "goi-act-1935",
+      "constitution-adopted"
+    ],
+    "sources": [
+      "wp:Constituent_Assembly_of_India",
+      "src:cad"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "independence-1947",
+    "title": "Independence and Partition of India",
+    "category": "Independence",
+    "region": "South Asia",
+    "featured": true,
+    "date": {
+      "start": 1947,
+      "md": "08-15"
+    },
+    "location": "India and Pakistan",
+    "coords": [
+      77.21,
+      28.61
+    ],
+    "summary": "British rule ended under the Indian Independence Act 1947, creating the dominions of India (15 August) and Pakistan (14 August); partition was accompanied by mass migration and violence.",
+    "background": "Post-war British weakness, the national movement, and failed negotiations over a united India.",
+    "causes": [
+      "Strength of the independence movement",
+      "Britain's post-war position",
+      "Demand for Pakistan by the Muslim League"
+    ],
+    "developments": [
+      "Mountbatten Plan (3 June 1947)",
+      "Radcliffe Line boundaries announced on 17 August 1947",
+      "Integration of princely states"
+    ],
+    "participants": [
+      "Jawaharlal Nehru",
+      "Muhammad Ali Jinnah",
+      "Lord Mountbatten",
+      "Vallabhbhai Patel",
+      "Mahatma Gandhi"
+    ],
+    "consequences": [
+      "Displacement of an estimated 10–20 million people",
+      "Hundreds of thousands to perhaps two million deaths (estimates vary)",
+      "Conflict over Kashmir"
+    ],
+    "significance": "End of colonial rule in South Asia and one of the largest forced migrations in history.",
+    "interpretations": [
+      {
+        "topic": "Responsibility for Partition",
+        "views": [
+          "Some emphasise British 'divide and rule' and haste in withdrawal.",
+          "Others focus on Congress–League failures (e.g. the Cabinet Mission breakdown).",
+          "Ayesha Jalal argued Jinnah used the Pakistan demand partly as a bargaining position."
+        ]
+      }
+    ],
+    "people": [
+      "nehru",
+      "patel",
+      "gandhi"
+    ],
+    "civs": [
+      "british-india",
+      "republic-india",
+      "british-empire"
+    ],
+    "india": [
+      "freedom"
+    ],
+    "related": [
+      "quit-india",
+      "constitution-adopted"
+    ],
+    "sources": [
+      "wp:Partition_of_India",
+      "wp:Indian_Independence_Act_1947",
+      "brit:Partition of India",
+      "src:national-archives-india"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "udhr",
+    "title": "Universal Declaration of Human Rights",
+    "category": "Political",
+    "region": "Global",
+    "date": {
+      "start": 1948,
+      "md": "12-10"
+    },
+    "location": "Paris (UN General Assembly)",
+    "coords": [
+      2.29,
+      48.86
+    ],
+    "summary": "The UN General Assembly adopted the Declaration setting out fundamental human rights to be universally protected.",
+    "background": "Atrocities of the Second World War.",
+    "causes": [
+      "Post-war commitment to human dignity"
+    ],
+    "developments": [
+      "Drafting committee chaired by Eleanor Roosevelt",
+      "Hansa Mehta of India helped change 'all men' to 'all human beings' in Article 1"
+    ],
+    "participants": [
+      "UN Commission on Human Rights"
+    ],
+    "consequences": [
+      "Foundation for later human rights treaties"
+    ],
+    "significance": "10 December is observed as Human Rights Day.",
+    "related": [
+      "un-founded"
+    ],
+    "sources": [
+      "wp:Universal_Declaration_of_Human_Rights",
+      "src:un"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "constitution-adopted",
+    "title": "Constitution of India adopted",
+    "category": "Constitutional",
+    "region": "South Asia",
+    "date": {
+      "start": 1949,
+      "md": "11-26"
+    },
+    "location": "New Delhi",
+    "coords": [
+      77.21,
+      28.62
+    ],
+    "summary": "The Constituent Assembly adopted the Constitution of India; some provisions took effect immediately, the rest on 26 January 1950. 26 November is observed as Constitution Day.",
+    "background": "Nearly three years of debate in the Constituent Assembly.",
+    "causes": [
+      "Need for a constitution for an independent democratic India"
+    ],
+    "developments": [
+      "Final reading debates (November 1949)",
+      "Ambedkar's closing speech of 25 November 1949"
+    ],
+    "participants": [
+      "B. R. Ambedkar",
+      "Rajendra Prasad",
+      "Constituent Assembly members"
+    ],
+    "consequences": [
+      "Universal adult franchise, fundamental rights and a parliamentary system"
+    ],
+    "significance": "Foundational document of the Indian republic.",
+    "people": [
+      "ambedkar",
+      "nehru"
+    ],
+    "civs": [
+      "republic-india"
+    ],
+    "india": [
+      "constitution"
+    ],
+    "related": [
+      "constituent-assembly",
+      "constitution-in-force"
+    ],
+    "sources": [
+      "wp:Constitution_of_India",
+      "src:constitution-india",
+      "src:cad"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "constitution-in-force",
+    "title": "India becomes a republic",
+    "category": "Constitutional",
+    "region": "South Asia",
+    "date": {
+      "start": 1950,
+      "md": "01-26"
+    },
+    "location": "New Delhi",
+    "coords": [
+      77.21,
+      28.61
+    ],
+    "summary": "The Constitution came into force and India became a sovereign democratic republic; Rajendra Prasad became the first President. The date echoed the purna swaraj declaration of 26 January 1930.",
+    "background": "Adoption of the Constitution on 26 November 1949.",
+    "causes": [
+      "Completion of constitution-making"
+    ],
+    "developments": [
+      "End of dominion status",
+      "First general elections held in 1951–52"
+    ],
+    "participants": [
+      "Rajendra Prasad",
+      "Jawaharlal Nehru"
+    ],
+    "consequences": [
+      "Republic Day celebrated annually on 26 January"
+    ],
+    "significance": "Beginning of the Republic of India.",
+    "civs": [
+      "republic-india"
+    ],
+    "india": [
+      "constitution",
+      "modern"
+    ],
+    "related": [
+      "constitution-adopted",
+      "first-amendment"
+    ],
+    "sources": [
+      "wp:Republic_Day_(India)",
+      "src:constitution-india"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "first-amendment",
+    "title": "First Amendment to the Constitution of India",
+    "category": "Constitutional",
+    "region": "South Asia",
+    "date": {
+      "start": 1951,
+      "md": "06-18"
+    },
+    "location": "New Delhi",
+    "coords": [
+      77.21,
+      28.61
+    ],
+    "summary": "Amendment that added reasonable restrictions on free speech, protected land-reform laws through the new Ninth Schedule, and enabled special provisions for backward classes.",
+    "background": "Court rulings had struck down land reforms and reservation measures.",
+    "causes": [
+      "Land reform litigation",
+      "Champakam Dorairajan case (1951)"
+    ],
+    "developments": [
+      "Insertion of Articles 31A, 31B and the Ninth Schedule",
+      "Amendment of Article 15(4)"
+    ],
+    "participants": [
+      "Provisional Parliament",
+      "Jawaharlal Nehru"
+    ],
+    "consequences": [
+      "Long debate over Parliament's power to amend fundamental rights"
+    ],
+    "significance": "Opened the constitutional conflict that culminated in Kesavananda Bharati.",
+    "civs": [
+      "republic-india"
+    ],
+    "india": [
+      "constitution"
+    ],
+    "related": [
+      "kesavananda"
+    ],
+    "sources": [
+      "wp:First_Amendment_of_the_Constitution_of_India",
+      "src:legislative-dept"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "apollo-11",
+    "title": "Apollo 11 Moon landing",
+    "category": "Technological",
+    "region": "Global",
+    "date": {
+      "start": 1969,
+      "md": "07-20"
+    },
+    "location": "Launched from Kennedy Space Center, Florida; landed in the Sea of Tranquillity on the Moon",
+    "coords": [
+      -80.6,
+      28.57
+    ],
+    "summary": "Neil Armstrong and Buzz Aldrin became the first humans to land on the Moon, while Michael Collins orbited above.",
+    "background": "The Cold War space race between the United States and the Soviet Union.",
+    "causes": [
+      "Cold War rivalry",
+      "President Kennedy's 1961 goal"
+    ],
+    "developments": [
+      "Lunar module Eagle landed on 20 July (UTC)"
+    ],
+    "participants": [
+      "Neil Armstrong",
+      "Buzz Aldrin",
+      "Michael Collins",
+      "NASA"
+    ],
+    "consequences": [
+      "Five further crewed landings to 1972"
+    ],
+    "significance": "A landmark in human exploration and technology.",
+    "related": [
+      "russian-revolution"
+    ],
+    "sources": [
+      "wp:Apollo_11",
+      "src:nasa"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "kesavananda",
+    "title": "Kesavananda Bharati v. State of Kerala",
+    "category": "Constitutional",
+    "region": "South Asia",
+    "date": {
+      "start": 1973,
+      "md": "04-24"
+    },
+    "location": "Supreme Court of India, New Delhi",
+    "coords": [
+      77.24,
+      28.62
+    ],
+    "summary": "A 13-judge bench held by 7–6 that Parliament can amend any part of the Constitution but cannot alter its 'basic structure'.",
+    "background": "Golaknath (1967) had held that fundamental rights could not be amended; Parliament responded with the 24th, 25th and 29th Amendments.",
+    "causes": [
+      "Conflict between Parliament and judiciary over property rights and amendments"
+    ],
+    "developments": [
+      "Largest bench in the Court's history",
+      "Basic structure doctrine articulated"
+    ],
+    "participants": [
+      "Kesavananda Bharati",
+      "Nani Palkhivala (counsel)",
+      "Chief Justice S. M. Sikri"
+    ],
+    "consequences": [
+      "Basic structure doctrine applied in later cases such as Minerva Mills (1980)"
+    ],
+    "significance": "Cornerstone of Indian constitutional law.",
+    "civs": [
+      "republic-india"
+    ],
+    "india": [
+      "constitution"
+    ],
+    "related": [
+      "first-amendment",
+      "emergency"
+    ],
+    "sources": [
+      "wp:Kesavananda_Bharati_v._State_of_Kerala",
+      "src:supreme-court-india"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "emergency",
+    "title": "The Emergency in India",
+    "category": "Political",
+    "region": "South Asia",
+    "date": {
+      "start": 1975,
+      "end": 1977,
+      "md": "06-25",
+      "endMd": "03-21"
+    },
+    "location": "India",
+    "coords": [
+      77.21,
+      28.61
+    ],
+    "summary": "President Fakhruddin Ali Ahmed proclaimed an internal emergency on the advice of Prime Minister Indira Gandhi; civil liberties were suspended and opposition leaders jailed until elections in 1977.",
+    "background": "The Allahabad High Court had voided Indira Gandhi's 1971 election (12 June 1975); the JP movement was growing.",
+    "causes": [
+      "Allahabad High Court judgment",
+      "Mass opposition protests"
+    ],
+    "developments": [
+      "Press censorship",
+      "42nd Amendment (1976)",
+      "Forced sterilisation campaigns in some areas"
+    ],
+    "participants": [
+      "Indira Gandhi",
+      "Jayaprakash Narayan",
+      "Sanjay Gandhi"
+    ],
+    "consequences": [
+      "Congress defeated in 1977 elections",
+      "44th Amendment (1978) added safeguards against misuse of emergency powers"
+    ],
+    "significance": "The most serious challenge to Indian democracy since independence.",
+    "civs": [
+      "republic-india"
+    ],
+    "india": [
+      "constitution",
+      "modern"
+    ],
+    "related": [
+      "kesavananda"
+    ],
+    "sources": [
+      "wp:The_Emergency_(India)",
+      "brit:Indira Gandhi"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "berlin-wall",
+    "title": "Fall of the Berlin Wall",
+    "category": "Political",
+    "region": "Europe",
+    "date": {
+      "start": 1989,
+      "md": "11-09"
+    },
+    "location": "Berlin",
+    "coords": [
+      13.38,
+      52.52
+    ],
+    "summary": "East German authorities opened border crossings, and crowds began dismantling the Wall that had divided Berlin since 1961.",
+    "background": "Reforms in the Soviet Union and mass protests in East Germany.",
+    "causes": [
+      "Gorbachev's reforms",
+      "Peaceful revolutions in Eastern Europe"
+    ],
+    "developments": [
+      "German reunification on 3 October 1990"
+    ],
+    "participants": [
+      "East German citizens",
+      "GDR government"
+    ],
+    "consequences": [
+      "End of the Cold War division of Europe"
+    ],
+    "significance": "Symbol of the end of the Cold War.",
+    "related": [
+      "ussr-dissolution"
+    ],
+    "sources": [
+      "wp:Fall_of_the_Berlin_Wall",
+      "brit:Berlin Wall"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "www",
+    "title": "World Wide Web proposed",
+    "category": "Technological",
+    "region": "Global",
+    "date": {
+      "start": 1989,
+      "end": 1991,
+      "debated": "Proposed in March 1989; publicly available in 1991; CERN released it royalty-free in 1993."
+    },
+    "location": "CERN, Geneva",
+    "coords": [
+      6.05,
+      46.23
+    ],
+    "summary": "Tim Berners-Lee proposed an information-management system at CERN that became the World Wide Web.",
+    "background": "The internet already connected research networks.",
+    "causes": [
+      "Need to share information among scientists"
+    ],
+    "developments": [
+      "First website (1990–91)",
+      "Release into the public domain by CERN (30 April 1993)"
+    ],
+    "participants": [
+      "Tim Berners-Lee",
+      "Robert Cailliau",
+      "CERN"
+    ],
+    "consequences": [
+      "Digital revolution and the modern internet economy"
+    ],
+    "significance": "Foundation of the digital age.",
+    "related": [
+      "apollo-11"
+    ],
+    "sources": [
+      "wp:World_Wide_Web",
+      "src:cern"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "reforms-1991",
+    "title": "Economic liberalisation in India",
+    "category": "Economic",
+    "region": "South Asia",
+    "date": {
+      "start": 1991,
+      "md": "07-24",
+      "debated": "24 July 1991 is the date of the Union Budget; the rupee devaluation and new industrial policy came the same month."
+    },
+    "location": "New Delhi",
+    "coords": [
+      77.21,
+      28.61
+    ],
+    "summary": "Facing a balance-of-payments crisis, the government of P. V. Narasimha Rao with Finance Minister Manmohan Singh liberalised trade, industry and foreign investment.",
+    "background": "Foreign exchange reserves fell to a few weeks of imports; gold was pledged abroad.",
+    "causes": [
+      "Balance-of-payments crisis",
+      "Limits of the licence-permit system"
+    ],
+    "developments": [
+      "Abolition of most industrial licensing",
+      "Reduction of tariffs",
+      "Opening to foreign direct investment"
+    ],
+    "participants": [
+      "P. V. Narasimha Rao",
+      "Manmohan Singh"
+    ],
+    "consequences": [
+      "Faster economic growth",
+      "Debates on inequality and agrarian distress"
+    ],
+    "significance": "Transformed India's economic model.",
+    "civs": [
+      "republic-india"
+    ],
+    "india": [
+      "modern"
+    ],
+    "related": [
+      "ussr-dissolution"
+    ],
+    "sources": [
+      "wp:Economic_liberalisation_in_India",
+      "brit:India - Economy"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "ussr-dissolution",
+    "title": "Dissolution of the Soviet Union",
+    "category": "Political",
+    "region": "Europe",
+    "date": {
+      "start": 1991,
+      "md": "12-26"
+    },
+    "location": "Moscow",
+    "coords": [
+      37.62,
+      55.75
+    ],
+    "summary": "The Supreme Soviet formally dissolved the USSR a day after Mikhail Gorbachev resigned, ending the Cold War.",
+    "background": "Economic stagnation, nationalist movements and the failed August 1991 coup.",
+    "causes": [
+      "Economic crisis",
+      "Independence movements in Soviet republics",
+      "Failed coup"
+    ],
+    "developments": [
+      "Belovezha Accords (8 December 1991)"
+    ],
+    "participants": [
+      "Mikhail Gorbachev",
+      "Boris Yeltsin"
+    ],
+    "consequences": [
+      "Fifteen independent states",
+      "A unipolar moment in world politics"
+    ],
+    "significance": "End of the Cold War order.",
+    "related": [
+      "berlin-wall",
+      "russian-revolution",
+      "reforms-1991"
+    ],
+    "sources": [
+      "wp:Dissolution_of_the_Soviet_Union",
+      "brit:Soviet Union"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "amendment-73",
+    "title": "73rd Amendment: Panchayati Raj",
+    "category": "Constitutional",
+    "region": "South Asia",
+    "date": {
+      "start": 1993,
+      "md": "04-24",
+      "debated": "Passed in December 1992; came into force on 24 April 1993 (observed as National Panchayati Raj Day)."
+    },
+    "location": "India",
+    "coords": [
+      78.0,
+      22.0
+    ],
+    "summary": "Gave constitutional status to rural local self-government (panchayats), with regular elections and reservation of seats for women, Scheduled Castes and Scheduled Tribes.",
+    "background": "Article 40 (Directive Principles) and earlier committees (Balwant Rai Mehta, Ashok Mehta).",
+    "causes": [
+      "Weakness of local bodies",
+      "Demand for decentralisation"
+    ],
+    "developments": [
+      "Three-tier panchayat system",
+      "State Election Commissions and Finance Commissions"
+    ],
+    "participants": [
+      "Parliament of India",
+      "State legislatures"
+    ],
+    "consequences": [
+      "Millions of elected local representatives, including large numbers of women"
+    ],
+    "significance": "Major deepening of Indian democracy at the grassroots.",
+    "civs": [
+      "republic-india"
+    ],
+    "india": [
+      "constitution",
+      "modern"
+    ],
+    "related": [
+      "first-amendment"
+    ],
+    "sources": [
+      "wp:Seventy-third_Amendment_of_the_Constitution_of_India",
+      "src:legislative-dept"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "neolithic-transition",
+    "title": "Beginnings of agriculture (Neolithic transition)",
+    "category": "Economic",
+    "region": "Middle East",
+    "date": {
+      "start": -10000,
+      "end": -5000,
+      "approx": true,
+      "debated": "Farming began independently at different times in several regions."
+    },
+    "location": "Fertile Crescent; independently in China, Mesoamerica, the Andes, New Guinea and Africa",
+    "coords": [
+      40.0,
+      36.5
+    ],
+    "summary": "The shift from foraging to farming and herding, which began in South-West Asia around 10,000 BCE and happened independently in several other regions.",
+    "background": "After the last Ice Age, a warmer and more stable climate allowed communities to rely more on wild cereals and animals.",
+    "causes": [
+      "Warmer, more stable Holocene climate",
+      "Gradual intensification of wild-plant gathering"
+    ],
+    "developments": [
+      "Domestication of wheat, barley, goats and sheep in South-West Asia",
+      "Permanent villages such as Çatalhöyük and Mehrgarh (from c. 7000 BCE)"
+    ],
+    "participants": [
+      "Early farming communities"
+    ],
+    "consequences": [
+      "Population growth",
+      "Social differentiation and, later, cities",
+      "New diseases from close contact with animals"
+    ],
+    "significance": "The foundation of every later agrarian civilisation.",
+    "interpretations": [
+      {
+        "topic": "Revolution or process?",
+        "views": [
+          "V. Gordon Childe called it the 'Neolithic Revolution'.",
+          "Archaeologists now stress a long process lasting millennia."
+        ]
+      }
+    ],
+    "civs": [
+      "indus"
+    ],
+    "sources": [
+      "wp:Neolithic_Revolution",
+      "brit:Neolithic"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "writing-uruk",
+    "title": "Invention of writing in Mesopotamia",
+    "category": "Cultural",
+    "region": "Middle East",
+    "date": {
+      "start": -3400,
+      "end": -3100,
+      "approx": true
+    },
+    "location": "Uruk, southern Mesopotamia",
+    "coords": [
+      45.64,
+      31.32
+    ],
+    "summary": "Proto-cuneiform tablets from Uruk record the earliest known writing, developed for administration.",
+    "background": "Clay tokens and cylinder seals were already used to record goods.",
+    "causes": [
+      "Growth of temple and city administration",
+      "Need to record rations, goods and labour"
+    ],
+    "developments": [
+      "Proto-cuneiform accounting tablets",
+      "Cuneiform later used for literature, law and letters"
+    ],
+    "participants": [
+      "Scribes and administrators of Uruk"
+    ],
+    "consequences": [
+      "Bureaucracy, law codes, literature and recorded history"
+    ],
+    "significance": "Writing also appeared independently in Egypt, China and Mesoamerica.",
+    "civs": [
+      "sumer"
+    ],
+    "sources": [
+      "wp:Cuneiform",
+      "brit:cuneiform",
+      "src:british-museum"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "fall-of-babylon-539",
+    "title": "Cyrus II takes Babylon",
+    "category": "War",
+    "region": "Middle East",
+    "date": {
+      "start": -539
+    },
+    "location": "Babylon",
+    "coords": [
+      44.42,
+      32.54
+    ],
+    "summary": "The Persian king Cyrus II captured Babylon, ending the Neo-Babylonian empire.",
+    "background": "Nabonidus, the last Babylonian king, had spent years away in Arabia and was unpopular with parts of the priesthood.",
+    "causes": [
+      "Persian expansion after the conquest of Media and Lydia",
+      "Divisions in Babylon"
+    ],
+    "developments": [
+      "Persian victory at Opis",
+      "Babylon entered with little resistance, according to the Babylonian chronicles"
+    ],
+    "participants": [
+      "Cyrus II",
+      "Nabonidus"
+    ],
+    "consequences": [
+      "Babylon became part of the Achaemenid Empire",
+      "Biblical accounts record that exiled Judeans were allowed to return"
+    ],
+    "significance": "Mesopotamian independence ended for centuries; the Cyrus Cylinder presents the conquest in traditional Babylonian terms.",
+    "people": [
+      "cyrus"
+    ],
+    "civs": [
+      "babylon",
+      "achaemenid"
+    ],
+    "sources": [
+      "src:british-museum",
+      "wp:Fall_of_Babylon",
+      "src:herodotus"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "alexander-conquests",
+    "title": "Conquests of Alexander",
+    "category": "War",
+    "region": "Middle East",
+    "date": {
+      "start": -334,
+      "end": -323
+    },
+    "location": "Anatolia to the Punjab",
+    "coords": [
+      44.0,
+      33.0
+    ],
+    "summary": "Alexander of Macedon conquered the Achaemenid Persian Empire and campaigned as far as the Indus.",
+    "background": "Philip II had made Macedon dominant in Greece and planned an invasion of Persia; Alexander inherited the plan in 336 BCE.",
+    "causes": [
+      "Macedonian ambition",
+      "Greek grievances against Persia"
+    ],
+    "developments": [
+      "Battles of Granicus (334), Issus (333) and Gaugamela (331)",
+      "Battle of the Hydaspes against Porus (326)",
+      "His army refused to advance beyond the Beas"
+    ],
+    "participants": [
+      "Alexander",
+      "Darius III",
+      "Porus"
+    ],
+    "consequences": [
+      "Hellenistic kingdoms after his death",
+      "Greek presence in Bactria and north-west India"
+    ],
+    "significance": "Began the Hellenistic age, linking the Mediterranean and western Asia.",
+    "people": [
+      "alexander"
+    ],
+    "civs": [
+      "ancient-greece",
+      "achaemenid"
+    ],
+    "related": [
+      "marathon"
+    ],
+    "sources": [
+      "wp:Wars_of_Alexander_the_Great",
+      "brit:Alexander the Great"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "punic-wars",
+    "title": "Punic Wars",
+    "category": "War",
+    "region": "Europe",
+    "date": {
+      "start": -264,
+      "end": -146
+    },
+    "location": "Western Mediterranean",
+    "coords": [
+      10.32,
+      36.85
+    ],
+    "summary": "Three wars between Rome and Carthage for control of the western Mediterranean.",
+    "background": "Rome had united Italy; Carthage held a maritime empire in North Africa, Spain and Sicily.",
+    "causes": [
+      "Rivalry over Sicily",
+      "Expansion of both powers"
+    ],
+    "developments": [
+      "First Punic War over Sicily (264–241)",
+      "Hannibal's invasion of Italy (218–202), defeated at Zama",
+      "Destruction of Carthage (146)"
+    ],
+    "participants": [
+      "Rome",
+      "Carthage",
+      "Hannibal",
+      "Scipio Africanus"
+    ],
+    "consequences": [
+      "Roman dominance of the Mediterranean",
+      "Influx of wealth and slaves into Italy"
+    ],
+    "significance": "Transformed Rome into an imperial power.",
+    "civs": [
+      "roman-republic"
+    ],
+    "sources": [
+      "wp:Punic_Wars",
+      "brit:Punic Wars",
+      "src:beard-spqr"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "constantinople-founded",
+    "title": "Dedication of Constantinople",
+    "category": "Political",
+    "region": "Europe",
+    "date": {
+      "start": 330,
+      "md": "05-11"
+    },
+    "location": "Byzantium (Istanbul)",
+    "coords": [
+      28.98,
+      41.01
+    ],
+    "summary": "Constantine I dedicated his new capital on the site of Byzantium.",
+    "background": "Constantine had become sole emperor in 324 and wanted a capital closer to the empire's eastern frontiers.",
+    "causes": [
+      "Strategic position between Europe and Asia",
+      "Imperial prestige"
+    ],
+    "developments": [
+      "Massive building programme",
+      "Senate and court institutions established"
+    ],
+    "participants": [
+      "Constantine I"
+    ],
+    "consequences": [
+      "The political centre of the empire shifted east"
+    ],
+    "significance": "Capital of the eastern Roman Empire for over 1,100 years.",
+    "people": [
+      "constantine"
+    ],
+    "civs": [
+      "roman-empire",
+      "byzantine"
+    ],
+    "related": [
+      "fall-constantinople"
+    ],
+    "sources": [
+      "wp:Constantinople",
+      "brit:Constantinople"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "chola-srivijaya",
+    "title": "Chola expedition to Srivijaya",
+    "category": "War",
+    "region": "Southeast Asia",
+    "date": {
+      "start": 1025,
+      "approx": true
+    },
+    "location": "Strait of Malacca region",
+    "coords": [
+      101.0,
+      3.0
+    ],
+    "summary": "Rajendra I's inscriptions claim raids on ports of the Srivijaya maritime state in South-East Asia.",
+    "background": "Chola and Srivijayan interests clashed over Bay of Bengal and Strait of Malacca trade.",
+    "causes": [
+      "Control of maritime trade",
+      "Royal prestige"
+    ],
+    "developments": [
+      "Inscriptions list ports attacked, including Kadaram (Kedah)"
+    ],
+    "participants": [
+      "Rajendra I",
+      "Srivijaya"
+    ],
+    "consequences": [
+      "Chola influence on regional trade",
+      "No lasting territorial rule"
+    ],
+    "significance": "A rare medieval overseas military campaign launched from India.",
+    "interpretations": [
+      {
+        "topic": "Motive",
+        "views": [
+          "Protection of Tamil merchants' trade.",
+          "Prestige and plunder."
+        ]
+      }
+    ],
+    "people": [
+      "rajendra-chola"
+    ],
+    "civs": [
+      "chola"
+    ],
+    "india": [
+      "dynasties"
+    ],
+    "sources": [
+      "src:sastri-cholas",
+      "wp:Chola_invasion_of_Srivijaya"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "delhi-sultanate-founded",
+    "title": "Founding of the Delhi Sultanate",
+    "category": "Political",
+    "region": "South Asia",
+    "date": {
+      "start": 1206
+    },
+    "location": "Delhi and Lahore",
+    "coords": [
+      77.21,
+      28.61
+    ],
+    "summary": "After Muhammad of Ghor's death, his general Qutb ud-Din Aibak ruled independently, beginning the Delhi Sultanate.",
+    "background": "Ghurid victory over Prithviraj Chauhan at the second battle of Tarain (1192) opened north India.",
+    "causes": [
+      "Ghurid conquests",
+      "Muhammad of Ghor's death without a clear successor"
+    ],
+    "developments": [
+      "Aibak's rule from Lahore",
+      "Iltutmish consolidated the sultanate from Delhi"
+    ],
+    "participants": [
+      "Qutb ud-Din Aibak",
+      "Iltutmish"
+    ],
+    "consequences": [
+      "Three centuries of sultanate rule in north India"
+    ],
+    "significance": "The beginning of a new political and cultural order in north India.",
+    "civs": [
+      "delhi-sultanate",
+      "rajput"
+    ],
+    "related": [
+      "panipat-1526"
+    ],
+    "india": [
+      "dynasties"
+    ],
+    "sources": [
+      "src:jackson-1999",
+      "wp:Delhi_Sultanate"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "sack-of-baghdad",
+    "title": "Mongol sack of Baghdad",
+    "category": "War",
+    "region": "Middle East",
+    "date": {
+      "start": 1258,
+      "md": "02-10"
+    },
+    "location": "Baghdad",
+    "coords": [
+      44.36,
+      33.31
+    ],
+    "summary": "Hülegü's Mongol army captured Baghdad and executed the last Abbasid caliph in the city.",
+    "background": "The Great Khan Möngke sent his brother Hülegü west; the caliph al-Musta'sim refused to submit.",
+    "causes": [
+      "Mongol expansion into the Middle East",
+      "Refusal to submit"
+    ],
+    "developments": [
+      "Siege from late January 1258",
+      "Massacre and destruction after the city's surrender"
+    ],
+    "participants": [
+      "Hülegü",
+      "al-Musta'sim"
+    ],
+    "consequences": [
+      "End of the Abbasid caliphate in Baghdad",
+      "Loss of life and of libraries"
+    ],
+    "significance": "A traumatic event in Islamic history, though historians now reject the idea that it ended Islamic science.",
+    "civs": [
+      "abbasid",
+      "mongol"
+    ],
+    "related": [
+      "baghdad-founded"
+    ],
+    "sources": [
+      "wp:Siege_of_Baghdad_(1258)",
+      "brit:Baghdad"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "mansa-musa-hajj",
+    "title": "Mansa Musa's pilgrimage to Mecca",
+    "category": "Religious",
+    "region": "Africa",
+    "date": {
+      "start": 1324
+    },
+    "location": "Mali to Cairo and Mecca",
+    "coords": [
+      31.24,
+      30.04
+    ],
+    "summary": "The ruler of Mali travelled through Cairo with a large retinue and spent gold so lavishly that writers recorded its effect on the market.",
+    "background": "Mali's kings had adopted Islam, and the hajj was an obligation for those able to make it.",
+    "causes": [
+      "Religious duty",
+      "Royal prestige"
+    ],
+    "developments": [
+      "Stay in Cairo described by al-Umari",
+      "Return with scholars and the architect al-Sahili"
+    ],
+    "participants": [
+      "Mansa Musa"
+    ],
+    "consequences": [
+      "Mali's wealth became famous; it appears on the Catalan Atlas (1375)"
+    ],
+    "significance": "Linked West Africa more closely to the wider Islamic world.",
+    "people": [
+      "mansa-musa"
+    ],
+    "civs": [
+      "mali"
+    ],
+    "sources": [
+      "src:levtzion-1973",
+      "wp:Mansa_Musa"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "vasco-da-gama",
+    "title": "Vasco da Gama reaches Calicut",
+    "category": "Economic",
+    "region": "South Asia",
+    "date": {
+      "start": 1498,
+      "md": "05-20"
+    },
+    "location": "Calicut (Kozhikode), Kerala",
+    "coords": [
+      75.78,
+      11.25
+    ],
+    "summary": "A Portuguese fleet reached India by sailing around Africa.",
+    "background": "Indian Ocean trade was already dense and run by Indian, Arab, Persian, Swahili and other merchants.",
+    "causes": [
+      "Portuguese search for direct access to spices",
+      "Advances in navigation"
+    ],
+    "developments": [
+      "Rounding of the Cape of Good Hope",
+      "Arrival at Calicut, ruled by the Zamorin"
+    ],
+    "participants": [
+      "Vasco da Gama",
+      "The Zamorin of Calicut"
+    ],
+    "consequences": [
+      "Portuguese fortified trading posts, including Goa (1510)",
+      "Armed European entry into Indian Ocean trade"
+    ],
+    "significance": "Opened a direct sea route from Europe to Asia.",
+    "related": [
+      "columbus-1492",
+      "plassey"
+    ],
+    "india": [
+      "dynasties"
+    ],
+    "sources": [
+      "wp:Vasco_da_Gama",
+      "brit:Vasco da Gama"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "de-revolutionibus",
+    "title": "Copernicus publishes De revolutionibus",
+    "category": "Scientific",
+    "region": "Europe",
+    "date": {
+      "start": 1543
+    },
+    "location": "Nuremberg",
+    "coords": [
+      11.08,
+      49.45
+    ],
+    "summary": "Copernicus's model placing the Sun near the centre of the universe was published in the year of his death.",
+    "background": "The Earth-centred Ptolemaic system, refined by Islamic astronomers, was the standard model in Europe.",
+    "causes": [
+      "Problems with Ptolemaic models",
+      "Humanist interest in ancient astronomy"
+    ],
+    "developments": [
+      "Printed by Johannes Petreius with an unsigned preface by Andreas Osiander"
+    ],
+    "participants": [
+      "Nicolaus Copernicus",
+      "Georg Joachim Rheticus"
+    ],
+    "consequences": [
+      "Debate on cosmology; later work by Kepler and Galileo"
+    ],
+    "significance": "Conventional start of the Scientific Revolution.",
+    "people": [
+      "copernicus",
+      "galileo"
+    ],
+    "related": [
+      "printing-press"
+    ],
+    "sources": [
+      "wp:De_revolutionibus_orbium_coelestium",
+      "brit:Nicolaus Copernicus"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "eic-charter",
+    "title": "English East India Company chartered",
+    "category": "Economic",
+    "region": "Europe",
+    "date": {
+      "start": 1600,
+      "md": "12-31"
+    },
+    "location": "London",
+    "coords": [
+      -0.09,
+      51.51
+    ],
+    "summary": "Elizabeth I granted a charter giving the Company a monopoly of English trade east of the Cape of Good Hope.",
+    "background": "Dutch and Portuguese competition in the Asian spice trade prompted London merchants to form a joint-stock company.",
+    "causes": [
+      "Profits of the spice trade",
+      "Rivalry with the Dutch"
+    ],
+    "developments": [
+      "Factories at Surat, Madras, Bombay and Calcutta over the 17th century"
+    ],
+    "participants": [
+      "London merchants",
+      "Elizabeth I"
+    ],
+    "consequences": [
+      "Eventually territorial rule in India after Plassey (1757)"
+    ],
+    "significance": "The origin of British power in South Asia.",
+    "civs": [
+      "british-india",
+      "british-empire"
+    ],
+    "related": [
+      "plassey"
+    ],
+    "india": [
+      "dynasties"
+    ],
+    "sources": [
+      "wp:East_India_Company",
+      "brit:East India Company",
+      "src:british-library"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "principia",
+    "title": "Newton's Principia published",
+    "category": "Scientific",
+    "region": "Europe",
+    "date": {
+      "start": 1687,
+      "md": "07-05"
+    },
+    "location": "London",
+    "coords": [
+      -0.13,
+      51.51
+    ],
+    "summary": "Isaac Newton set out his laws of motion and universal gravitation.",
+    "background": "Kepler had described planetary orbits and Galileo terrestrial motion; Edmond Halley encouraged and paid for publication.",
+    "causes": [
+      "Debates on planetary motion at the Royal Society"
+    ],
+    "developments": [
+      "Three books covering motion, fluids and the 'system of the world'"
+    ],
+    "participants": [
+      "Isaac Newton",
+      "Edmond Halley"
+    ],
+    "consequences": [
+      "A unified mechanics of earth and heavens"
+    ],
+    "significance": "Capstone of the Scientific Revolution.",
+    "people": [
+      "newton"
+    ],
+    "related": [
+      "de-revolutionibus"
+    ],
+    "sources": [
+      "wp:Philosophiæ_Naturalis_Principia_Mathematica",
+      "brit:Principia"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "sati-regulation",
+    "title": "Bengal Sati Regulation (Regulation XVII of 1829)",
+    "category": "Political",
+    "region": "South Asia",
+    "date": {
+      "start": 1829,
+      "md": "12-04"
+    },
+    "location": "Calcutta",
+    "coords": [
+      88.36,
+      22.57
+    ],
+    "summary": "Governor-General William Bentinck's regulation declared sati illegal in the Bengal Presidency.",
+    "background": "Reformers including Rammohun Roy had campaigned for years; orthodox groups opposed a ban.",
+    "causes": [
+      "Reform campaigns",
+      "Official debate on colonial intervention in religious practice"
+    ],
+    "developments": [
+      "Orthodox petitioners appealed to the Privy Council, which rejected the appeal in 1832"
+    ],
+    "participants": [
+      "William Bentinck",
+      "Rammohun Roy"
+    ],
+    "consequences": [
+      "Similar regulations followed in other presidencies"
+    ],
+    "significance": "A landmark in debates on social reform under colonial rule.",
+    "interpretations": [
+      {
+        "topic": "Colonial reform",
+        "views": [
+          "Presented at the time as a humanitarian reform.",
+          "Historians such as Lata Mani have examined how officials and reformers framed women's lives without women's voices."
+        ]
+      }
+    ],
+    "people": [
+      "rammohun-roy"
+    ],
+    "civs": [
+      "british-india"
+    ],
+    "india": [
+      "modern"
+    ],
+    "sources": [
+      "wp:Bengal_Sati_Regulation,_1829",
+      "src:bose-jalal"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "versailles",
+    "title": "Treaty of Versailles",
+    "category": "Treaty",
+    "region": "Europe",
+    "date": {
+      "start": 1919,
+      "md": "06-28"
+    },
+    "location": "Versailles, France",
+    "coords": [
+      2.12,
+      48.8
+    ],
+    "summary": "Peace treaty between the Allies and Germany after the First World War, with territorial losses, disarmament and reparations.",
+    "background": "The Paris Peace Conference was dominated by Britain, France, the United States and Italy; Germany was not a negotiating party.",
+    "causes": [
+      "German defeat in 1918"
+    ],
+    "developments": [
+      "Article 231 ('war guilt' clause)",
+      "Covenant of the League of Nations included in the treaty",
+      "India signed as part of the British Empire delegation"
+    ],
+    "participants": [
+      "Allied powers",
+      "Germany"
+    ],
+    "consequences": [
+      "League of Nations",
+      "Resentment exploited by German nationalists"
+    ],
+    "significance": "Many historians link its legacy to the origins of the Second World War.",
+    "interpretations": [
+      {
+        "topic": "Too harsh or too weak?",
+        "views": [
+          "John Maynard Keynes condemned it as a harsh peace.",
+          "Later historians argue it was neither as harsh nor as decisive as often claimed."
+        ]
+      }
+    ],
+    "related": [
+      "ww1",
+      "ww2"
+    ],
+    "sources": [
+      "wp:Treaty_of_Versailles",
+      "brit:Treaty of Versailles"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "cold-war",
+    "title": "Cold War",
+    "category": "Political",
+    "region": "Global",
+    "date": {
+      "start": 1947,
+      "end": 1991,
+      "approx": "start"
+    },
+    "location": "Global",
+    "coords": [
+      13.4,
+      52.52
+    ],
+    "summary": "Geopolitical rivalry between the US-led and Soviet-led blocs, fought through alliances, proxy wars and an arms race.",
+    "background": "Wartime cooperation between the Western Allies and the Soviet Union broke down over the future of Europe after 1945.",
+    "causes": [
+      "Ideological conflict",
+      "Competing visions for post-war Europe",
+      "Nuclear weapons"
+    ],
+    "developments": [
+      "Korean War",
+      "Cuban Missile Crisis (1962)",
+      "Vietnam War",
+      "Space race",
+      "Non-Aligned Movement, with India among its founders"
+    ],
+    "participants": [
+      "United States",
+      "Soviet Union",
+      "NATO and Warsaw Pact states",
+      "Non-aligned states"
+    ],
+    "consequences": [
+      "Dissolution of the Soviet Union (1991)"
+    ],
+    "significance": "Defined global politics for over four decades.",
+    "interpretations": [
+      {
+        "topic": "Whose Cold War?",
+        "views": [
+          "Traditional accounts centre on Europe.",
+          "Global histories (e.g. Odd Arne Westad) stress its violent effects in Asia, Africa and Latin America."
+        ]
+      }
+    ],
+    "related": [
+      "ww2",
+      "apollo-11",
+      "berlin-wall",
+      "ussr-dissolution"
+    ],
+    "sources": [
+      "wp:Cold_War",
+      "brit:Cold War"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "indo-pak-1971",
+    "title": "Indo-Pakistani War of 1971 and the creation of Bangladesh",
+    "category": "War",
+    "region": "South Asia",
+    "date": {
+      "start": 1971,
+      "md": "12-03",
+      "end": 1971,
+      "endMd": "12-16"
+    },
+    "location": "Eastern and western borders, Bay of Bengal, Arabian Sea",
+    "coords": [
+      90.41,
+      23.81
+    ],
+    "summary": "War between India and Pakistan during the Bangladesh Liberation War, ending with the surrender of Pakistani forces in Dhaka.",
+    "background": "Pakistan's military crackdown in East Pakistan from March 1971 caused mass killing and some 10 million refugees to flee to India.",
+    "causes": [
+      "Crisis in East Pakistan",
+      "Refugee influx into India"
+    ],
+    "developments": [
+      "Indian naval attack on Karachi on the night of 4–5 December, commemorated as Navy Day",
+      "Surrender in Dhaka on 16 December 1971"
+    ],
+    "participants": [
+      "India",
+      "Pakistan",
+      "Mukti Bahini"
+    ],
+    "consequences": [
+      "Independence of Bangladesh",
+      "Simla Agreement (1972)"
+    ],
+    "significance": "Redrew the map of South Asia.",
+    "civs": [
+      "republic-india"
+    ],
+    "related": [
+      "independence-1947",
+      "cold-war"
+    ],
+    "india": [
+      "modern"
+    ],
+    "sources": [
+      "wp:Indo-Pakistani_war_of_1971",
+      "brit:Indo-Pakistani War of 1971"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "apartheid-ends",
+    "title": "South Africa's first democratic election",
+    "category": "Political",
+    "region": "Africa",
+    "date": {
+      "start": 1994,
+      "md": "04-27"
+    },
+    "location": "South Africa",
+    "coords": [
+      28.19,
+      -25.75
+    ],
+    "summary": "South Africans of all races voted together for the first time; Nelson Mandela became president.",
+    "background": "Apartheid laws had enforced racial segregation since 1948; negotiations followed Mandela's release in 1990.",
+    "causes": [
+      "Decades of resistance",
+      "International sanctions",
+      "Negotiated transition"
+    ],
+    "developments": [
+      "Multi-party negotiations (CODESA)",
+      "Election from 26 to 29 April 1994"
+    ],
+    "participants": [
+      "Nelson Mandela",
+      "F. W. de Klerk",
+      "African National Congress"
+    ],
+    "consequences": [
+      "Truth and Reconciliation Commission (1996)",
+      "New constitution (1996)"
+    ],
+    "significance": "Ended legalised racial segregation in South Africa.",
+    "people": [
+      "mandela"
+    ],
+    "related": [
+      "cold-war"
+    ],
+    "sources": [
+      "wp:1994_South_African_general_election",
+      "brit:apartheid"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  }
+]

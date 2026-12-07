@@ -1,0 +1,21 @@
+name = "tenderlens"
+compatibility_date = "2026-11-16"
+pages_build_output_dir = "out"
+
+[vars]
+# Model names change; check https://ai.google.dev/gemini-api/docs/models before deploying.
+GEMINI_MODEL = "gemini-3.8-flash"
+MAX_UPLOAD_BYTES = "15728640"
+AI_DAILY_LIMIT = "200"
+
+# D1: tender metadata, analyses, checklists, company profile, activity, rate-limit counters.
+[[d1_databases]]
+binding = "DB"
+database_name = "tenderlens"
+database_id = "3c9d7ac2-6e79-41a6-9777-f53bded33fb3"
+migrations_dir = "migrations"
+
+# R2: uploaded tender files, extracted page text, generated reports.
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "tenderlens-files"

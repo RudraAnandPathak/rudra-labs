@@ -1,0 +1,337 @@
+{
+ "base": "http://127.0.0.1:8788",
+ "passed": 66,
+ "total": 66,
+ "results": [
+  {
+   "test": "[desktop] / renders",
+   "passed": true,
+   "detail": "5.0s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[desktop] /explorer renders",
+   "passed": true,
+   "detail": "3.0s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[desktop] /atmosphere renders",
+   "passed": true,
+   "detail": "3.4s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[desktop] /forests renders",
+   "passed": true,
+   "detail": "2.6s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[desktop] /oceans renders",
+   "passed": true,
+   "detail": "2.4s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[desktop] /wildfires renders",
+   "passed": true,
+   "detail": "2.6s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[desktop] /climate renders",
+   "passed": true,
+   "detail": "1.7s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[desktop] /water renders",
+   "passed": true,
+   "detail": "3.5s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[desktop] /risk renders",
+   "passed": true,
+   "detail": "1.5s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[desktop] /history renders",
+   "passed": true,
+   "detail": "0.9s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[desktop] /assistant renders",
+   "passed": true,
+   "detail": "0.9s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[desktop] /data renders",
+   "passed": true,
+   "detail": "1.4s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[desktop] /methodology renders",
+   "passed": true,
+   "detail": "0.9s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[desktop] /no-such-page renders",
+   "passed": true,
+   "detail": "0.7s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[tablet] / renders",
+   "passed": true,
+   "detail": "4.3s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[tablet] /explorer renders",
+   "passed": true,
+   "detail": "2.0s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[tablet] /atmosphere renders",
+   "passed": true,
+   "detail": "3.7s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[tablet] /forests renders",
+   "passed": true,
+   "detail": "2.5s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[tablet] /oceans renders",
+   "passed": true,
+   "detail": "2.4s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[tablet] /wildfires renders",
+   "passed": true,
+   "detail": "2.2s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[tablet] /climate renders",
+   "passed": true,
+   "detail": "1.7s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[tablet] /water renders",
+   "passed": true,
+   "detail": "3.7s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[tablet] /risk renders",
+   "passed": true,
+   "detail": "1.5s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[tablet] /history renders",
+   "passed": true,
+   "detail": "0.9s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[tablet] /assistant renders",
+   "passed": true,
+   "detail": "0.9s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[tablet] /data renders",
+   "passed": true,
+   "detail": "1.0s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[tablet] /methodology renders",
+   "passed": true,
+   "detail": "0.9s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[tablet] /no-such-page renders",
+   "passed": true,
+   "detail": "0.6s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[mobile] / renders",
+   "passed": true,
+   "detail": "1.2s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[mobile] /explorer renders",
+   "passed": true,
+   "detail": "1.9s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[mobile] /atmosphere renders",
+   "passed": true,
+   "detail": "2.3s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[mobile] /forests renders",
+   "passed": true,
+   "detail": "2.1s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[mobile] /oceans renders",
+   "passed": true,
+   "detail": "2.1s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[mobile] /wildfires renders",
+   "passed": true,
+   "detail": "2.0s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[mobile] /climate renders",
+   "passed": true,
+   "detail": "1.6s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[mobile] /water renders",
+   "passed": true,
+   "detail": "2.7s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[mobile] /risk renders",
+   "passed": true,
+   "detail": "1.5s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[mobile] /history renders",
+   "passed": true,
+   "detail": "0.9s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[mobile] /assistant renders",
+   "passed": true,
+   "detail": "0.9s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[mobile] /data renders",
+   "passed": true,
+   "detail": "1.0s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[mobile] /methodology renders",
+   "passed": true,
+   "detail": "0.9s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "[mobile] /no-such-page renders",
+   "passed": true,
+   "detail": "0.6s; h1=True; errors=[]; alerts=[]; overflow=0px"
+  },
+  {
+   "test": "every primary navigation item opens a working page",
+   "passed": true,
+   "detail": "12 links; failures []"
+  },
+  {
+   "test": "overview: 9 indicator cards and WebGL globe",
+   "passed": true,
+   "detail": "9 indicator cards; globe ready"
+  },
+  {
+   "test": "overview: live daily CO\u2082 from the Pages Function",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "explorer: toggling NDVI requests GIBS tiles",
+   "passed": true,
+   "detail": "13 NDVI tile requests"
+  },
+  {
+   "test": "explorer: date range validation",
+   "passed": true,
+   "detail": "warning shown=True, cleared=True"
+  },
+  {
+   "test": "explorer: environmental hotspots overlay loads",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "explorer: map click returns NASA POWER climate and CAMS air quality",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "explorer: compare mode shows a second map",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "explorer: country search shows country indicators",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "atmosphere: indicator switching, charts and period selector",
+   "passed": true,
+   "detail": "switched=True; 5 chart canvases"
+  },
+  {
+   "test": "wildfires: FIRMS query honestly reports 'Awaiting credentials' without a key",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "climate: CMIP6 projections table rendered",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "risk: ranking, adjustable weights and explanation",
+   "passed": true,
+   "detail": "169 countries ranked; explanation=True"
+  },
+  {
+   "test": "history: input validation and country analysis",
+   "passed": true,
+   "detail": "reversed range rejected=True; country analysis=True"
+  },
+  {
+   "test": "assistant: answers with labelled sections and cited sources",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "data observatory: datasets, live checks, layers and expandable validation",
+   "passed": true,
+   "detail": "42 table rows"
+  },
+  {
+   "test": "no uncaught page errors during interactions",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "test": "API down: overview renders with CO\u2082 marked offline",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "API down: assistant falls back to in-browser retrieval",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "API down: data observatory explains live checks are unavailable",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "missing dataset: explorer shows an error with a retry button",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "empty search result explains missing small territories",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "test": "API down: no uncaught errors",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "test": "performance: overview first contentful paint < 2.5 s (local)",
+   "passed": true,
+   "detail": "FCP 192 ms, DOMContentLoaded 72 ms, same-origin transfer 1002 KiB"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "ES2022"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "composite": true,
+    "tsBuildInfoFile": "./node_modules/.tmp/fn.tsbuildinfo",
+    "types": [
+      "@cloudflare/workers-types",
+      "geojson"
+    ],
+    "resolveJsonModule": true
+  },
+  "include": [
+    "functions",
+    "src/content",
+    "src/lib/search.ts",
+    "src/lib/sources.ts"
+  ],
+  "exclude": [
+    "src/**/*.test.ts"
+  ]
+}

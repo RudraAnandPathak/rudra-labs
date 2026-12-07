@@ -1,0 +1,17 @@
+# OrbitWatch — Cloudflare Pages project configuration
+name = "orbitwatch"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-01"
+
+# KV namespace that caches CelesTrak data (create it once — see docs/DEPLOY.md
+# and paste the id below).
+[[kv_namespaces]]
+binding = "ORBIT_KV"
+id = "28acb7f93f49494284a481c88d47f69a"
+
+[vars]
+# Optional: pin a Gemini model. Leave empty to use the built-in fallback list.
+GEMINI_MODEL = ""
+
+# Secret (never commit): GEMINI_API_KEY
+#   npx wrangler pages secret put GEMINI_API_KEY --project-name orbitwatch

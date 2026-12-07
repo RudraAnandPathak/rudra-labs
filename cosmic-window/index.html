@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cosmic Window — Live NASA Data</title>
+  <meta name="google-site-verification" content="TFb-i40vkFzXYCe7Y4-boBwma5RpiQnWXaUt_9VhruY" />
+  <meta name="description" content="Astronomy Picture of the Day, near-Earth asteroids, Earth from deep space and the NASA image library — live from NASA's open APIs.">
+  <meta property="og:title" content="Cosmic Window — Live NASA Data">
+  <meta property="og:description" content="Astronomy Picture of the Day, near-Earth asteroids, Earth from deep space and NASA's image library, live from NASA's open APIs.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#04060d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff7a45'/%3E%3Cstop offset='1' stop-color='%236aa8ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='16' cy='16' r='14' fill='url(%23g)'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="nebula" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top"><span class="logo-dot" aria-hidden="true"></span>Cosmic Window</a>
+    <nav class="pill-nav" aria-label="Sections">
+      <a href="#apod">Picture of the Day</a>
+      <a href="#asteroids">Asteroids</a>
+      <a href="#earth">Earth</a>
+      <a href="#library">Library</a>
+      <a href="#game">Play</a>
+    </nav>
+    <button class="key-btn ghost" id="keyBtn" type="button" aria-haspopup="dialog">API key</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Live from NASA open data</p>
+        <h1>See the universe <em>as it happens.</em></h1>
+        <p class="lede">Today's astronomy picture, asteroids passing Earth this week, our planet from a million miles away, and NASA's public image archive, all pulled live from NASA's APIs.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#apod">Today's picture</a>
+          <a class="btn ghost" href="#asteroids">Track asteroids</a>
+        </div>
+        <ul class="status" aria-label="Data feed status">
+          <li data-src="apod" data-label="Picture of the Day" data-state="loading"><i></i><span>Picture of the Day</span></li>
+          <li data-src="neo" data-label="Asteroids" data-state="loading"><i></i><span>Asteroids</span></li>
+          <li data-src="epic" data-label="Earth" data-state="loading"><i></i><span>Earth</span></li>
+          <li data-src="lib" data-label="Image library" data-state="loading"><i></i><span>Image library</span></li>
+        </ul>
+      </div>
+      <div class="hero-scene" aria-hidden="true"><canvas id="planet"></canvas></div>
+      <a class="scroll-cue" href="#apod" aria-label="Scroll to the Astronomy Picture of the Day"><span></span></a>
+    </section>
+
+    <!-- APOD -->
+    <section id="apod" class="panel reveal">
+      <div class="panel-head">
+        <div>
+          <p class="kicker">01 · Deep sky</p>
+          <h2>Astronomy Picture of the Day</h2>
+          <p class="sub">A new image or video of our universe every day since 1995.</p>
+        </div>
+        <form class="controls" id="apodForm">
+          <label for="apodDate" class="sr-only">Date</label>
+          <input type="date" id="apodDate" min="1995-06-16">
+          <button type="submit">Go</button>
+          <button type="button" id="apodRandom" class="ghost">Random</button>
+        </form>
+      </div>
+      <div id="apodOut" class="apod" aria-live="polite"></div>
+    </section>
+
+    <!-- Asteroids -->
+    <section id="asteroids" class="panel reveal">
+      <div class="panel-head">
+        <div>
+          <p class="kicker">02 · Close approaches</p>
+          <h2>Asteroids passing Earth</h2>
+          <p class="sub">Near-Earth objects making a close approach in the next 7 days. 1 LD (lunar distance) is the distance to the Moon.</p>
+        </div>
+        <div class="controls">
+          <label class="check"><input type="checkbox" id="hazOnly"> Potentially hazardous only</label>
+        </div>
+      </div>
+      <div class="neo-top">
+        <div class="radar-wrap">
+          <canvas id="neoViz" role="img" aria-label="Radar view of asteroids passing Earth"></canvas>
+          <div id="radarTip" class="tip" hidden></div>
+          <p class="radar-legend"><span class="dot safe"></span>Safe pass <span class="dot haz"></span>Potentially hazardous <span class="muted">· distance on a log scale · hover a dot</span></p>
+        </div>
+        <div id="neoStats" class="stats"></div>
+      </div>
+      <div id="neoOut" aria-live="polite"></div>
+    </section>
+
+    <!-- EPIC -->
+    <section id="earth" class="panel reveal">
+      <div class="panel-head">
+        <div>
+          <p class="kicker">03 · Home</p>
+          <h2>Earth from a million miles away</h2>
+          <p class="sub">Latest full-disc images from the EPIC camera on NOAA's DSCOVR satellite, parked between Earth and the Sun.</p>
+        </div>
+      </div>
+      <div id="epicOut" class="epic" aria-live="polite"></div>
+    </section>
+
+    <!-- Image library -->
+    <section id="library" class="panel reveal">
+      <div class="panel-head">
+        <div>
+          <p class="kicker">04 · Archive</p>
+          <h2>NASA Image Library</h2>
+          <p class="sub">Search NASA's public archive of mission photos and imagery.</p>
+        </div>
+        <form class="controls" id="libForm" role="search">
+          <label for="libQ" class="sr-only">Search NASA images</label>
+          <input type="search" id="libQ" placeholder="e.g. Artemis, Saturn, nebula" value="Artemis II">
+          <button type="submit">Search</button>
+        </form>
+      </div>
+      <div id="libOut" class="grid" aria-live="polite"></div>
+      <div class="more-wrap"><button id="libMore" class="ghost" hidden>Load more</button></div>
+    </section>
+
+        <!-- Game -->
+    <section id="game" class="panel reveal">
+      <div class="panel-head">
+        <div>
+          <p class="kicker">05 · Play</p>
+          <h2>Asteroid Defender</h2>
+          <p class="sub">Defend Earth from this week's real asteroids. Every rock's name, size and speed come from NASA's live data.</p>
+        </div>
+        <div class="game-hud" aria-label="Game status">
+          <span>Score <b id="gScore">0</b></span>
+          <span>Best <b id="gBest">0</b></span>
+          <span>Wave <b id="gWave">1</b></span>
+          <span>Shields <span class="pips" id="gShields" role="img"></span></span>
+        </div>
+      </div>
+      <div class="game-wrap" id="gameWrap">
+        <canvas id="gameCanvas" tabindex="-1" aria-label="Asteroid Defender game board"></canvas>
+        <div class="game-overlay" id="gameOverlay" role="dialog" aria-labelledby="gameTitle" aria-describedby="gameText">
+          <div class="game-card">
+            <h3 id="gameTitle">Asteroid Defender</h3>
+            <p id="gameText" aria-live="polite">Move with your mouse, your finger, or the arrow keys (A / D). Your ship fires automatically. Don't let any rock reach Earth. Press P or Esc to pause.</p>
+            <p class="game-note" id="gameNote"></p>
+            <button id="gameBtn" type="button">Start mission</button>
+          </div>
+        </div>
+      </div>
+      <div class="game-foot">
+        <h3 class="log-title">Captured this run</h3>
+        <ol class="game-log" id="gLog" aria-label="Recently destroyed asteroids"></ol>
+      </div>
+    </section>
+
+    <section id="about" class="panel reveal">
+      <p class="kicker">Under the hood</p>
+      <h2>How it's built</h2>
+      <p class="sub">A dependency-free front end: plain HTML, CSS and JavaScript, no framework and no build step.</p>
+      <ul class="about-grid">
+        <li><b>3D scene on canvas</b> A perspective starfield with real depth and parallax, plus a depth-sorted ringed planet, drawn without a 3D library.</li>
+        <li><b>Four NASA APIs</b> APOD, NeoWs, EPIC and the Image Library, with timeouts, rate-limit messages and a backup source for Earth imagery.</li>
+        <li><b>A game on real data</b> Asteroid Defender turns this week's live asteroid feed into gameplay: real names, sizes and speeds.</li>
+        <li><b>Handles NASA's 2026 APOD migration</b> including the new date-slug routes and HTML-formatted fields.</li>
+        <li><b>Safe and accessible</b> API text is never injected as HTML, URLs are checked, controls are keyboard-friendly, and motion is switched off for visitors who prefer reduced motion.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <!-- TODO: add your name and links here, e.g. <p>Designed and built by <a href="https://github.com/you">Your Name</a></p> -->
+    <p>Data: <a href="https://api.nasa.gov/" target="_blank" rel="noopener">NASA Open APIs</a>,
+      <a href="https://science.nasa.gov/apod/" target="_blank" rel="noopener">APOD</a>,
+      <a href="https://epic.gsfc.nasa.gov/" target="_blank" rel="noopener">EPIC</a>,
+      <a href="https://images.nasa.gov/" target="_blank" rel="noopener">NASA Image and Video Library</a>.
+      This site is not affiliated with or endorsed by NASA.</p>
+  </footer>
+
+  <!-- API key dialog -->
+  <dialog id="keyDialog">
+    <form method="dialog" id="keyForm">
+      <h3>Your NASA API key</h3>
+      <p>The site works with NASA's shared <code>DEMO_KEY</code>, which is limited to about 30 requests an hour. A free personal key from <a href="https://api.nasa.gov/" target="_blank" rel="noopener">api.nasa.gov</a> raises that to 1,000 an hour. It's saved only in this browser.</p>
+      <label for="keyInput">API key</label>
+      <input id="keyInput" autocomplete="off" spellcheck="false" placeholder="DEMO_KEY">
+      <div class="dialog-actions">
+        <button value="cancel" class="ghost">Cancel</button>
+        <button value="save" id="keySave">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="scene.js" defer></script>
+  <script src="fx.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="game.js" defer></script>
+</body>
+</html>

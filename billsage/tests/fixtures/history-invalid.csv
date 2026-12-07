@@ -1,0 +1,4 @@
+utility,period_start,period_end,units,amount
+electricity,2025-01-01,2025-01-31,abc,100
+electricity,31/02/2025,2025-02-28,10,50
+electricity,2025-03-01,2025-03-31,70,400

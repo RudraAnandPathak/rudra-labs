@@ -1,0 +1,20 @@
+SAMPLE POWER DISTRIBUTION COMPANY LIMITED
+ELECTRICITY BILL (synthetic test document)
+Consumer No: 4012345678
+Consumer Name: Test Consumer
+Bill Date: 03/04/2025
+Due Date: 20/04/2025
+Billing Period: 01/03/2025 to 31/03/2025
+Sanctioned Load: 2 kW
+Previous Reading 1000
+Current Reading 1120
+Multiplying Factor 1
+Units Consumed 120
+
+Energy Charges 0-100 units  100 units x 4.00      400.00
+Energy Charges 101-120 units  20 units x 6.00     120.00
+Fixed Charges                                      100.00
+Electricity Duty @ 6%                               37.20
+Total Current Charges                              657.20
+Previous Dues                                       50.00
+Total Amount Payable                               707.20

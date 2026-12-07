@@ -1,0 +1,4128 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-11-25T10:34:54Z",
+ "today": "2026-11-25",
+ "source": {
+  "id": "wikidata",
+  "name": "Wikidata (query.wikidata.org)",
+  "licence": "CC0 1.0",
+  "status": "ESTIMATED",
+  "statusBasis": "Every record comes from one crowd-edited source with no official register to compare it with."
+ },
+ "rules": {
+  "assignment": "A facility is listed for the nearest city whose reach contains it. Reach is 1.6 times the equal-area radius of the city, at least 6 km.",
+  "operational": "Never assumed. \"closed\" only when Wikidata records an end date that has passed; otherwise \"not stated\".",
+  "duplicates": "Two records of the same class within 150 m count once, and an item with two classes is listed once.",
+  "consistency": "A record whose address names another city than the one its coordinates fall in is set aside. Records with no address cannot be checked this way.",
+  "scope": "Only items located in India that carry coordinates and an English label. Wikidata is incomplete, so a low count means little was recorded, not that few facilities exist."
+ },
+ "categories": {
+  "healthcare": {
+   "label": "Healthcare",
+   "note": null,
+   "classes": [
+    "hospital",
+    "clinic",
+    "phc"
+   ],
+   "items": 868,
+   "connected": true
+  },
+  "postal": {
+   "label": "Postal services",
+   "note": null,
+   "classes": [
+    "post-office"
+   ],
+   "items": 384,
+   "connected": true
+  },
+  "aadhaar": {
+   "label": "Aadhaar centres",
+   "note": "UIDAI publishes its centre locator as a search tool, not as downloadable data.",
+   "classes": [],
+   "items": 0,
+   "connected": false
+  },
+  "passport": {
+   "label": "Passport services",
+   "note": "Passport Seva publishes a locator, not downloadable data.",
+   "classes": [],
+   "items": 0,
+   "connected": false
+  },
+  "education": {
+   "label": "Education",
+   "note": "Universities, colleges and libraries only. Schools are not included: see the class table below for why.",
+   "classes": [
+    "university",
+    "college",
+    "school",
+    "library"
+   ],
+   "items": 3671,
+   "connected": true
+  },
+  "public-safety": {
+   "label": "Public safety",
+   "note": null,
+   "classes": [
+    "police",
+    "fire"
+   ],
+   "items": 78,
+   "connected": true
+  },
+  "government": {
+   "label": "Government offices and courts",
+   "note": "Only courthouses are covered. Wikidata has no usable class for offices such as tehsil or collectorate buildings.",
+   "classes": [
+    "courthouse"
+   ],
+   "items": 7,
+   "connected": true
+  },
+  "transport": {
+   "label": "Transport",
+   "note": null,
+   "classes": [
+    "railway",
+    "airport",
+    "bus"
+   ],
+   "items": 3294,
+   "connected": true
+  },
+  "financial": {
+   "label": "Financial services",
+   "note": "Bank branches only where Wikidata records them. ATMs and branches of most banks are not covered.",
+   "classes": [
+    "bank"
+   ],
+   "items": 4310,
+   "connected": true
+  },
+  "infrastructure": {
+   "label": "Public infrastructure",
+   "note": null,
+   "classes": [
+    "water"
+   ],
+   "items": 0,
+   "connected": true
+  },
+  "utilities": {
+   "label": "Utilities",
+   "note": null,
+   "classes": [
+    "power"
+   ],
+   "items": 90,
+   "connected": true
+  }
+ },
+ "classes": {
+  "hospital": {
+   "wikidata": "Q16917",
+   "label": "hospital",
+   "category": "healthcare",
+   "status": "complete",
+   "failure": null,
+   "items": 2502,
+   "assigned": 791,
+   "retrievedAt": "2026-11-25T10:06:13Z"
+  },
+  "clinic": {
+   "wikidata": "Q1774898",
+   "label": "clinic",
+   "category": "healthcare",
+   "status": "complete",
+   "failure": null,
+   "items": 132,
+   "assigned": 76,
+   "retrievedAt": "2026-11-25T10:06:28Z"
+  },
+  "phc": {
+   "wikidata": "Q7243073",
+   "label": "primary health centre",
+   "category": "healthcare",
+   "status": "complete",
+   "failure": null,
+   "items": 1081,
+   "assigned": 1,
+   "retrievedAt": "2026-11-25T10:06:41Z"
+  },
+  "post-office": {
+   "wikidata": "Q35054",
+   "label": "post office",
+   "category": "postal",
+   "status": "complete",
+   "failure": null,
+   "items": 4467,
+   "assigned": 384,
+   "retrievedAt": "2026-11-25T10:07:01Z"
+  },
+  "university": {
+   "wikidata": "Q3918",
+   "label": "university",
+   "category": "education",
+   "status": "complete",
+   "failure": null,
+   "items": 1640,
+   "assigned": 958,
+   "retrievedAt": "2026-11-25T10:07:14Z"
+  },
+  "college": {
+   "wikidata": "Q189004",
+   "label": "college",
+   "category": "education",
+   "status": "complete",
+   "failure": null,
+   "items": 5919,
+   "assigned": 2645,
+   "retrievedAt": "2026-11-25T10:07:29Z"
+  },
+  "school": {
+   "wikidata": "Q3914",
+   "label": "school",
+   "category": "education",
+   "status": "deferred",
+   "failure": "Wikidata holds hundreds of thousands of school records from bulk imports (one 4 x 4 degree tile over eastern India returned 478,528 rows, 276 MB). That volume, unreviewed, cannot be served by a static site and would swamp every other category, so schools are not included until a backend or a reviewed source exists.",
+   "items": 0,
+   "assigned": 0
+  },
+  "library": {
+   "wikidata": "Q7075",
+   "label": "library",
+   "category": "education",
+   "status": "complete",
+   "failure": null,
+   "items": 85,
+   "assigned": 68,
+   "retrievedAt": "2026-11-25T10:10:05Z"
+  },
+  "police": {
+   "wikidata": "Q861951",
+   "label": "police station",
+   "category": "public-safety",
+   "status": "complete",
+   "failure": null,
+   "items": 238,
+   "assigned": 78,
+   "retrievedAt": "2026-11-25T10:10:18Z"
+  },
+  "fire": {
+   "wikidata": "Q1195942",
+   "label": "fire station",
+   "category": "public-safety",
+   "status": "complete",
+   "failure": null,
+   "items": 1,
+   "assigned": 0,
+   "retrievedAt": "2026-11-25T10:10:40Z"
+  },
+  "courthouse": {
+   "wikidata": "Q1137809",
+   "label": "courthouse",
+   "category": "government",
+   "status": "complete",
+   "failure": null,
+   "items": 7,
+   "assigned": 7,
+   "retrievedAt": "2026-11-25T10:10:55Z"
+  },
+  "railway": {
+   "wikidata": "Q55488",
+   "label": "railway station",
+   "category": "transport",
+   "status": "complete",
+   "failure": null,
+   "items": 10446,
+   "assigned": 3090,
+   "retrievedAt": "2026-11-25T10:11:28Z"
+  },
+  "airport": {
+   "wikidata": "Q1248784",
+   "label": "airport",
+   "category": "transport",
+   "status": "complete",
+   "failure": null,
+   "items": 246,
+   "assigned": 114,
+   "retrievedAt": "2026-11-25T10:11:49Z"
+  },
+  "bus": {
+   "wikidata": "Q494829",
+   "label": "bus station",
+   "category": "transport",
+   "status": "complete",
+   "failure": null,
+   "items": 113,
+   "assigned": 90,
+   "retrievedAt": "2026-11-25T10:12:03Z"
+  },
+  "bank": {
+   "wikidata": "Q22687",
+   "label": "bank",
+   "category": "financial",
+   "status": "complete",
+   "failure": null,
+   "items": 8887,
+   "assigned": 4310,
+   "retrievedAt": "2026-11-25T10:14:02Z"
+  },
+  "power": {
+   "wikidata": "Q159719",
+   "label": "power station",
+   "category": "utilities",
+   "status": "complete",
+   "failure": null,
+   "items": 505,
+   "assigned": 90,
+   "retrievedAt": "2026-11-25T10:14:16Z"
+  },
+  "water": {
+   "wikidata": "Q10373565",
+   "label": "waterworks",
+   "category": "infrastructure",
+   "status": "complete",
+   "failure": null,
+   "items": 0,
+   "assigned": 0,
+   "retrievedAt": "2026-11-25T10:14:28Z"
+  }
+ },
+ "totals": {
+  "facilities": 12702,
+  "citiesWithAny": 455,
+  "cities": 460,
+  "outsideCities": 22176,
+  "duplicates": 846,
+  "setAside": {
+   "no English label": 16,
+   "address names a different city than the coordinates": 545,
+   "coordinates outside India": 6
+  }
+ },
+ "shards": {
+  "andaman-and-nicobar-islands": 8,
+  "andhra-pradesh": 354,
+  "arunachal-pradesh": 20,
+  "assam": 158,
+  "bihar": 384,
+  "chandigarh": 29,
+  "chhattisgarh": 144,
+  "dadra-and-nagar-haveli-and-daman-and-diu": 15,
+  "delhi": 686,
+  "goa": 83,
+  "gujarat": 1109,
+  "haryana": 669,
+  "himachal-pradesh": 49,
+  "jammu-and-kashmir": 119,
+  "jharkhand": 265,
+  "karnataka": 1331,
+  "kerala": 470,
+  "ladakh": 10,
+  "lakshadweep": 1,
+  "madhya-pradesh": 507,
+  "maharashtra": 1183,
+  "manipur": 12,
+  "meghalaya": 60,
+  "mizoram": 32,
+  "nagaland": 117,
+  "odisha": 200,
+  "puducherry": 57,
+  "punjab": 233,
+  "rajasthan": 360,
+  "sikkim": 13,
+  "tamil-nadu": 728,
+  "telangana": 493,
+  "tripura": 34,
+  "uttar-pradesh": 873,
+  "uttarakhand": 96,
+  "west-bengal": 1800
+ },
+ "byCity": {
+  "achalpur": {
+   "total": 5,
+   "byCategory": {
+    "financial": 1,
+    "postal": 1,
+    "transport": 3
+   }
+  },
+  "adilabad": {
+   "total": 3,
+   "byCategory": {
+    "financial": 2,
+    "transport": 1
+   }
+  },
+  "adoni": {
+   "total": 4,
+   "byCategory": {
+    "financial": 2,
+    "transport": 2
+   }
+  },
+  "agartala": {
+   "total": 27,
+   "byCategory": {
+    "transport": 3,
+    "financial": 8,
+    "education": 13,
+    "healthcare": 3
+   }
+  },
+  "agra": {
+   "total": 39,
+   "byCategory": {
+    "transport": 19,
+    "financial": 14,
+    "healthcare": 2,
+    "postal": 1,
+    "education": 3
+   }
+  },
+  "ahilyanagar": {
+   "total": 5,
+   "byCategory": {
+    "financial": 3,
+    "transport": 1,
+    "education": 1
+   }
+  },
+  "ahmedabad": {
+   "total": 357,
+   "byCategory": {
+    "transport": 66,
+    "financial": 129,
+    "education": 144,
+    "healthcare": 17,
+    "utilities": 1
+   }
+  },
+  "aizawl": {
+   "total": 28,
+   "byCategory": {
+    "transport": 2,
+    "financial": 5,
+    "education": 17,
+    "healthcare": 4
+   }
+  },
+  "ajmer": {
+   "total": 24,
+   "byCategory": {
+    "financial": 12,
+    "education": 5,
+    "transport": 7
+   }
+  },
+  "akola": {
+   "total": 11,
+   "byCategory": {
+    "transport": 3,
+    "financial": 6,
+    "education": 2
+   }
+  },
+  "alandur": {
+   "total": 26,
+   "byCategory": {
+    "financial": 9,
+    "healthcare": 3,
+    "transport": 11,
+    "education": 3
+   }
+  },
+  "alappuzha": {
+   "total": 20,
+   "byCategory": {
+    "financial": 3,
+    "education": 1,
+    "healthcare": 2,
+    "public-safety": 1,
+    "postal": 11,
+    "transport": 2
+   }
+  },
+  "aligarh": {
+   "total": 11,
+   "byCategory": {
+    "financial": 7,
+    "education": 2,
+    "transport": 2
+   }
+  },
+  "alwar": {
+   "total": 5,
+   "byCategory": {
+    "financial": 3,
+    "transport": 1,
+    "education": 1
+   }
+  },
+  "amaravati": {
+   "total": 10,
+   "byCategory": {
+    "financial": 2,
+    "transport": 6,
+    "utilities": 1,
+    "education": 1
+   }
+  },
+  "ambala": {
+   "total": 12,
+   "byCategory": {
+    "transport": 4,
+    "financial": 5,
+    "healthcare": 1,
+    "education": 2
+   }
+  },
+  "ambarnath": {
+   "total": 5,
+   "byCategory": {
+    "financial": 3,
+    "transport": 2
+   }
+  },
+  "ambattur": {
+   "total": 16,
+   "byCategory": {
+    "financial": 8,
+    "education": 1,
+    "healthcare": 3,
+    "transport": 4
+   }
+  },
+  "ambikapur": {
+   "total": 5,
+   "byCategory": {
+    "financial": 3,
+    "transport": 1,
+    "education": 1
+   }
+  },
+  "amravati": {
+   "total": 13,
+   "byCategory": {
+    "financial": 6,
+    "postal": 1,
+    "transport": 4,
+    "education": 2
+   }
+  },
+  "amreli": {
+   "total": 13,
+   "byCategory": {
+    "financial": 2,
+    "education": 10,
+    "transport": 1
+   }
+  },
+  "amritsar": {
+   "total": 42,
+   "byCategory": {
+    "transport": 7,
+    "financial": 30,
+    "education": 5
+   }
+  },
+  "amroha": {
+   "total": 1,
+   "byCategory": {
+    "transport": 1
+   }
+  },
+  "anand": {
+   "total": 135,
+   "byCategory": {
+    "financial": 31,
+    "education": 38,
+    "healthcare": 2,
+    "postal": 1,
+    "utilities": 2,
+    "transport": 61
+   }
+  },
+  "anantapur": {
+   "total": 12,
+   "byCategory": {
+    "financial": 6,
+    "education": 3,
+    "healthcare": 1,
+    "transport": 2
+   }
+  },
+  "anantnag": {
+   "total": 31,
+   "byCategory": {
+    "financial": 14,
+    "education": 4,
+    "healthcare": 1,
+    "transport": 12
+   }
+  },
+  "arrah": {
+   "total": 7,
+   "byCategory": {
+    "financial": 2,
+    "education": 2,
+    "transport": 3
+   }
+  },
+  "asansol": {
+   "total": 84,
+   "byCategory": {
+    "transport": 17,
+    "financial": 2,
+    "education": 39,
+    "healthcare": 22,
+    "postal": 4
+   }
+  },
+  "aurangabad": {
+   "total": 19,
+   "byCategory": {
+    "financial": 3,
+    "utilities": 2,
+    "transport": 13,
+    "education": 1
+   }
+  },
+  "avadi": {
+   "total": 16,
+   "byCategory": {
+    "financial": 6,
+    "education": 2,
+    "transport": 8
+   }
+  },
+  "badlapur": {
+   "total": 4,
+   "byCategory": {
+    "financial": 3,
+    "transport": 1
+   }
+  },
+  "bagaha": {
+   "total": 2,
+   "byCategory": {
+    "financial": 1,
+    "transport": 1
+   }
+  },
+  "bagalkot": {
+   "total": 5,
+   "byCategory": {
+    "financial": 1,
+    "healthcare": 2,
+    "transport": 2
+   }
+  },
+  "bahadurgarh": {
+   "total": 12,
+   "byCategory": {
+    "financial": 6,
+    "transport": 5,
+    "education": 1
+   }
+  },
+  "baharampur": {
+   "total": 31,
+   "byCategory": {
+    "financial": 2,
+    "education": 21,
+    "healthcare": 2,
+    "postal": 1,
+    "transport": 5
+   }
+  },
+  "bahraich": {
+   "total": 3,
+   "byCategory": {
+    "financial": 1,
+    "transport": 1,
+    "education": 1
+   }
+  },
+  "baidyabati": {
+   "total": 22,
+   "byCategory": {
+    "financial": 1,
+    "education": 15,
+    "healthcare": 2,
+    "transport": 4
+   }
+  },
+  "ballia": {
+   "total": 2,
+   "byCategory": {
+    "financial": 1,
+    "transport": 1
+   }
+  },
+  "bally": {
+   "total": 21,
+   "byCategory": {
+    "education": 13,
+    "healthcare": 2,
+    "transport": 6
+   }
+  },
+  "banda": {
+   "total": 5,
+   "byCategory": {
+    "financial": 2,
+    "education": 2,
+    "transport": 1
+   }
+  },
+  "bankura": {
+   "total": 17,
+   "byCategory": {
+    "financial": 1,
+    "education": 12,
+    "healthcare": 1,
+    "postal": 1,
+    "transport": 2
+   }
+  },
+  "bansberia": {
+   "total": 16,
+   "byCategory": {
+    "financial": 1,
+    "education": 10,
+    "healthcare": 1,
+    "transport": 4
+   }
+  },
+  "baran": {
+   "total": 3,
+   "byCategory": {
+    "financial": 1,
+    "transport": 2
+   }
+  },
+  "baranagar": {
+   "total": 42,
+   "byCategory": {
+    "education": 32,
+    "healthcare": 2,
+    "postal": 3,
+    "transport": 5
+   }
+  },
+  "barasat": {
+   "total": 29,
+   "byCategory": {
+    "financial": 2,
+    "education": 18,
+    "healthcare": 3,
+    "postal": 1,
+    "transport": 5
+   }
+  },
+  "baraut": {
+   "total": 4,
+   "byCategory": {
+    "financial": 1,
+    "transport": 3
+   }
+  },
+  "bardhaman": {
+   "total": 29,
+   "byCategory": {
+    "financial": 4,
+    "education": 19,
+    "healthcare": 3,
+    "postal": 1,
+    "transport": 2
+   }
+  },
+  "bareilly": {
+   "total": 27,
+   "byCategory": {
+    "transport": 11,
+    "financial": 11,
+    "healthcare": 1,
+    "education": 4
+   }
+  },
+  "baripada": {
+   "total": 5,
+   "byCategory": {
+    "financial": 2,
+    "education": 1,
+    "transport": 2
+   }
+  },
+  "barnala": {
+   "total": 7,
+   "byCategory": {
+    "financial": 2,
+    "education": 1,
+    "postal": 3,
+    "transport": 1
+   }
+  },
+  "barshi": {
+   "total": 3,
+   "byCategory": {
+    "financial": 1,
+    "healthcare": 1,
+    "transport": 1
+   }
+  },
+  "batala": {
+   "total": 8,
+   "byCategory": {
+    "financial": 6,
+    "transport": 2
+   }
+  },
+  "bathinda": {
+   "total": 13,
+   "byCategory": {
+    "financial": 5,
+    "education": 3,
+    "utilities": 1,
+    "transport": 4
+   }
+  },
+  "beed": {
+   "total": 3,
+   "byCategory": {
+    "financial": 1,
+    "utilities": 1,
+    "transport": 1
+   }
+  },
+  "begusarai": {
+   "total": 91,
+   "byCategory": {
+    "transport": 80,
+    "financial": 7,
+    "education": 1,
+    "healthcare": 1,
+    "utilities": 2
+   }
+  },
+  "belgaum": {
+   "total": 14,
+   "byCategory": {
+    "financial": 8,
+    "healthcare": 2,
+    "utilities": 1,
+    "transport": 1,
+    "education": 2
+   }
+  },
+  "bellary": {
+   "total": 9,
+   "byCategory": {
+    "transport": 5,
+    "financial": 3,
+    "education": 1
+   }
+  },
+  "bengaluru": {
+   "total": 913,
+   "byCategory": {
+    "transport": 159,
+    "financial": 221,
+    "healthcare": 137,
+    "education": 395,
+    "postal": 1
+   }
+  },
+  "berhampur": {
+   "total": 9,
+   "byCategory": {
+    "financial": 5,
+    "education": 3,
+    "transport": 1
+   }
+  },
+  "bettiah": {
+   "total": 4,
+   "byCategory": {
+    "financial": 1,
+    "education": 1,
+    "transport": 2
+   }
+  },
+  "bhadravati": {
+   "total": 3,
+   "byCategory": {
+    "education": 1,
+    "transport": 2
+   }
+  },
+  "bhadreswar": {
+   "total": 12,
+   "byCategory": {
+    "financial": 1,
+    "education": 7,
+    "transport": 4
+   }
+  },
+  "bhagalpur": {
+   "total": 23,
+   "byCategory": {
+    "financial": 5,
+    "transport": 14,
+    "education": 4
+   }
+  },
+  "bhalswa-jahangir-pur": {
+   "total": 3,
+   "byCategory": {
+    "transport": 3
+   }
+  },
+  "bharatpur": {
+   "total": 6,
+   "byCategory": {
+    "financial": 3,
+    "transport": 2,
+    "education": 1
+   }
+  },
+  "bharuch": {
+   "total": 19,
+   "byCategory": {
+    "financial": 7,
+    "education": 9,
+    "transport": 3
+   }
+  },
+  "bhatpara": {
+   "total": 22,
+   "byCategory": {
+    "education": 18,
+    "healthcare": 2,
+    "transport": 2
+   }
+  },
+  "bhavnagar": {
+   "total": 17,
+   "byCategory": {
+    "transport": 4,
+    "financial": 8,
+    "education": 4,
+    "healthcare": 1
+   }
+  },
+  "bhilai": {
+   "total": 19,
+   "byCategory": {
+    "financial": 4,
+    "utilities": 1,
+    "transport": 10,
+    "education": 4
+   }
+  },
+  "bhilwara": {
+   "total": 8,
+   "byCategory": {
+    "financial": 7,
+    "transport": 1
+   }
+  },
+  "bhimavaram": {
+   "total": 10,
+   "byCategory": {
+    "financial": 4,
+    "education": 2,
+    "transport": 4
+   }
+  },
+  "bhind": {
+   "total": 3,
+   "byCategory": {
+    "financial": 1,
+    "postal": 1,
+    "transport": 1
+   }
+  },
+  "bhiwadi": {
+   "total": 5,
+   "byCategory": {
+    "financial": 5
+   }
+  },
+  "bhiwandi": {
+   "total": 4,
+   "byCategory": {
+    "financial": 1,
+    "education": 2,
+    "transport": 1
+   }
+  },
+  "bhiwani": {
+   "total": 96,
+   "byCategory": {
+    "transport": 61,
+    "financial": 28,
+    "education": 4,
+    "healthcare": 1,
+    "utilities": 2
+   }
+  },
+  "bhopal": {
+   "total": 86,
+   "byCategory": {
+    "transport": 18,
+    "financial": 34,
+    "education": 24,
+    "healthcare": 7,
+    "postal": 3
+   }
+  },
+  "bhubaneswar": {
+   "total": 98,
+   "byCategory": {
+    "transport": 25,
+    "financial": 41,
+    "education": 27,
+    "healthcare": 4,
+    "postal": 1
+   }
+  },
+  "bhusawal": {
+   "total": 5,
+   "byCategory": {
+    "financial": 4,
+    "transport": 1
+   }
+  },
+  "bidar": {
+   "total": 5,
+   "byCategory": {
+    "financial": 2,
+    "education": 2,
+    "transport": 1
+   }
+  },
+  "bidhan-nagar": {
+   "total": 15,
+   "byCategory": {
+    "financial": 1,
+    "education": 4,
+    "healthcare": 3,
+    "transport": 7
+   }
+  },
+  "bihar-sharif": {
+   "total": 8,
+   "byCategory": {
+    "financial": 2,
+    "education": 2,
+    "transport": 4
+   }
+  },
+  "bijapur": {
+   "total": 12,
+   "byCategory": {
+    "financial": 3,
+    "education": 5,
+    "healthcare": 1,
+    "transport": 3
+   }
+  },
+  "bikaner": {
+   "total": 24,
+   "byCategory": {
+    "financial": 10,
+    "education": 8,
+    "healthcare": 1,
+    "transport": 5
+   }
+  },
+  "bilaspur": {
+   "total": 28,
+   "byCategory": {
+    "transport": 7,
+    "financial": 15,
+    "education": 5,
+    "healthcare": 1
+   }
+  },
+  "bokaro": {
+   "total": 20,
+   "byCategory": {
+    "transport": 6,
+    "financial": 2,
+    "public-safety": 10,
+    "utilities": 2
+   }
+  },
+  "budaun": {
+   "total": 4,
+   "byCategory": {
+    "financial": 1,
+    "transport": 2,
+    "education": 1
+   }
+  },
+  "bulandshahr": {
+   "total": 6,
+   "byCategory": {
+    "financial": 4,
+    "transport": 2
+   }
+  },
+  "bundi": {
+   "total": 3,
+   "byCategory": {
+    "financial": 2,
+    "transport": 1
+   }
+  },
+  "burhanpur": {
+   "total": 6,
+   "byCategory": {
+    "financial": 2,
+    "postal": 2,
+    "transport": 2
+   }
+  },
+  "buxar": {
+   "total": 34,
+   "byCategory": {
+    "financial": 3,
+    "utilities": 1,
+    "transport": 29,
+    "education": 1
+   }
+  },
+  "chandannagar": {
+   "total": 25,
+   "byCategory": {
+    "financial": 3,
+    "education": 18,
+    "healthcare": 2,
+    "transport": 2
+   }
+  },
+  "chandigarh": {
+   "total": 29,
+   "byCategory": {
+    "financial": 15,
+    "transport": 1,
+    "education": 11,
+    "healthcare": 2
+   }
+  },
+  "chandrapur": {
+   "total": 6,
+   "byCategory": {
+    "financial": 1,
+    "utilities": 1,
+    "transport": 4
+   }
+  },
+  "chapra": {
+   "total": 9,
+   "byCategory": {
+    "financial": 2,
+    "education": 4,
+    "transport": 3
+   }
+  },
+  "chas": {
+   "total": 3,
+   "byCategory": {
+    "financial": 2,
+    "public-safety": 1
+   }
+  },
+  "chennai": {
+   "total": 281,
+   "byCategory": {
+    "financial": 126,
+    "transport": 94,
+    "education": 32,
+    "healthcare": 25,
+    "postal": 1,
+    "utilities": 3
+   }
+  },
+  "chhatrapati-sambhajinagar": {
+   "total": 15,
+   "byCategory": {
+    "transport": 4,
+    "education": 6,
+    "government": 1,
+    "healthcare": 4
+   }
+  },
+  "chikmagalur": {
+   "total": 3,
+   "byCategory": {
+    "financial": 2,
+    "transport": 1
+   }
+  },
+  "chitradurga": {
+   "total": 4,
+   "byCategory": {
+    "financial": 2,
+    "education": 1,
+    "transport": 1
+   }
+  },
+  "chittaurgarh": {
+   "total": 5,
+   "byCategory": {
+    "financial": 3,
+    "transport": 2
+   }
+  },
+  "chittoor": {
+   "total": 5,
+   "byCategory": {
+    "financial": 4,
+    "transport": 1
+   }
+  },
+  "churu": {
+   "total": 4,
+   "byCategory": {
+    "financial": 2,
+    "education": 1,
+    "transport": 1
+   }
+  },
+  "coimbatore": {
+   "total": 81,
+   "byCategory": {
+    "transport": 13,
+    "financial": 51,
+    "education": 10,
+    "healthcare": 7
+   }
+  },
+  "cuddalore": {
+   "total": 9,
+   "byCategory": {
+    "financial": 4,
+    "education": 2,
+    "healthcare": 1,
+    "transport": 2
+   }
+  },
+  "cuttack": {
+   "total": 46,
+   "byCategory": {
+    "financial": 20,
+    "education": 13,
+    "healthcare": 1,
+    "public-safety": 1,
+    "postal": 1,
+    "transport": 10
+   }
+  },
+  "daman": {
+   "total": 5,
+   "byCategory": {
+    "transport": 1,
+    "financial": 3,
+    "education": 1
+   }
+  },
+  "danapur": {
+   "total": 8,
+   "byCategory": {
+    "financial": 2,
+    "education": 2,
+    "transport": 4
+   }
+  },
+  "darbhanga": {
+   "total": 14,
+   "byCategory": {
+    "transport": 4,
+    "financial": 3,
+    "education": 5,
+    "healthcare": 2
+   }
+  },
+  "darjiling": {
+   "total": 13,
+   "byCategory": {
+    "transport": 3,
+    "financial": 2,
+    "education": 5,
+    "healthcare": 2,
+    "postal": 1
+   }
+  },
+  "datia": {
+   "total": 3,
+   "byCategory": {
+    "financial": 1,
+    "postal": 1,
+    "transport": 1
+   }
+  },
+  "davanagere": {
+   "total": 9,
+   "byCategory": {
+    "financial": 6,
+    "education": 2,
+    "transport": 1
+   }
+  },
+  "deesa": {
+   "total": 5,
+   "byCategory": {
+    "transport": 2,
+    "financial": 3
+   }
+  },
+  "dehradun": {
+   "total": 46,
+   "byCategory": {
+    "financial": 25,
+    "education": 19,
+    "transport": 2
+   }
+  },
+  "dehri": {
+   "total": 4,
+   "byCategory": {
+    "financial": 1,
+    "transport": 3
+   }
+  },
+  "delhi": {
+   "total": 660,
+   "byCategory": {
+    "transport": 253,
+    "financial": 217,
+    "healthcare": 43,
+    "education": 141,
+    "postal": 2,
+    "utilities": 4
+   }
+  },
+  "deoghar": {
+   "total": 22,
+   "byCategory": {
+    "transport": 11,
+    "financial": 1,
+    "healthcare": 1,
+    "public-safety": 9
+   }
+  },
+  "deoli": {
+   "total": 7,
+   "byCategory": {
+    "education": 5,
+    "healthcare": 2
+   }
+  },
+  "deoria": {
+   "total": 4,
+   "byCategory": {
+    "financial": 2,
+    "transport": 2
+   }
+  },
+  "dewas": {
+   "total": 7,
+   "byCategory": {
+    "financial": 3,
+    "postal": 1,
+    "transport": 3
+   }
+  },
+  "dhanbad": {
+   "total": 122,
+   "byCategory": {
+    "transport": 63,
+    "financial": 10,
+    "education": 22,
+    "healthcare": 12,
+    "public-safety": 11,
+    "utilities": 4
+   }
+  },
+  "dharamshala": {
+   "total": 7,
+   "byCategory": {
+    "financial": 3,
+    "education": 3,
+    "healthcare": 1
+   }
+  },
+  "dharmavaram": {
+   "total": 2,
+   "byCategory": {
+    "financial": 1,
+    "transport": 1
+   }
+  },
+  "dhaulpur": {
+   "total": 5,
+   "byCategory": {
+    "financial": 2,
+    "utilities": 1,
+    "transport": 2
+   }
+  },
+  "dhule": {
+   "total": 11,
+   "byCategory": {
+    "transport": 3,
+    "financial": 6,
+    "education": 2
+   }
+  },
+  "dibrugarh": {
+   "total": 9,
+   "byCategory": {
+    "financial": 4,
+    "education": 2,
+    "transport": 3
+   }
+  },
+  "dimapur": {
+   "total": 52,
+   "byCategory": {
+    "transport": 5,
+    "financial": 3,
+    "education": 18,
+    "healthcare": 2,
+    "postal": 24
+   }
+  },
+  "dindigul": {
+   "total": 5,
+   "byCategory": {
+    "financial": 4,
+    "transport": 1
+   }
+  },
+  "diu": {
+   "total": 2,
+   "byCategory": {
+    "financial": 1,
+    "postal": 1
+   }
+  },
+  "durg": {
+   "total": 8,
+   "byCategory": {
+    "financial": 4,
+    "transport": 2,
+    "education": 2
+   }
+  },
+  "durgapur": {
+   "total": 36,
+   "byCategory": {
+    "transport": 6,
+    "financial": 6,
+    "education": 16,
+    "healthcare": 5,
+    "postal": 1,
+    "utilities": 2
+   }
+  },
+  "eluru": {
+   "total": 12,
+   "byCategory": {
+    "financial": 7,
+    "transport": 4,
+    "education": 1
+   }
+  },
+  "erode": {
+   "total": 14,
+   "byCategory": {
+    "financial": 10,
+    "transport": 3,
+    "education": 1
+   }
+  },
+  "etah": {
+   "total": 2,
+   "byCategory": {
+    "financial": 1,
+    "transport": 1
+   }
+  },
+  "etawah": {
+   "total": 7,
+   "byCategory": {
+    "financial": 4,
+    "education": 2,
+    "transport": 1
+   }
+  },
+  "faizabad": {
+   "total": 10,
+   "byCategory": {
+    "transport": 4,
+    "financial": 3,
+    "education": 3
+   }
+  },
+  "faridabad": {
+   "total": 90,
+   "byCategory": {
+    "financial": 33,
+    "education": 17,
+    "healthcare": 6,
+    "utilities": 3,
+    "transport": 31
+   }
+  },
+  "farrukhabad": {
+   "total": 4,
+   "byCategory": {
+    "financial": 1,
+    "transport": 3
+   }
+  },
+  "fatehpur": {
+   "total": 5,
+   "byCategory": {
+    "financial": 2,
+    "transport": 3
+   }
+  },
+  "firozabad": {
+   "total": 4,
+   "byCategory": {
+    "financial": 2,
+    "postal": 1,
+    "transport": 1
+   }
+  },
+  "firozpur": {
+   "total": 9,
+   "byCategory": {
+    "transport": 3,
+    "financial": 4,
+    "education": 2
+   }
+  },
+  "gadag-betageri": {
+   "total": 7,
+   "byCategory": {
+    "financial": 1,
+    "education": 4,
+    "transport": 2
+   }
+  },
+  "gandhidham": {
+   "total": 17,
+   "byCategory": {
+    "transport": 4,
+    "financial": 11,
+    "education": 2
+   }
+  },
+  "gandhinagar": {
+   "total": 69,
+   "byCategory": {
+    "financial": 12,
+    "education": 36,
+    "utilities": 1,
+    "transport": 20
+   }
+  },
+  "gangawati": {
+   "total": 2,
+   "byCategory": {
+    "financial": 1,
+    "transport": 1
+   }
+  },
+  "gangtok": {
+   "total": 9,
+   "byCategory": {
+    "financial": 4,
+    "education": 4,
+    "postal": 1
+   }
+  },
+  "gaya": {
+   "total": 15,
+   "byCategory": {
+    "transport": 5,
+    "financial": 6,
+    "education": 3,
+    "healthcare": 1
+   }
+  },
+  "ghaziabad": {
+   "total": 36,
+   "byCategory": {
+    "financial": 14,
+    "education": 5,
+    "transport": 17
+   }
+  },
+  "ghazipur": {
+   "total": 3,
+   "byCategory": {
+    "transport": 3
+   }
+  },
+  "gonda": {
+   "total": 3,
+   "byCategory": {
+    "financial": 1,
+    "transport": 2
+   }
+  },
+  "gondal": {
+   "total": 7,
+   "byCategory": {
+    "financial": 2,
+    "education": 4,
+    "transport": 1
+   }
+  },
+  "gondia": {
+   "total": 3,
+   "byCategory": {
+    "financial": 2,
+    "transport": 1
+   }
+  },
+  "gopalpur": {
+   "total": 23,
+   "byCategory": {
+    "financial": 1,
+    "education": 11,
+    "healthcare": 3,
+    "postal": 1,
+    "transport": 7
+   }
+  },
+  "gorakhpur": {
+   "total": 32,
+   "byCategory": {
+    "transport": 10,
+    "financial": 17,
+    "education": 4,
+    "healthcare": 1
+   }
+  },
+  "greater-noida": {
+   "total": 17,
+   "byCategory": {
+    "financial": 9,
+    "transport": 7,
+    "education": 1
+   }
+  },
+  "gudivada": {
+   "total": 4,
+   "byCategory": {
+    "financial": 2,
+    "transport": 2
+   }
+  },
+  "guna": {
+   "total": 8,
+   "byCategory": {
+    "transport": 4,
+    "financial": 3,
+    "postal": 1
+   }
+  },
+  "guntakal": {
+   "total": 4,
+   "byCategory": {
+    "transport": 4
+   }
+  },
+  "guntur": {
+   "total": 23,
+   "byCategory": {
+    "financial": 15,
+    "transport": 4,
+    "education": 3,
+    "healthcare": 1
+   }
+  },
+  "gurgaon": {
+   "total": 170,
+   "byCategory": {
+    "transport": 33,
+    "financial": 104,
+    "healthcare": 9,
+    "education": 24
+   }
+  },
+  "guwahati": {
+   "total": 64,
+   "byCategory": {
+    "financial": 32,
+    "education": 18,
+    "healthcare": 4,
+    "transport": 10
+   }
+  },
+  "gwalior": {
+   "total": 44,
+   "byCategory": {
+    "transport": 17,
+    "financial": 14,
+    "education": 9,
+    "healthcare": 1,
+    "postal": 3
+   }
+  },
+  "hajipur": {
+   "total": 6,
+   "byCategory": {
+    "financial": 2,
+    "transport": 2,
+    "education": 2
+   }
+  },
+  "haldia": {
+   "total": 19,
+   "byCategory": {
+    "financial": 1,
+    "education": 9,
+    "healthcare": 4,
+    "utilities": 1,
+    "transport": 4
+   }
+  },
+  "haldwani-kathgodam": {
+   "total": 9,
+   "byCategory": {
+    "financial": 5,
+    "education": 2,
+    "transport": 2
+   }
+  },
+  "hanumangarh": {
+   "total": 4,
+   "byCategory": {
+    "financial": 2,
+    "transport": 2
+   }
+  },
+  "hapur": {
+   "total": 3,
+   "byCategory": {
+    "financial": 2,
+    "transport": 1
+   }
+  },
+  "haridwar": {
+   "total": 10,
+   "byCategory": {
+    "financial": 5,
+    "healthcare": 1,
+    "transport": 3,
+    "education": 1
+   }
+  },
+  "hazaribag": {
+   "total": 6,
+   "byCategory": {
+    "financial": 3,
+    "transport": 1,
+    "education": 2
+   }
+  },
+  "hindaun": {
+   "total": 5,
+   "byCategory": {
+    "financial": 2,
+    "transport": 3
+   }
+  },
+  "hindupur": {
+   "total": 3,
+   "byCategory": {
+    "financial": 2,
+    "transport": 1
+   }
+  },
+  "hinganghat": {
+   "total": 2,
+   "byCategory": {
+    "transport": 2
+   }
+  },
+  "hisar": {
+   "total": 13,
+   "byCategory": {
+    "transport": 3,
+    "financial": 6,
+    "education": 4
+   }
+  },
+  "hoshiarpur": {
+   "total": 7,
+   "byCategory": {
+    "financial": 5,
+    "postal": 1,
+    "transport": 1
+   }
+  },
+  "hospet": {
+   "total": 9,
+   "byCategory": {
+    "financial": 3,
+    "utilities": 1,
+    "transport": 5
+   }
+  },
+  "howrah": {
+   "total": 83,
+   "byCategory": {
+    "financial": 7,
+    "education": 55,
+    "healthcare": 10,
+    "transport": 11
+   }
+  },
+  "hubli-dharwad": {
+   "total": 31,
+   "byCategory": {
+    "transport": 8,
+    "financial": 6,
+    "education": 17
+   }
+  },
+  "hugli-chuchura": {
+   "total": 15,
+   "byCategory": {
+    "financial": 1,
+    "education": 9,
+    "healthcare": 1,
+    "transport": 4
+   }
+  },
+  "hyderabad": {
+   "total": 410,
+   "byCategory": {
+    "transport": 105,
+    "financial": 229,
+    "healthcare": 33,
+    "education": 41,
+    "government": 2
+   }
+  },
+  "ichalkaranji": {
+   "total": 4,
+   "byCategory": {
+    "financial": 3,
+    "education": 1
+   }
+  },
+  "imphal": {
+   "total": 10,
+   "byCategory": {
+    "financial": 5,
+    "education": 5
+   }
+  },
+  "indore": {
+   "total": 125,
+   "byCategory": {
+    "transport": 33,
+    "financial": 66,
+    "education": 16,
+    "healthcare": 7,
+    "postal": 3
+   }
+  },
+  "itanagar": {
+   "total": 7,
+   "byCategory": {
+    "financial": 3,
+    "education": 4
+   }
+  },
+  "jabalpur": {
+   "total": 51,
+   "byCategory": {
+    "transport": 13,
+    "financial": 22,
+    "education": 15,
+    "postal": 1
+   }
+  },
+  "jagadhri": {
+   "total": 4,
+   "byCategory": {
+    "financial": 3,
+    "education": 1
+   }
+  },
+  "jagdalpur": {
+   "total": 6,
+   "byCategory": {
+    "transport": 3,
+    "financial": 2,
+    "education": 1
+   }
+  },
+  "jaipur": {
+   "total": 106,
+   "byCategory": {
+    "financial": 68,
+    "transport": 16,
+    "education": 12,
+    "healthcare": 5,
+    "postal": 5
+   }
+  },
+  "jalandhar": {
+   "total": 42,
+   "byCategory": {
+    "financial": 28,
+    "education": 5,
+    "healthcare": 2,
+    "transport": 7
+   }
+  },
+  "jalgaon": {
+   "total": 10,
+   "byCategory": {
+    "financial": 6,
+    "education": 2,
+    "transport": 2
+   }
+  },
+  "jalna": {
+   "total": 4,
+   "byCategory": {
+    "financial": 3,
+    "transport": 1
+   }
+  },
+  "jalpaiguri": {
+   "total": 30,
+   "byCategory": {
+    "financial": 2,
+    "healthcare": 3,
+    "education": 21,
+    "postal": 1,
+    "transport": 3
+   }
+  },
+  "jamalpur": {
+   "total": 6,
+   "byCategory": {
+    "financial": 1,
+    "transport": 5
+   }
+  },
+  "jammu": {
+   "total": 33,
+   "byCategory": {
+    "transport": 3,
+    "financial": 25,
+    "education": 4,
+    "healthcare": 1
+   }
+  },
+  "jamnagar": {
+   "total": 32,
+   "byCategory": {
+    "transport": 6,
+    "financial": 9,
+    "education": 17
+   }
+  },
+  "jamshedpur": {
+   "total": 29,
+   "byCategory": {
+    "transport": 7,
+    "financial": 9,
+    "education": 9,
+    "healthcare": 2,
+    "utilities": 2
+   }
+  },
+  "jaunpur": {
+   "total": 7,
+   "byCategory": {
+    "financial": 2,
+    "transport": 5
+   }
+  },
+  "jehanabad": {
+   "total": 5,
+   "byCategory": {
+    "financial": 1,
+    "transport": 4
+   }
+  },
+  "jetpur-navagadh": {
+   "total": 6,
+   "byCategory": {
+    "financial": 2,
+    "education": 1,
+    "transport": 3
+   }
+  },
+  "jhansi": {
+   "total": 13,
+   "byCategory": {
+    "transport": 7,
+    "financial": 5,
+    "education": 1
+   }
+  },
+  "jhunjhunun": {
+   "total": 4,
+   "byCategory": {
+    "financial": 3,
+    "transport": 1
+   }
+  },
+  "jind": {
+   "total": 8,
+   "byCategory": {
+    "financial": 3,
+    "transport": 4,
+    "education": 1
+   }
+  },
+  "jodhpur": {
+   "total": 36,
+   "byCategory": {
+    "transport": 9,
+    "financial": 21,
+    "education": 5,
+    "healthcare": 1
+   }
+  },
+  "jorhat": {
+   "total": 15,
+   "byCategory": {
+    "transport": 4,
+    "financial": 4,
+    "healthcare": 2,
+    "education": 5
+   }
+  },
+  "jowai": {
+   "total": 5,
+   "byCategory": {
+    "financial": 1,
+    "education": 4
+   }
+  },
+  "junagadh": {
+   "total": 19,
+   "byCategory": {
+    "financial": 7,
+    "education": 8,
+    "transport": 4
+   }
+  },
+  "kadapa": {
+   "total": 13,
+   "byCategory": {
+    "transport": 3,
+    "financial": 7,
+    "education": 2,
+    "healthcare": 1
+   }
+  },
+  "kaithal": {
+   "total": 5,
+   "byCategory": {
+    "financial": 3,
+    "transport": 2
+   }
+  },
+  "kakinada": {
+   "total": 13,
+   "byCategory": {
+    "transport": 5,
+    "financial": 7,
+    "education": 1
+   }
+  },
+  "kalaburagi": {
+   "total": 30,
+   "byCategory": {
+    "financial": 5,
+    "education": 21,
+    "transport": 4
+   }
+  },
+  "kalyan-dombivli": {
+   "total": 15,
+   "byCategory": {
+    "transport": 12,
+    "financial": 1,
+    "healthcare": 1,
+    "education": 1
+   }
+  },
+  "kalyani": {
+   "total": 30,
+   "byCategory": {
+    "financial": 1,
+    "education": 16,
+    "healthcare": 2,
+    "postal": 2,
+    "utilities": 1,
+    "transport": 8
+   }
+  },
+  "kamarhati": {
+   "total": 19,
+   "byCategory": {
+    "education": 15,
+    "healthcare": 1,
+    "postal": 2,
+    "transport": 1
+   }
+  },
+  "kancheepuram": {
+   "total": 6,
+   "byCategory": {
+    "financial": 2,
+    "transport": 3,
+    "education": 1
+   }
+  },
+  "kanpur": {
+   "total": 136,
+   "byCategory": {
+    "transport": 79,
+    "financial": 41,
+    "education": 11,
+    "healthcare": 4,
+    "utilities": 1
+   }
+  },
+  "karaikudi": {
+   "total": 7,
+   "byCategory": {
+    "financial": 3,
+    "transport": 3,
+    "education": 1
+   }
+  },
+  "karawal-nagar": {
+   "total": 1,
+   "byCategory": {
+    "transport": 1
+   }
+  },
+  "kargil": {
+   "total": 8,
+   "byCategory": {
+    "transport": 1,
+    "financial": 2,
+    "utilities": 3,
+    "education": 2
+   }
+  },
+  "karimnagar": {
+   "total": 7,
+   "byCategory": {
+    "financial": 5,
+    "transport": 1,
+    "education": 1
+   }
+  },
+  "karnal": {
+   "total": 80,
+   "byCategory": {
+    "transport": 31,
+    "financial": 39,
+    "healthcare": 3,
+    "postal": 1,
+    "utilities": 3,
+    "education": 3
+   }
+  },
+  "katihar": {
+   "total": 7,
+   "byCategory": {
+    "financial": 1,
+    "healthcare": 1,
+    "transport": 4,
+    "education": 1
+   }
+  },
+  "kavali": {
+   "total": 2,
+   "byCategory": {
+    "financial": 1,
+    "transport": 1
+   }
+  },
+  "kavaratti": {
+   "total": 1,
+   "byCategory": {
+    "financial": 1
+   }
+  },
+  "khammam": {
+   "total": 7,
+   "byCategory": {
+    "financial": 5,
+    "healthcare": 1,
+    "transport": 1
+   }
+  },
+  "khandwa": {
+   "total": 6,
+   "byCategory": {
+    "transport": 3,
+    "financial": 2,
+    "postal": 1
+   }
+  },
+  "khanna": {
+   "total": 3,
+   "byCategory": {
+    "financial": 2,
+    "transport": 1
+   }
+  },
+  "kharagpur": {
+   "total": 42,
+   "byCategory": {
+    "financial": 3,
+    "education": 16,
+    "healthcare": 12,
+    "transport": 11
+   }
+  },
+  "kirari-suleman-nagar": {
+   "total": 2,
+   "byCategory": {
+    "education": 2
+   }
+  },
+  "kishanganj": {
+   "total": 5,
+   "byCategory": {
+    "financial": 1,
+    "healthcare": 1,
+    "transport": 3
+   }
+  },
+  "kishangarh": {
+   "total": 12,
+   "byCategory": {
+    "transport": 8,
+    "financial": 3,
+    "education": 1
+   }
+  },
+  "kochi": {
+   "total": 97,
+   "byCategory": {
+    "financial": 33,
+    "transport": 23,
+    "education": 6,
+    "healthcare": 14,
+    "public-safety": 10,
+    "postal": 11
+   }
+  },
+  "kohima": {
+   "total": 35,
+   "byCategory": {
+    "financial": 4,
+    "education": 20,
+    "public-safety": 1,
+    "postal": 10
+   }
+  },
+  "kolar": {
+   "total": 8,
+   "byCategory": {
+    "financial": 1,
+    "education": 6,
+    "transport": 1
+   }
+  },
+  "kolhapur": {
+   "total": 14,
+   "byCategory": {
+    "transport": 4,
+    "financial": 9,
+    "education": 1
+   }
+  },
+  "kolkata": {
+   "total": 606,
+   "byCategory": {
+    "financial": 104,
+    "transport": 73,
+    "education": 334,
+    "government": 1,
+    "healthcare": 57,
+    "public-safety": 2,
+    "postal": 34,
+    "utilities": 1
+   }
+  },
+  "kollam": {
+   "total": 39,
+   "byCategory": {
+    "transport": 7,
+    "financial": 9,
+    "education": 4,
+    "healthcare": 5,
+    "public-safety": 2,
+    "postal": 12
+   }
+  },
+  "korba": {
+   "total": 18,
+   "byCategory": {
+    "financial": 4,
+    "education": 2,
+    "utilities": 7,
+    "transport": 5
+   }
+  },
+  "kota": {
+   "total": 41,
+   "byCategory": {
+    "transport": 17,
+    "financial": 16,
+    "healthcare": 1,
+    "utilities": 1,
+    "education": 6
+   }
+  },
+  "kozhikode": {
+   "total": 90,
+   "byCategory": {
+    "financial": 15,
+    "healthcare": 11,
+    "education": 11,
+    "public-safety": 10,
+    "postal": 37,
+    "transport": 6
+   }
+  },
+  "krishnanagar": {
+   "total": 21,
+   "byCategory": {
+    "financial": 1,
+    "education": 17,
+    "postal": 1,
+    "transport": 2
+   }
+  },
+  "kulti": {
+   "total": 19,
+   "byCategory": {
+    "financial": 1,
+    "education": 11,
+    "healthcare": 1,
+    "utilities": 1,
+    "transport": 5
+   }
+  },
+  "kumbakonam": {
+   "total": 7,
+   "byCategory": {
+    "financial": 2,
+    "transport": 4,
+    "education": 1
+   }
+  },
+  "kurichi": {
+   "total": 2,
+   "byCategory": {
+    "transport": 2
+   }
+  },
+  "kurnool": {
+   "total": 19,
+   "byCategory": {
+    "financial": 9,
+    "transport": 4,
+    "education": 6
+   }
+  },
+  "lakhimpur": {
+   "total": 2,
+   "byCategory": {
+    "transport": 2
+   }
+  },
+  "lalitpur": {
+   "total": 3,
+   "byCategory": {
+    "transport": 2,
+    "financial": 1
+   }
+  },
+  "latur": {
+   "total": 11,
+   "byCategory": {
+    "financial": 4,
+    "healthcare": 3,
+    "transport": 1,
+    "education": 3
+   }
+  },
+  "leh": {
+   "total": 2,
+   "byCategory": {
+    "transport": 1,
+    "financial": 1
+   }
+  },
+  "lucknow": {
+   "total": 218,
+   "byCategory": {
+    "transport": 49,
+    "financial": 74,
+    "education": 89,
+    "healthcare": 6
+   }
+  },
+  "ludhiana": {
+   "total": 60,
+   "byCategory": {
+    "transport": 12,
+    "financial": 40,
+    "healthcare": 6,
+    "postal": 1,
+    "education": 1
+   }
+  },
+  "lunglei": {
+   "total": 4,
+   "byCategory": {
+    "financial": 1,
+    "education": 2,
+    "healthcare": 1
+   }
+  },
+  "machilipatnam": {
+   "total": 5,
+   "byCategory": {
+    "financial": 2,
+    "transport": 3
+   }
+  },
+  "madanapalle": {
+   "total": 2,
+   "byCategory": {
+    "financial": 2
+   }
+  },
+  "madhyamgram": {
+   "total": 18,
+   "byCategory": {
+    "financial": 2,
+    "education": 11,
+    "healthcare": 2,
+    "transport": 3
+   }
+  },
+  "madurai": {
+   "total": 56,
+   "byCategory": {
+    "transport": 10,
+    "financial": 27,
+    "education": 13,
+    "healthcare": 6
+   }
+  },
+  "mahbubnagar": {
+   "total": 9,
+   "byCategory": {
+    "financial": 5,
+    "transport": 3,
+    "education": 1
+   }
+  },
+  "mahesana": {
+   "total": 10,
+   "byCategory": {
+    "transport": 2,
+    "financial": 5,
+    "education": 2,
+    "postal": 1
+   }
+  },
+  "maheshtala": {
+   "total": 26,
+   "byCategory": {
+    "transport": 4,
+    "education": 21,
+    "healthcare": 1
+   }
+  },
+  "mainpuri": {
+   "total": 5,
+   "byCategory": {
+    "financial": 2,
+    "transport": 2,
+    "education": 1
+   }
+  },
+  "malda": {
+   "total": 38,
+   "byCategory": {
+    "transport": 6,
+    "financial": 4,
+    "education": 24,
+    "healthcare": 3,
+    "postal": 1
+   }
+  },
+  "malegaon": {
+   "total": 1,
+   "byCategory": {
+    "financial": 1
+   }
+  },
+  "mandi": {
+   "total": 2,
+   "byCategory": {
+    "financial": 1,
+    "education": 1
+   }
+  },
+  "mandsaur": {
+   "total": 5,
+   "byCategory": {
+    "financial": 2,
+    "postal": 1,
+    "transport": 1,
+    "education": 1
+   }
+  },
+  "mandya": {
+   "total": 9,
+   "byCategory": {
+    "financial": 2,
+    "education": 6,
+    "transport": 1
+   }
+  },
+  "mangalore": {
+   "total": 106,
+   "byCategory": {
+    "transport": 11,
+    "financial": 12,
+    "education": 79,
+    "healthcare": 4
+   }
+  },
+  "mango": {
+   "total": 3,
+   "byCategory": {
+    "financial": 2,
+    "education": 1
+   }
+  },
+  "mapusa": {
+   "total": 10,
+   "byCategory": {
+    "financial": 5,
+    "education": 5
+   }
+  },
+  "margao": {
+   "total": 23,
+   "byCategory": {
+    "financial": 10,
+    "education": 8,
+    "postal": 1,
+    "transport": 4
+   }
+  },
+  "mathura": {
+   "total": 9,
+   "byCategory": {
+    "financial": 3,
+    "education": 2,
+    "transport": 4
+   }
+  },
+  "maunath-bhanjan": {
+   "total": 7,
+   "byCategory": {
+    "financial": 3,
+    "transport": 3,
+    "education": 1
+   }
+  },
+  "medinipur": {
+   "total": 21,
+   "byCategory": {
+    "financial": 1,
+    "education": 16,
+    "healthcare": 2,
+    "postal": 1,
+    "transport": 1
+   }
+  },
+  "meerut": {
+   "total": 33,
+   "byCategory": {
+    "transport": 17,
+    "financial": 10,
+    "healthcare": 1,
+    "education": 5
+   }
+  },
+  "mira-bhayandar": {
+   "total": 18,
+   "byCategory": {
+    "financial": 1,
+    "healthcare": 3,
+    "transport": 13,
+    "education": 1
+   }
+  },
+  "miryalaguda": {
+   "total": 3,
+   "byCategory": {
+    "financial": 2,
+    "transport": 1
+   }
+  },
+  "mirzapur": {
+   "total": 3,
+   "byCategory": {
+    "financial": 1,
+    "transport": 1,
+    "education": 1
+   }
+  },
+  "moga": {
+   "total": 5,
+   "byCategory": {
+    "financial": 2,
+    "education": 1,
+    "transport": 2
+   }
+  },
+  "mokokchung": {
+   "total": 15,
+   "byCategory": {
+    "financial": 1,
+    "education": 5,
+    "postal": 9
+   }
+  },
+  "moradabad": {
+   "total": 29,
+   "byCategory": {
+    "transport": 17,
+    "financial": 8,
+    "education": 3,
+    "healthcare": 1
+   }
+  },
+  "morena": {
+   "total": 4,
+   "byCategory": {
+    "financial": 2,
+    "postal": 1,
+    "transport": 1
+   }
+  },
+  "morvi": {
+   "total": 12,
+   "byCategory": {
+    "financial": 4,
+    "education": 6,
+    "transport": 2
+   }
+  },
+  "motihari": {
+   "total": 7,
+   "byCategory": {
+    "financial": 2,
+    "transport": 4,
+    "education": 1
+   }
+  },
+  "muktsar": {
+   "total": 7,
+   "byCategory": {
+    "financial": 2,
+    "education": 1,
+    "healthcare": 2,
+    "transport": 2
+   }
+  },
+  "mumbai": {
+   "total": 366,
+   "byCategory": {
+    "transport": 133,
+    "financial": 142,
+    "healthcare": 41,
+    "education": 45,
+    "postal": 4,
+    "utilities": 1
+   }
+  },
+  "munger": {
+   "total": 4,
+   "byCategory": {
+    "financial": 1,
+    "transport": 2,
+    "education": 1
+   }
+  },
+  "murwara": {
+   "total": 10,
+   "byCategory": {
+    "financial": 3,
+    "postal": 1,
+    "transport": 6
+   }
+  },
+  "muzaffarnagar": {
+   "total": 8,
+   "byCategory": {
+    "financial": 5,
+    "transport": 3
+   }
+  },
+  "muzaffarpur": {
+   "total": 12,
+   "byCategory": {
+    "financial": 8,
+    "healthcare": 1,
+    "transport": 3
+   }
+  },
+  "mysore": {
+   "total": 80,
+   "byCategory": {
+    "transport": 7,
+    "financial": 13,
+    "healthcare": 6,
+    "education": 53,
+    "postal": 1
+   }
+  },
+  "nabadwip": {
+   "total": 26,
+   "byCategory": {
+    "financial": 2,
+    "education": 12,
+    "healthcare": 5,
+    "postal": 1,
+    "transport": 6
+   }
+  },
+  "nadiad": {
+   "total": 7,
+   "byCategory": {
+    "financial": 4,
+    "healthcare": 1,
+    "transport": 1,
+    "education": 1
+   }
+  },
+  "nagaon": {
+   "total": 9,
+   "byCategory": {
+    "financial": 3,
+    "healthcare": 1,
+    "transport": 3,
+    "education": 2
+   }
+  },
+  "nagapattinam": {
+   "total": 6,
+   "byCategory": {
+    "financial": 1,
+    "transport": 5
+   }
+  },
+  "nagda": {
+   "total": 4,
+   "byCategory": {
+    "transport": 3,
+    "financial": 1
+   }
+  },
+  "nagercoil": {
+   "total": 14,
+   "byCategory": {
+    "financial": 5,
+    "education": 4,
+    "healthcare": 2,
+    "transport": 3
+   }
+  },
+  "nagpur": {
+   "total": 107,
+   "byCategory": {
+    "transport": 47,
+    "financial": 42,
+    "education": 12,
+    "government": 1,
+    "healthcare": 4,
+    "utilities": 1
+   }
+  },
+  "naharlagun": {
+   "total": 9,
+   "byCategory": {
+    "financial": 3,
+    "education": 5,
+    "transport": 1
+   }
+  },
+  "naihati": {
+   "total": 23,
+   "byCategory": {
+    "financial": 2,
+    "education": 15,
+    "healthcare": 3,
+    "postal": 1,
+    "transport": 2
+   }
+  },
+  "nalgonda": {
+   "total": 4,
+   "byCategory": {
+    "financial": 3,
+    "transport": 1
+   }
+  },
+  "namchi": {
+   "total": 1,
+   "byCategory": {
+    "financial": 1
+   }
+  },
+  "nanded-waghala": {
+   "total": 10,
+   "byCategory": {
+    "transport": 4,
+    "financial": 4,
+    "education": 2
+   }
+  },
+  "nandurbar": {
+   "total": 5,
+   "byCategory": {
+    "financial": 3,
+    "transport": 1,
+    "education": 1
+   }
+  },
+  "nandyal": {
+   "total": 5,
+   "byCategory": {
+    "financial": 3,
+    "transport": 2
+   }
+  },
+  "nangloi-jat": {
+   "total": 7,
+   "byCategory": {
+    "education": 1,
+    "transport": 6
+   }
+  },
+  "narasaraopet": {
+   "total": 2,
+   "byCategory": {
+    "financial": 1,
+    "transport": 1
+   }
+  },
+  "nashik": {
+   "total": 48,
+   "byCategory": {
+    "transport": 4,
+    "financial": 32,
+    "education": 7,
+    "healthcare": 4,
+    "utilities": 1
+   }
+  },
+  "navi-mumbai": {
+   "total": 74,
+   "byCategory": {
+    "transport": 36,
+    "financial": 25,
+    "healthcare": 8,
+    "education": 5
+   }
+  },
+  "navsari": {
+   "total": 19,
+   "byCategory": {
+    "financial": 6,
+    "education": 10,
+    "transport": 3
+   }
+  },
+  "nellore": {
+   "total": 19,
+   "byCategory": {
+    "financial": 14,
+    "healthcare": 1,
+    "transport": 4
+   }
+  },
+  "new-delhi": {
+   "total": 4,
+   "byCategory": {
+    "education": 2,
+    "transport": 2
+   }
+  },
+  "nizamabad": {
+   "total": 9,
+   "byCategory": {
+    "financial": 5,
+    "transport": 3,
+    "healthcare": 1
+   }
+  },
+  "noida": {
+   "total": 35,
+   "byCategory": {
+    "financial": 18,
+    "education": 2,
+    "healthcare": 2,
+    "transport": 13
+   }
+  },
+  "north-dumdum": {
+   "total": 33,
+   "byCategory": {
+    "transport": 8,
+    "financial": 1,
+    "education": 22,
+    "healthcare": 1,
+    "postal": 1
+   }
+  },
+  "ongole": {
+   "total": 7,
+   "byCategory": {
+    "financial": 4,
+    "transport": 2,
+    "education": 1
+   }
+  },
+  "orai": {
+   "total": 4,
+   "byCategory": {
+    "financial": 2,
+    "education": 1,
+    "transport": 1
+   }
+  },
+  "osmanabad": {
+   "total": 3,
+   "byCategory": {
+    "financial": 1,
+    "healthcare": 1,
+    "transport": 1
+   }
+  },
+  "ozhukarai": {
+   "total": 1,
+   "byCategory": {
+    "education": 1
+   }
+  },
+  "palakkad": {
+   "total": 21,
+   "byCategory": {
+    "financial": 6,
+    "transport": 4,
+    "education": 4,
+    "healthcare": 1,
+    "public-safety": 3,
+    "postal": 3
+   }
+  },
+  "palanpur": {
+   "total": 8,
+   "byCategory": {
+    "financial": 3,
+    "transport": 3,
+    "education": 2
+   }
+  },
+  "pali": {
+   "total": 5,
+   "byCategory": {
+    "financial": 4,
+    "transport": 1
+   }
+  },
+  "pallavaram": {
+   "total": 16,
+   "byCategory": {
+    "transport": 7,
+    "financial": 5,
+    "healthcare": 4
+   }
+  },
+  "palwal": {
+   "total": 3,
+   "byCategory": {
+    "financial": 2,
+    "transport": 1
+   }
+  },
+  "panaji": {
+   "total": 31,
+   "byCategory": {
+    "financial": 11,
+    "education": 18,
+    "government": 1,
+    "healthcare": 1
+   }
+  },
+  "panchkula": {
+   "total": 104,
+   "byCategory": {
+    "transport": 17,
+    "financial": 55,
+    "education": 25,
+    "government": 1,
+    "healthcare": 6
+   }
+  },
+  "panihati": {
+   "total": 25,
+   "byCategory": {
+    "financial": 2,
+    "education": 19,
+    "healthcare": 2,
+    "transport": 2
+   }
+  },
+  "panipat": {
+   "total": 11,
+   "byCategory": {
+    "financial": 8,
+    "healthcare": 1,
+    "transport": 2
+   }
+  },
+  "panvel": {
+   "total": 11,
+   "byCategory": {
+    "financial": 5,
+    "healthcare": 1,
+    "transport": 4,
+    "education": 1
+   }
+  },
+  "parbhani": {
+   "total": 3,
+   "byCategory": {
+    "financial": 1,
+    "transport": 1,
+    "education": 1
+   }
+  },
+  "pasighat": {
+   "total": 4,
+   "byCategory": {
+    "financial": 1,
+    "education": 3
+   }
+  },
+  "patan": {
+   "total": 5,
+   "byCategory": {
+    "financial": 2,
+    "education": 2,
+    "transport": 1
+   }
+  },
+  "patiala": {
+   "total": 30,
+   "byCategory": {
+    "transport": 7,
+    "financial": 15,
+    "education": 7,
+    "healthcare": 1
+   }
+  },
+  "patna": {
+   "total": 67,
+   "byCategory": {
+    "transport": 22,
+    "financial": 27,
+    "education": 14,
+    "healthcare": 4
+   }
+  },
+  "pilibhit": {
+   "total": 3,
+   "byCategory": {
+    "financial": 2,
+    "transport": 1
+   }
+  },
+  "pimpri-chinchwad": {
+   "total": 22,
+   "byCategory": {
+    "financial": 3,
+    "transport": 11,
+    "education": 4,
+    "healthcare": 3,
+    "postal": 1
+   }
+  },
+  "ponda": {
+   "total": 9,
+   "byCategory": {
+    "financial": 1,
+    "education": 8
+   }
+  },
+  "prayagraj": {
+   "total": 32,
+   "byCategory": {
+    "financial": 15,
+    "education": 7,
+    "healthcare": 1,
+    "transport": 9
+   }
+  },
+  "proddatur": {
+   "total": 2,
+   "byCategory": {
+    "financial": 1,
+    "transport": 1
+   }
+  },
+  "puducherry": {
+   "total": 56,
+   "byCategory": {
+    "transport": 4,
+    "financial": 5,
+    "education": 44,
+    "healthcare": 3
+   }
+  },
+  "pudukkottai": {
+   "total": 2,
+   "byCategory": {
+    "financial": 1,
+    "transport": 1
+   }
+  },
+  "pune": {
+   "total": 257,
+   "byCategory": {
+    "transport": 58,
+    "financial": 102,
+    "healthcare": 28,
+    "education": 50,
+    "public-safety": 3,
+    "postal": 16
+   }
+  },
+  "puri": {
+   "total": 7,
+   "byCategory": {
+    "financial": 3,
+    "healthcare": 1,
+    "postal": 1,
+    "transport": 1,
+    "education": 1
+   }
+  },
+  "purnia": {
+   "total": 11,
+   "byCategory": {
+    "transport": 5,
+    "financial": 2,
+    "education": 4
+   }
+  },
+  "puruliya": {
+   "total": 24,
+   "byCategory": {
+    "education": 19,
+    "healthcare": 3,
+    "postal": 1,
+    "transport": 1
+   }
+  },
+  "raebareli": {
+   "total": 5,
+   "byCategory": {
+    "financial": 2,
+    "healthcare": 1,
+    "transport": 2
+   }
+  },
+  "raichur": {
+   "total": 12,
+   "byCategory": {
+    "financial": 3,
+    "education": 8,
+    "transport": 1
+   }
+  },
+  "raiganj": {
+   "total": 16,
+   "byCategory": {
+    "financial": 1,
+    "education": 13,
+    "healthcare": 1,
+    "transport": 1
+   }
+  },
+  "raigarh": {
+   "total": 7,
+   "byCategory": {
+    "financial": 4,
+    "education": 2,
+    "transport": 1
+   }
+  },
+  "raipur": {
+   "total": 48,
+   "byCategory": {
+    "transport": 12,
+    "financial": 28,
+    "education": 7,
+    "healthcare": 1
+   }
+  },
+  "rajamahendravaram": {
+   "total": 16,
+   "byCategory": {
+    "financial": 9,
+    "transport": 4,
+    "education": 3
+   }
+  },
+  "rajapalayam": {
+   "total": 3,
+   "byCategory": {
+    "financial": 1,
+    "transport": 2
+   }
+  },
+  "rajkot": {
+   "total": 93,
+   "byCategory": {
+    "transport": 3,
+    "financial": 31,
+    "education": 58,
+    "postal": 1
+   }
+  },
+  "rajnandgaon": {
+   "total": 5,
+   "byCategory": {
+    "financial": 4,
+    "transport": 1
+   }
+  },
+  "rajpur-sonarpur": {
+   "total": 36,
+   "byCategory": {
+    "financial": 6,
+    "education": 16,
+    "healthcare": 5,
+    "transport": 9
+   }
+  },
+  "ramagundam": {
+   "total": 8,
+   "byCategory": {
+    "financial": 2,
+    "utilities": 4,
+    "transport": 2
+   }
+  },
+  "rampur": {
+   "total": 4,
+   "byCategory": {
+    "financial": 2,
+    "education": 1,
+    "transport": 1
+   }
+  },
+  "ranchi": {
+   "total": 60,
+   "byCategory": {
+    "transport": 12,
+    "financial": 22,
+    "healthcare": 2,
+    "education": 24
+   }
+  },
+  "rangpo": {
+   "total": 3,
+   "byCategory": {
+    "financial": 1,
+    "utilities": 1,
+    "transport": 1
+   }
+  },
+  "ranibennur": {
+   "total": 2,
+   "byCategory": {
+    "financial": 1,
+    "transport": 1
+   }
+  },
+  "ratlam": {
+   "total": 6,
+   "byCategory": {
+    "financial": 3,
+    "postal": 1,
+    "transport": 2
+   }
+  },
+  "raurkela-industrial-township": {
+   "total": 5,
+   "byCategory": {
+    "transport": 4,
+    "education": 1
+   }
+  },
+  "rewa": {
+   "total": 10,
+   "byCategory": {
+    "transport": 2,
+    "financial": 4,
+    "postal": 2,
+    "education": 2
+   }
+  },
+  "rewari": {
+   "total": 6,
+   "byCategory": {
+    "financial": 3,
+    "transport": 3
+   }
+  },
+  "rishikesh": {
+   "total": 18,
+   "byCategory": {
+    "transport": 7,
+    "financial": 7,
+    "education": 3,
+    "utilities": 1
+   }
+  },
+  "rishra": {
+   "total": 27,
+   "byCategory": {
+    "financial": 2,
+    "education": 17,
+    "healthcare": 3,
+    "utilities": 1,
+    "transport": 4
+   }
+  },
+  "rohtak": {
+   "total": 20,
+   "byCategory": {
+    "financial": 10,
+    "education": 7,
+    "transport": 3
+   }
+  },
+  "roorkee": {
+   "total": 7,
+   "byCategory": {
+    "financial": 3,
+    "transport": 2,
+    "education": 2
+   }
+  },
+  "rourkela": {
+   "total": 19,
+   "byCategory": {
+    "transport": 3,
+    "financial": 7,
+    "healthcare": 2,
+    "public-safety": 1,
+    "postal": 1,
+    "education": 5
+   }
+  },
+  "rudrapur": {
+   "total": 6,
+   "byCategory": {
+    "financial": 3,
+    "transport": 1,
+    "education": 2
+   }
+  },
+  "sagar": {
+   "total": 9,
+   "byCategory": {
+    "financial": 2,
+    "education": 1,
+    "healthcare": 1,
+    "postal": 3,
+    "transport": 2
+   }
+  },
+  "saharanpur": {
+   "total": 9,
+   "byCategory": {
+    "financial": 5,
+    "transport": 3,
+    "education": 1
+   }
+  },
+  "saharsa": {
+   "total": 6,
+   "byCategory": {
+    "financial": 1,
+    "education": 1,
+    "transport": 4
+   }
+  },
+  "salem": {
+   "total": 26,
+   "byCategory": {
+    "financial": 13,
+    "transport": 9,
+    "education": 2,
+    "healthcare": 2
+   }
+  },
+  "sambalpur": {
+   "total": 11,
+   "byCategory": {
+    "financial": 5,
+    "education": 2,
+    "public-safety": 1,
+    "transport": 3
+   }
+  },
+  "sambhal": {
+   "total": 2,
+   "byCategory": {
+    "education": 1,
+    "transport": 1
+   }
+  },
+  "sangli-miraj-and-kupwad": {
+   "total": 15,
+   "byCategory": {
+    "financial": 7,
+    "education": 2,
+    "healthcare": 1,
+    "transport": 5
+   }
+  },
+  "santipur": {
+   "total": 14,
+   "byCategory": {
+    "financial": 1,
+    "education": 7,
+    "healthcare": 3,
+    "transport": 3
+   }
+  },
+  "sasaram": {
+   "total": 4,
+   "byCategory": {
+    "financial": 1,
+    "transport": 3
+   }
+  },
+  "satara": {
+   "total": 4,
+   "byCategory": {
+    "financial": 4
+   }
+  },
+  "satna": {
+   "total": 11,
+   "byCategory": {
+    "transport": 6,
+    "financial": 3,
+    "postal": 1,
+    "education": 1
+   }
+  },
+  "sawai-madhopur": {
+   "total": 4,
+   "byCategory": {
+    "financial": 3,
+    "transport": 1
+   }
+  },
+  "secunderabad": {
+   "total": 9,
+   "byCategory": {
+    "financial": 3,
+    "transport": 4,
+    "healthcare": 2
+   }
+  },
+  "sehore": {
+   "total": 7,
+   "byCategory": {
+    "financial": 2,
+    "postal": 1,
+    "transport": 3,
+    "education": 1
+   }
+  },
+  "serampore": {
+   "total": 34,
+   "byCategory": {
+    "financial": 2,
+    "education": 21,
+    "healthcare": 5,
+    "postal": 3,
+    "transport": 3
+   }
+  },
+  "shahjahanpur": {
+   "total": 7,
+   "byCategory": {
+    "financial": 3,
+    "transport": 4
+   }
+  },
+  "shikohabad": {
+   "total": 4,
+   "byCategory": {
+    "financial": 1,
+    "transport": 1,
+    "education": 2
+   }
+  },
+  "shillong": {
+   "total": 48,
+   "byCategory": {
+    "financial": 8,
+    "education": 32,
+    "healthcare": 2,
+    "postal": 6
+   }
+  },
+  "shimla": {
+   "total": 23,
+   "byCategory": {
+    "financial": 5,
+    "education": 13,
+    "healthcare": 1,
+    "transport": 4
+   }
+  },
+  "shivamogga": {
+   "total": 19,
+   "byCategory": {
+    "financial": 3,
+    "education": 12,
+    "healthcare": 1,
+    "transport": 3
+   }
+  },
+  "shivpuri": {
+   "total": 42,
+   "byCategory": {
+    "financial": 7,
+    "postal": 1,
+    "utilities": 2,
+    "transport": 32
+   }
+  },
+  "sikar": {
+   "total": 9,
+   "byCategory": {
+    "financial": 7,
+    "transport": 2
+   }
+  },
+  "silchar": {
+   "total": 48,
+   "byCategory": {
+    "financial": 4,
+    "education": 4,
+    "healthcare": 1,
+    "postal": 36,
+    "transport": 3
+   }
+  },
+  "siliguri": {
+   "total": 46,
+   "byCategory": {
+    "financial": 11,
+    "transport": 6,
+    "education": 26,
+    "healthcare": 2,
+    "postal": 1
+   }
+  },
+  "silvassa": {
+   "total": 8,
+   "byCategory": {
+    "financial": 6,
+    "healthcare": 1,
+    "education": 1
+   }
+  },
+  "singrauli": {
+   "total": 36,
+   "byCategory": {
+    "financial": 4,
+    "postal": 2,
+    "utilities": 11,
+    "transport": 19
+   }
+  },
+  "sirsa": {
+   "total": 5,
+   "byCategory": {
+    "financial": 3,
+    "transport": 1,
+    "education": 1
+   }
+  },
+  "sitapur": {
+   "total": 7,
+   "byCategory": {
+    "financial": 2,
+    "transport": 5
+   }
+  },
+  "siwan": {
+   "total": 6,
+   "byCategory": {
+    "financial": 2,
+    "education": 2,
+    "transport": 2
+   }
+  },
+  "solan": {
+   "total": 17,
+   "byCategory": {
+    "financial": 5,
+    "education": 7,
+    "transport": 5
+   }
+  },
+  "solapur": {
+   "total": 12,
+   "byCategory": {
+    "transport": 4,
+    "financial": 5,
+    "postal": 1,
+    "education": 2
+   }
+  },
+  "sonipat": {
+   "total": 10,
+   "byCategory": {
+    "financial": 7,
+    "transport": 2,
+    "education": 1
+   }
+  },
+  "south-dumdum": {
+   "total": 35,
+   "byCategory": {
+    "education": 29,
+    "healthcare": 1,
+    "postal": 1,
+    "transport": 4
+   }
+  },
+  "sri-ganganagar": {
+   "total": 12,
+   "byCategory": {
+    "financial": 6,
+    "transport": 4,
+    "education": 2
+   }
+  },
+  "sri-vijaya-puram": {
+   "total": 8,
+   "byCategory": {
+    "transport": 1,
+    "financial": 2,
+    "education": 4,
+    "postal": 1
+   }
+  },
+  "srikakulam": {
+   "total": 6,
+   "byCategory": {
+    "financial": 5,
+    "education": 1
+   }
+  },
+  "srinagar": {
+   "total": 48,
+   "byCategory": {
+    "transport": 4,
+    "financial": 34,
+    "education": 8,
+    "healthcare": 2
+   }
+  },
+  "sujangarh": {
+   "total": 2,
+   "byCategory": {
+    "transport": 2
+   }
+  },
+  "sultan-pur-majra": {
+   "total": 2,
+   "byCategory": {
+    "education": 1,
+    "transport": 1
+   }
+  },
+  "surat": {
+   "total": 127,
+   "byCategory": {
+    "transport": 13,
+    "financial": 59,
+    "education": 48,
+    "healthcare": 5,
+    "utilities": 2
+   }
+  },
+  "surendranagar-dudhrej": {
+   "total": 19,
+   "byCategory": {
+    "financial": 4,
+    "education": 10,
+    "transport": 5
+   }
+  },
+  "suryapet": {
+   "total": 1,
+   "byCategory": {
+    "financial": 1
+   }
+  },
+  "tadepalligudem": {
+   "total": 4,
+   "byCategory": {
+    "financial": 2,
+    "transport": 2
+   }
+  },
+  "tadipatri": {
+   "total": 3,
+   "byCategory": {
+    "financial": 1,
+    "transport": 2
+   }
+  },
+  "tambaram": {
+   "total": 13,
+   "byCategory": {
+    "transport": 5,
+    "financial": 3,
+    "education": 3,
+    "healthcare": 2
+   }
+  },
+  "tenali": {
+   "total": 7,
+   "byCategory": {
+    "financial": 3,
+    "transport": 4
+   }
+  },
+  "tezpur": {
+   "total": 5,
+   "byCategory": {
+    "financial": 3,
+    "transport": 1,
+    "education": 1
+   }
+  },
+  "thane": {
+   "total": 37,
+   "byCategory": {
+    "financial": 19,
+    "education": 5,
+    "healthcare": 5,
+    "transport": 8
+   }
+  },
+  "thanesar": {
+   "total": 11,
+   "byCategory": {
+    "financial": 4,
+    "transport": 2,
+    "education": 5
+   }
+  },
+  "thanjavur": {
+   "total": 8,
+   "byCategory": {
+    "financial": 5,
+    "education": 2,
+    "transport": 1
+   }
+  },
+  "thiruvananthapuram": {
+   "total": 138,
+   "byCategory": {
+    "transport": 9,
+    "financial": 35,
+    "education": 17,
+    "healthcare": 16,
+    "public-safety": 9,
+    "postal": 52
+   }
+  },
+  "thoothukudi": {
+   "total": 12,
+   "byCategory": {
+    "financial": 5,
+    "transport": 3,
+    "education": 2,
+    "utilities": 2
+   }
+  },
+  "thoubal": {
+   "total": 2,
+   "byCategory": {
+    "financial": 2
+   }
+  },
+  "thrissur": {
+   "total": 65,
+   "byCategory": {
+    "financial": 20,
+    "transport": 7,
+    "healthcare": 16,
+    "education": 11,
+    "public-safety": 3,
+    "postal": 8
+   }
+  },
+  "tinsukia": {
+   "total": 8,
+   "byCategory": {
+    "financial": 4,
+    "transport": 4
+   }
+  },
+  "tiruchirappalli": {
+   "total": 40,
+   "byCategory": {
+    "transport": 18,
+    "financial": 15,
+    "education": 4,
+    "healthcare": 3
+   }
+  },
+  "tirunelveli": {
+   "total": 20,
+   "byCategory": {
+    "financial": 11,
+    "transport": 7,
+    "education": 2
+   }
+  },
+  "tirupati": {
+   "total": 19,
+   "byCategory": {
+    "financial": 7,
+    "transport": 4,
+    "healthcare": 2,
+    "education": 6
+   }
+  },
+  "tiruppur": {
+   "total": 15,
+   "byCategory": {
+    "financial": 11,
+    "education": 1,
+    "transport": 3
+   }
+  },
+  "tiruvannamalai": {
+   "total": 4,
+   "byCategory": {
+    "financial": 3,
+    "transport": 1
+   }
+  },
+  "tiruvottiyur": {
+   "total": 11,
+   "byCategory": {
+    "financial": 1,
+    "education": 2,
+    "transport": 8
+   }
+  },
+  "tonk": {
+   "total": 1,
+   "byCategory": {
+    "financial": 1
+   }
+  },
+  "tuensang": {
+   "total": 7,
+   "byCategory": {
+    "education": 2,
+    "postal": 5
+   }
+  },
+  "tumkur": {
+   "total": 39,
+   "byCategory": {
+    "financial": 3,
+    "education": 33,
+    "transport": 3
+   }
+  },
+  "tura": {
+   "total": 7,
+   "byCategory": {
+    "financial": 1,
+    "education": 5,
+    "postal": 1
+   }
+  },
+  "udaipur": {
+   "total": 27,
+   "byCategory": {
+    "financial": 17,
+    "transport": 3,
+    "education": 7
+   }
+  },
+  "udaipur-tripura": {
+   "total": 7,
+   "byCategory": {
+    "financial": 1,
+    "education": 2,
+    "healthcare": 2,
+    "utilities": 1,
+    "transport": 1
+   }
+  },
+  "udgir": {
+   "total": 4,
+   "byCategory": {
+    "financial": 2,
+    "education": 1,
+    "transport": 1
+   }
+  },
+  "udhampur": {
+   "total": 7,
+   "byCategory": {
+    "transport": 3,
+    "financial": 2,
+    "education": 2
+   }
+  },
+  "ujjain": {
+   "total": 18,
+   "byCategory": {
+    "financial": 4,
+    "transport": 8,
+    "education": 4,
+    "postal": 2
+   }
+  },
+  "ulhasnagar": {
+   "total": 3,
+   "byCategory": {
+    "financial": 1,
+    "transport": 1,
+    "education": 1
+   }
+  },
+  "uluberia": {
+   "total": 18,
+   "byCategory": {
+    "financial": 1,
+    "education": 9,
+    "healthcare": 3,
+    "utilities": 1,
+    "transport": 4
+   }
+  },
+  "unnao": {
+   "total": 3,
+   "byCategory": {
+    "financial": 2,
+    "transport": 1
+   }
+  },
+  "uttarpara-kotrung": {
+   "total": 19,
+   "byCategory": {
+    "financial": 3,
+    "education": 11,
+    "healthcare": 1,
+    "postal": 1,
+    "transport": 3
+   }
+  },
+  "vadodara": {
+   "total": 93,
+   "byCategory": {
+    "transport": 12,
+    "financial": 56,
+    "education": 24,
+    "healthcare": 1
+   }
+  },
+  "vapi": {
+   "total": 16,
+   "byCategory": {
+    "financial": 9,
+    "education": 5,
+    "transport": 2
+   }
+  },
+  "varanasi": {
+   "total": 53,
+   "byCategory": {
+    "financial": 26,
+    "education": 13,
+    "healthcare": 4,
+    "transport": 10
+   }
+  },
+  "vasai-virar": {
+   "total": 15,
+   "byCategory": {
+    "financial": 7,
+    "education": 1,
+    "transport": 7
+   }
+  },
+  "vasco-da-gama": {
+   "total": 10,
+   "byCategory": {
+    "transport": 4,
+    "financial": 3,
+    "education": 2,
+    "postal": 1
+   }
+  },
+  "vellore": {
+   "total": 12,
+   "byCategory": {
+    "financial": 6,
+    "transport": 3,
+    "education": 2,
+    "healthcare": 1
+   }
+  },
+  "veraval": {
+   "total": 4,
+   "byCategory": {
+    "financial": 1,
+    "transport": 2,
+    "education": 1
+   }
+  },
+  "vidisha": {
+   "total": 6,
+   "byCategory": {
+    "financial": 2,
+    "postal": 1,
+    "transport": 3
+   }
+  },
+  "vijayanagaram": {
+   "total": 11,
+   "byCategory": {
+    "financial": 5,
+    "education": 5,
+    "transport": 1
+   }
+  },
+  "vijayawada": {
+   "total": 38,
+   "byCategory": {
+    "financial": 22,
+    "transport": 7,
+    "education": 6,
+    "healthcare": 3
+   }
+  },
+  "visakhapatnam": {
+   "total": 72,
+   "byCategory": {
+    "financial": 41,
+    "transport": 11,
+    "education": 8,
+    "healthcare": 10,
+    "utilities": 2
+   }
+  },
+  "warangal": {
+   "total": 23,
+   "byCategory": {
+    "transport": 7,
+    "financial": 11,
+    "healthcare": 2,
+    "education": 3
+   }
+  },
+  "wardha": {
+   "total": 10,
+   "byCategory": {
+    "financial": 3,
+    "healthcare": 1,
+    "transport": 4,
+    "education": 2
+   }
+  },
+  "wokha": {
+   "total": 8,
+   "byCategory": {
+    "financial": 1,
+    "education": 2,
+    "postal": 5
+   }
+  },
+  "yamunanagar": {
+   "total": 9,
+   "byCategory": {
+    "financial": 5,
+    "education": 1,
+    "utilities": 1,
+    "transport": 2
+   }
+  },
+  "yavatmal": {
+   "total": 5,
+   "byCategory": {
+    "financial": 4,
+    "transport": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,3376 @@
+[
+  {
+    "id": "indus",
+    "name": "Indus Valley Civilisation",
+    "kind": "civilisation",
+    "region": "South Asia",
+    "india": "ancient",
+    "featured": true,
+    "period": {
+      "start": -3300,
+      "end": -1300,
+      "approx": true,
+      "debated": "The Mature Harappan phase is usually dated c. 2600–1900 BCE; the wider range covers Early and Late Harappan phases."
+    },
+    "location": "Indus and Ghaggar-Hakra river systems — present-day Pakistan and north-western India",
+    "capitals": [
+      "No known capital; major cities include Harappa, Mohenjo-daro, Dholavira, Rakhigarhi, Ganweriwala"
+    ],
+    "core": [
+      68.14,
+      27.33
+    ],
+    "extent": "approximate",
+    "extentNote": "Known from excavated sites spread over roughly 1 million km²; the outer limits are inferred from site distribution, not from political borders.",
+    "summary": "One of the three earliest urban civilisations, notable for planned cities, standardised weights and bricks, drainage systems and a still-undeciphered script.",
+    "rulers": [
+      "No rulers are known by name — the script is undeciphered"
+    ],
+    "people": [],
+    "events": [
+      "neolithic-transition"
+    ],
+    "monuments": [],
+    "profile": {
+      "intro": "The Indus or Harappan civilisation flourished along the Indus and seasonal Ghaggar-Hakra rivers. Its mature phase produced some of the largest cities of the Bronze Age world.",
+      "political": "No palaces, royal tombs or named rulers have been identified. Uniform bricks, weights and seals suggest shared authority or strong trade norms, but how power was organised remains unknown.",
+      "economy": "Agriculture (wheat, barley, pulses, cotton), cattle herding, craft production (beads, shell, copper) and long-distance trade, including with Mesopotamia, where texts refer to a land called Meluhha that most scholars identify with the Indus region.",
+      "society": "Planned residential blocks of different sizes suggest social differentiation. Evidence for a priestly or warrior elite is limited and interpretations vary.",
+      "culture": "Steatite seals with animal motifs and short inscriptions, terracotta figurines, and bronze figures such as the 'Dancing Girl' from Mohenjo-daro.",
+      "architecture": "Grid-like street layouts, baked-brick houses with private wells and bathrooms, covered drains, the Great Bath at Mohenjo-daro and the reservoirs at Dholavira.",
+      "science": "A standardised system of weights based on binary and decimal ratios, measuring scales, and sophisticated hydraulic engineering.",
+      "military": "Very few weapons or fortifications built clearly for warfare have been found; city walls may have served flood control or civic purposes.",
+      "trade": "Carnelian beads and seals found in Mesopotamia and the Gulf; a dockyard-like structure at Lothal is often interpreted as maritime infrastructure, though its function is debated.",
+      "technology": "Kiln-fired bricks, copper-bronze metallurgy, bead drilling and cotton textile production.",
+      "riseDecline": "Cities developed from earlier farming villages (e.g. Mehrgarh). From c. 1900 BCE many urban centres declined; proposed causes include river shifts, a weakening monsoon, and the decline of trade. A single 'invasion' explanation is no longer widely accepted.",
+      "legacy": "Continuities in crafts, farming and possibly some cultural practices into later South Asian societies; it reshaped understanding of the antiquity of urban life in South Asia."
+    },
+    "interpretations": [
+      {
+        "topic": "Decline",
+        "views": [
+          "Climate change and a weakening monsoon reduced agricultural surplus.",
+          "Shifts or drying of the Ghaggar-Hakra and changes in the Indus course disrupted cities.",
+          "Collapse of long-distance trade with Mesopotamia reduced urban wealth.",
+          "The older Aryan-invasion explanation for destruction is now largely rejected by archaeologists."
+        ]
+      },
+      {
+        "topic": "Script and language",
+        "views": [
+          "The script is undeciphered; proposals linking it to Dravidian, Indo-Aryan or other languages remain unproven.",
+          "Some scholars question whether the signs fully encode language."
+        ]
+      }
+    ],
+    "sources": [
+      "wp:Indus_Valley_Civilisation",
+      "brit:Indus civilization",
+      "src:asi",
+      "src:kenoyer-1998",
+      "src:possehl-2002"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-04",
+    "tags": [
+      "bronze age",
+      "urban",
+      "harappa"
+    ]
+  },
+  {
+    "id": "vedic",
+    "name": "Vedic period",
+    "kind": "period",
+    "region": "South Asia",
+    "india": "ancient",
+    "period": {
+      "start": -1500,
+      "end": -500,
+      "approx": true,
+      "debated": "Dates rest largely on linguistic and textual dating of the Vedas and are approximate."
+    },
+    "location": "North-western India (Punjab) and later the Ganga-Yamuna plain",
+    "core": [
+      76.5,
+      29.5
+    ],
+    "extent": "approximate",
+    "extentNote": "Reconstructed from geographical references in Vedic texts; no political borders.",
+    "summary": "Period in which the Vedic texts were composed; associated with pastoral then agrarian societies, the emergence of the varna ideology and early state formation in the Ganga plain.",
+    "people": [],
+    "events": [],
+    "interpretations": [
+      {
+        "topic": "Origins of Indo-Aryan speakers",
+        "views": [
+          "Most linguists and geneticists support migration of Indo-Aryan language speakers into South Asia during the 2nd millennium BCE.",
+          "An 'Indigenous Aryan' view holds that Indo-Aryan languages originated within South Asia; it has limited support among linguists."
+        ]
+      }
+    ],
+    "sources": [
+      "wp:Vedic_period",
+      "brit:Vedic religion",
+      "src:thapar-2002"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Vedic period is named after the Vedas, Sanskrit texts composed and transmitted orally for centuries before being written down. They are the main evidence for the period, alongside archaeology of the north-west and the Ganga plain.",
+      "political": "The Rigveda describes tribes (jana) led by chiefs (rajan) with assemblies such as the sabha and samiti. Later Vedic texts show larger territorial kingdoms (janapadas) and elaborate royal consecration rituals such as the rajasuya.",
+      "economy": "Early Vedic society was largely pastoral, with cattle as the main measure of wealth. Later texts reflect settled agriculture of barley and rice, iron tools from around 1000 BCE and growing craft specialisation.",
+      "society": "The four-fold varna scheme appears in a late hymn of the Rigveda and becomes more prominent in later texts; how far it described actual society is debated. Lineage and household were central social units.",
+      "culture": "Fire sacrifice (yajna), hymns to deities such as Indra, Agni and Varuna, and later the philosophical enquiries of the early Upanishads into the self (atman) and ultimate reality (brahman).",
+      "architecture": "No monumental architecture survives. Settlements were built of timber, mud and thatch; Painted Grey Ware sites in the Ganga-Yamuna doab are associated with the later period.",
+      "science": "Ritual needs drove early geometry (the Shulba Sutras on altar construction, compiled later) and close observation of the calendar, phonetics and grammar.",
+      "military": "Hymns describe horse-drawn chariots, bows and conflict between tribes, such as the Battle of the Ten Kings recorded in the Rigveda.",
+      "trade": "Exchange of cattle, horses and goods within and between communities; long-distance trade grew in the later period with urbanisation of the Ganga plain.",
+      "technology": "Spoked-wheel chariots, horse use, and iron metallurgy in the later Vedic phase.",
+      "riseDecline": "Associated with Indo-Aryan-speaking groups in the north-west, whose language belongs to the Indo-European family; the period shaded into the age of the Mahajanapadas, cities and new religious movements around the 6th–5th centuries BCE.",
+      "legacy": "The Vedas remain sacred texts of Hinduism, and Sanskrit became a classical language of South and South-East Asia."
+    }
+  },
+  {
+    "id": "mahajanapadas",
+    "name": "Mahajanapadas",
+    "kind": "period",
+    "region": "South Asia",
+    "india": "ancient",
+    "period": {
+      "start": -600,
+      "end": -345,
+      "approx": true,
+      "precision": "year"
+    },
+    "location": "Northern India from Gandhara to Anga",
+    "core": [
+      82.0,
+      25.5
+    ],
+    "extent": "approximate",
+    "extentNote": "Sixteen great realms listed in Buddhist and Jain texts; their extents are approximate.",
+    "summary": "Sixteen 'great realms' — kingdoms and oligarchic republics (gana-sanghas) such as Magadha, Kosala, Vatsa, Avanti and the Vajji confederacy — that competed for dominance in the 6th–4th centuries BCE.",
+    "people": [
+      "buddha"
+    ],
+    "events": [],
+    "sources": [
+      "wp:Mahajanapadas",
+      "brit:Mahajanapada",
+      "src:thapar-2002"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "Buddhist and Jain texts list sixteen 'great realms' (mahajanapadas) across northern India, including Magadha, Kosala, Vatsa, Avanti, Kuru and the Vajji confederacy.",
+      "political": "Both monarchies and oligarchic republics (gana-sanghas) existed. In republics such as the Vajji and Shakya, assemblies of leading clans made decisions.",
+      "economy": "A 'second urbanisation' of the Ganga valley, based on wet rice agriculture, crafts and the first Indian coins — silver punch-marked coins.",
+      "society": "Cities such as Shravasti, Kaushambi and Rajagriha grew. Merchants (setthis) and guilds became important patrons.",
+      "culture": "The age of the Buddha and Mahavira and of many other teachers who questioned Vedic ritual.",
+      "architecture": "Fortified cities with ramparts and moats; houses mainly of timber and mud brick.",
+      "science": "Philosophical schools debated knowledge and causation; grammar and phonetics continued to develop.",
+      "military": "Wars among the realms gradually reduced their number; Magadha absorbed Anga, Kosala and the Vajji confederacy.",
+      "trade": "Routes such as the Uttarapatha (north-west to the Ganga plain) and the Dakshinapatha (to the Deccan) linked towns.",
+      "technology": "Iron tools for clearing forest, and coinage.",
+      "riseDecline": "Arose from the later Vedic janapadas; ended as Magadha unified most of the Ganga plain under the Nandas and then the Mauryas.",
+      "legacy": "Their contest set the stage for the first subcontinental empire."
+    }
+  },
+  {
+    "id": "magadha",
+    "name": "Magadha",
+    "kind": "kingdom",
+    "region": "South Asia",
+    "india": "ancient",
+    "period": {
+      "start": -544,
+      "end": -322,
+      "approx": true,
+      "debated": "The traditional dating of the Haryanka dynasty depends on contested dates for the Buddha's lifetime."
+    },
+    "location": "South Bihar, India",
+    "capitals": [
+      "Rajagriha (Rajgir)",
+      "Pataliputra (Patna)"
+    ],
+    "core": [
+      85.42,
+      25.03
+    ],
+    "extent": "approximate",
+    "extentNote": "Core region in south Bihar; expansion is known from texts, not mapped borders.",
+    "summary": "The kingdom that absorbed its rivals under the Haryanka, Shishunaga and Nanda dynasties and became the foundation of the Mauryan Empire.",
+    "rulers": [
+      "Bimbisara",
+      "Ajatashatru",
+      "Mahapadma Nanda",
+      "Dhana Nanda"
+    ],
+    "sources": [
+      "wp:Magadha",
+      "brit:Magadha",
+      "src:thapar-2002"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "Magadha, in present-day southern Bihar, grew from one of the mahajanapadas into the dominant power of northern India.",
+      "political": "Ruled successively by the Haryanka (including Bimbisara and Ajatashatru), Shishunaga and Nanda dynasties. Kings expanded by war, marriage alliances and diplomacy.",
+      "economy": "Fertile rice-growing plains, access to iron and timber, and control of river trade along the Ganga.",
+      "society": "Urban centres at Rajagriha and later Pataliputra; Buddhist texts describe a diverse society of merchants, artisans and ascetics.",
+      "culture": "Central to early Buddhism and Jainism; the Buddha taught in Magadha and the First Buddhist Council is traditionally placed at Rajagriha.",
+      "architecture": "Cyclopean walls at Rajagriha; Ajatashatru fortified Pataligrama, which became Pataliputra.",
+      "science": "Administrative record-keeping and taxation became more systematic, especially under the Nandas.",
+      "military": "The Nandas are said in Greek accounts to have commanded a very large army; elephants were a key arm.",
+      "trade": "River trade on the Ganga and overland routes to the north-west and Bengal.",
+      "technology": "Iron weapons and tools; tradition credits Ajatashatru with new siege engines.",
+      "riseDecline": "Rose under Bimbisara (traditionally 6th century BCE); the last Nanda king was overthrown by Chandragupta Maurya c. 322–321 BCE.",
+      "legacy": "Pataliputra remained the capital of the Mauryas and the Guptas."
+    }
+  },
+  {
+    "id": "maurya",
+    "name": "Mauryan Empire",
+    "kind": "empire",
+    "region": "South Asia",
+    "india": "ancient",
+    "featured": true,
+    "period": {
+      "start": -322,
+      "end": -185,
+      "approx": "start",
+      "debated": "Chandragupta's accession is dated c. 322–321 BCE."
+    },
+    "location": "Most of the Indian subcontinent and parts of present-day Afghanistan",
+    "capitals": [
+      "Pataliputra (Patna)"
+    ],
+    "core": [
+      85.14,
+      25.61
+    ],
+    "extent": "approximate",
+    "extentNote": "Extent is inferred mainly from the find-spots of Ashoka's inscriptions; control over forest regions and the far south was limited or indirect.",
+    "summary": "The first empire to unite most of the Indian subcontinent, founded by Chandragupta Maurya; known for Ashoka's edicts promoting dhamma after the Kalinga war.",
+    "rulers": [
+      "Chandragupta Maurya (r. c. 322–298 BCE)",
+      "Bindusara (r. c. 298–272 BCE)",
+      "Ashoka (r. c. 268–232 BCE)",
+      "Brihadratha (last ruler, killed c. 185 BCE)"
+    ],
+    "people": [
+      "chandragupta-maurya",
+      "ashoka",
+      "kautilya"
+    ],
+    "events": [
+      "kalinga-war"
+    ],
+    "monuments": [],
+    "profile": {
+      "intro": "Founded when Chandragupta overthrew the Nanda dynasty of Magadha, the Mauryan state became the largest polity in South Asian history up to that time.",
+      "political": "A centralised monarchy with provincial capitals (e.g. Taxila, Ujjain, Tosali, Suvarnagiri) governed by princes or officials. Greek accounts by Megasthenes and the Arthashastra describe an elaborate bureaucracy, though the Arthashastra's date and its relationship to Mauryan practice are debated.",
+      "economy": "Agrarian taxation, state involvement in mining, forests and trade, punch-marked silver coinage and road networks linking the Ganga plain to the north-west.",
+      "society": "Varna ideals coexisted with Buddhist, Jain and Ajivika communities; Megasthenes' description of seven 'castes' reflects an outsider's classification.",
+      "culture": "Ashoka's edicts in Prakrit (mostly in Brahmi script, Kharosthi in the north-west, and Greek and Aramaic in Afghanistan) are among the earliest deciphered written records of India.",
+      "architecture": "Polished sandstone pillars with animal capitals (the Lion Capital of Sarnath is India's national emblem), early stupas and the rock-cut Barabar caves.",
+      "science": "Evidence is limited; the empire's administration implies record-keeping, measurement and engineering, but few scientific texts can be securely dated to this period.",
+      "military": "Greek sources report a very large standing army of infantry, cavalry, chariots and elephants. The Kalinga war under Ashoka is the best-known campaign.",
+      "trade": "Links with the Hellenistic world through the north-west, and internal routes such as the later-named Uttarapatha (northern road).",
+      "technology": "Stone polishing of a quality unmatched for centuries, iron tools and large-scale water works such as the Sudarshana lake reservoir in Gujarat.",
+      "riseDecline": "Rose by conquering Magadha's rivals and Seleucid territories in the north-west (c. 305–303 BCE). After Ashoka the empire fragmented; the last Mauryan ruler was killed by his general Pushyamitra Shunga c. 185 BCE.",
+      "legacy": "A model of pan-Indian empire; Ashoka's ideas of ethical rule and his symbols were adopted by the Republic of India."
+    },
+    "interpretations": [
+      {
+        "topic": "Nature of the state",
+        "views": [
+          "Older scholarship saw a highly centralised bureaucratic empire.",
+          "Romila Thapar and others argue for a 'metropolitan core with peripheral areas' governed more loosely."
+        ]
+      }
+    ],
+    "sources": [
+      "wp:Maurya_Empire",
+      "brit:Mauryan empire",
+      "src:ashoka-edicts",
+      "src:thapar-2002",
+      "src:megasthenes"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04",
+    "tags": [
+      "ashoka",
+      "edicts",
+      "pataliputra"
+    ]
+  },
+  {
+    "id": "post-maurya",
+    "name": "Post-Mauryan kingdoms (Shunga, Satavahana, Kushan)",
+    "kind": "period",
+    "region": "South Asia",
+    "india": "ancient",
+    "period": {
+      "start": -185,
+      "end": 320,
+      "approx": true
+    },
+    "location": "Ganga plain (Shungas), Deccan (Satavahanas), north-west and Central Asia (Kushans)",
+    "core": [
+      78.0,
+      22.0
+    ],
+    "extent": "approximate",
+    "extentNote": "Several overlapping polities; boundaries are poorly documented.",
+    "summary": "A period of regional powers after the Mauryas: the Shungas in Magadha, the Satavahanas in the Deccan, Indo-Greeks and Shakas in the north-west, and the Kushan Empire linking India to Central Asian trade.",
+    "rulers": [
+      "Pushyamitra Shunga",
+      "Gautamiputra Satakarni",
+      "Kanishka (Kushan; reign dated from c. 127 CE, debated)"
+    ],
+    "sources": [
+      "wp:Kushan_Empire",
+      "wp:Satavahana_dynasty",
+      "wp:Shunga_Empire",
+      "src:thapar-2002"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "After the Mauryas, power in South Asia was shared among several states: the Shungas and Kanvas in the Ganga valley, Indo-Greek, Shaka and Kushan rulers in the north-west, and the Satavahanas in the Deccan.",
+      "political": "Kushan emperors, notably Kanishka (2nd century CE), ruled from Central Asia to the Ganga plain. Satavahana kings ruled the Deccan; Shaka satraps ruled western India.",
+      "economy": "Flourishing agriculture, craft guilds (shrenis) and large-scale coinage, including Kushan gold coins.",
+      "society": "Foreign ruling groups were absorbed into Indian society; inscriptions record donations by merchants, artisans and women.",
+      "culture": "Mahayana Buddhism developed; the Gandhara and Mathura schools produced early images of the Buddha. Sanskrit inscriptions became more common.",
+      "architecture": "Stupas at Sanchi and Bharhut with carved gateways, and rock-cut chaitya halls in the Western Ghats such as Karla.",
+      "science": "Medical texts associated with Charaka and Sushruta are traditionally placed in or near this period, though their dating is debated.",
+      "military": "Frequent conflict on the north-western frontier and between Satavahanas and western Shakas.",
+      "trade": "Strong links with the Roman world by sea from ports such as Barygaza and Muziris, and with China via Central Asian Silk Road routes.",
+      "technology": "Advances in coin minting, stone carving and shipbuilding.",
+      "riseDecline": "Began with the fall of the Mauryas c. 185 BCE; regional powers gave way to the Guptas in the north from the 4th century CE.",
+      "legacy": "Connected India to the Silk Roads; the Shaka era of 78 CE is still used in India's national calendar."
+    }
+  },
+  {
+    "id": "sangam",
+    "name": "Sangam period",
+    "kind": "period",
+    "region": "South Asia",
+    "india": "ancient",
+    "period": {
+      "start": -300,
+      "end": 300,
+      "approx": true,
+      "debated": "Dates for the Sangam corpus vary considerably between scholars."
+    },
+    "location": "Tamilakam — present-day Tamil Nadu and Kerala",
+    "core": [
+      78.5,
+      10.2
+    ],
+    "extent": "approximate",
+    "extentNote": "The Chera, Chola and Pandya realms are known from poetry and inscriptions; borders are not documented.",
+    "summary": "Era named after the Tamil literary assemblies; the Sangam poems describe the Chera, early Chola and Pandya kingdoms and a thriving maritime trade with the Roman world.",
+    "sources": [
+      "wp:Sangam_period",
+      "brit:Sangam literature",
+      "src:thapar-2002"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Sangam period takes its name from later traditions of literary academies in Madurai. Its poetry is the earliest Tamil literature.",
+      "political": "The Chera, Chola and Pandya lineages, known also from Ashoka's edicts, ruled alongside many lesser chieftains.",
+      "economy": "Rice agriculture in river valleys, pastoralism and hunting in the hills, pearl fishing and spices such as pepper.",
+      "society": "Poems describe five landscapes (tinai), each associated with ways of life and themes of love or war.",
+      "culture": "Akam (inner, love) and puram (outer, heroic and public) poetry; hero stones commemorated warriors.",
+      "architecture": "Little survives above ground; excavations reveal brick structures and ports.",
+      "science": "Tamil grammar later codified in the Tolkappiyam, whose dating is debated.",
+      "military": "Frequent warfare between kings and chieftains is a major theme of puram poetry.",
+      "trade": "Maritime trade with the Roman world through ports such as Muziris and Arikamedu, where Roman pottery and coins have been found.",
+      "technology": "Iron working and ship-borne trade; Tamil-Brahmi inscriptions on pottery and in caves.",
+      "riseDecline": "The literary corpus is usually dated between c. 300 BCE and 300 CE; the following Kalabhra period is poorly documented.",
+      "legacy": "Foundational to classical Tamil literary culture."
+    }
+  },
+  {
+    "id": "gupta",
+    "name": "Gupta Empire",
+    "kind": "empire",
+    "region": "South Asia",
+    "india": "ancient",
+    "featured": true,
+    "period": {
+      "start": 320,
+      "end": 550,
+      "approx": true,
+      "debated": "The Gupta era begins in 319/320 CE; the empire's end is gradual, usually placed in the mid-6th century."
+    },
+    "location": "Northern and central India",
+    "capitals": [
+      "Pataliputra",
+      "Ujjain (secondary seat under Chandragupta II)"
+    ],
+    "core": [
+      85.14,
+      25.61
+    ],
+    "extent": "approximate",
+    "extentNote": "Directly ruled the Ganga plain; many regions were tributary kingdoms rather than provinces.",
+    "summary": "An empire under which Sanskrit literature, mathematics, astronomy and temple art flourished; often called a 'classical age', a label historians now use with caution.",
+    "rulers": [
+      "Chandragupta I (r. c. 320–335)",
+      "Samudragupta (r. c. 335–375)",
+      "Chandragupta II (r. c. 375–415)",
+      "Kumaragupta I (r. c. 415–455)",
+      "Skandagupta (r. c. 455–467)"
+    ],
+    "people": [
+      "aryabhata",
+      "kalidasa",
+      "samudragupta",
+      "chandragupta-ii"
+    ],
+    "events": [],
+    "monuments": [
+      "ajanta"
+    ],
+    "profile": {
+      "intro": "Beginning as a small kingdom in Magadha, the Guptas expanded through conquest and marriage alliances to dominate northern India for about two centuries.",
+      "political": "A monarchy with a core of directly administered provinces (bhuktis) and many subordinate rulers who paid tribute. Land grants to Brahmins and temples increased.",
+      "economy": "Agriculture, crafts and trade; the Guptas issued high-quality gold coins (dinaras). Some historians argue that urban decline and land grants signalled early feudalisation; others dispute this.",
+      "society": "Brahmanical social norms were strengthened in law books, while Buddhist and Jain institutions such as Nalanda also received patronage.",
+      "culture": "Kalidasa's dramas and poetry, the codification of several Puranas, and refined Buddhist and Hindu sculpture at Sarnath and Mathura.",
+      "architecture": "Early structural Hindu temples (e.g. Deogarh Dashavatara temple, Sanchi temple 17) and the later Ajanta cave paintings of the Vakatakas, a contemporary allied dynasty.",
+      "science": "Aryabhata's Aryabhatiya (499 CE) on mathematics and astronomy; place-value numerals with zero were developing in this broad period.",
+      "military": "Samudragupta's campaigns are recorded in the Allahabad pillar inscription composed by Harishena; armies combined cavalry, elephants and infantry.",
+      "trade": "Trade with South-East Asia and the Mediterranean continued; western trade may have declined after the 5th century.",
+      "technology": "The Iron Pillar at the Qutb complex in Delhi, usually attributed to the Gupta period, is known for its corrosion resistance.",
+      "riseDecline": "Expansion under Samudragupta and Chandragupta II; from the late 5th century pressure from the Alchon Huns and the rise of regional powers weakened the empire.",
+      "legacy": "Enduring models of Sanskrit courtly culture, temple architecture and mathematical astronomy."
+    },
+    "interpretations": [
+      {
+        "topic": "'Golden Age' label",
+        "views": [
+          "Nationalist historians of the early 20th century described the Guptas as a golden age.",
+          "Later historians stress that prosperity was uneven and that the label reflects elite cultural achievements."
+        ]
+      }
+    ],
+    "sources": [
+      "wp:Gupta_Empire",
+      "brit:Gupta dynasty",
+      "src:allahabad-pillar",
+      "src:thapar-2002"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04",
+    "tags": [
+      "classical",
+      "sanskrit",
+      "mathematics"
+    ]
+  },
+  {
+    "id": "harsha",
+    "name": "Harsha's kingdom (Pushyabhuti dynasty)",
+    "kind": "kingdom",
+    "region": "South Asia",
+    "india": "early-medieval",
+    "period": {
+      "start": 606,
+      "end": 647
+    },
+    "location": "Northern India",
+    "capitals": [
+      "Thanesar",
+      "Kannauj"
+    ],
+    "core": [
+      79.92,
+      27.05
+    ],
+    "extent": "approximate",
+    "extentNote": "Harsha's authority was largely over the Ganga plain; claims of wider overlordship come from court sources.",
+    "summary": "Harshavardhana ruled much of northern India from Kannauj; known through Banabhatta's Harshacharita and the account of the Chinese pilgrim Xuanzang. He was checked in the Deccan by the Chalukya king Pulakeshin II.",
+    "rulers": [
+      "Harshavardhana (r. 606–647)"
+    ],
+    "sources": [
+      "wp:Harsha",
+      "brit:Harsha",
+      "src:xuanzang"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "Harshavardhana (r. 606–647) ruled from Kannauj and was the most powerful king in north India in the early 7th century.",
+      "political": "Harsha held hegemony over many feudatory rulers rather than direct centralised control. He was defeated in the Deccan by the Chalukya king Pulakeshin II.",
+      "economy": "An agrarian economy with growing land grants to Brahmins and religious institutions.",
+      "society": "Xuanzang describes a hierarchical society, Buddhist monasteries and large religious assemblies held by Harsha.",
+      "culture": "Harsha patronised Buddhism and Shaivism and is credited with three Sanskrit plays. His court poet Banabhatta wrote the Harshacharita.",
+      "architecture": "Few buildings survive securely dated to his reign; Nalanda flourished with royal support.",
+      "science": "Nalanda was a centre of Buddhist philosophy, logic and medicine.",
+      "military": "Large armies with elephants and cavalry, according to Xuanzang.",
+      "trade": "Diplomatic and religious exchanges with Tang China, including embassies.",
+      "technology": "No distinctive technological developments are recorded for the reign.",
+      "riseDecline": "Harsha inherited Thanesar and Kannauj after family deaths; the kingdom broke apart after his death in 647 without an heir.",
+      "legacy": "Unusually well documented through Banabhatta and Xuanzang."
+    },
+    "people": [
+      "harshavardhana"
+    ]
+  },
+  {
+    "id": "pallava",
+    "name": "Pallava dynasty",
+    "kind": "dynasty",
+    "region": "South Asia",
+    "india": "early-medieval",
+    "period": {
+      "start": 275,
+      "end": 897,
+      "approx": "start"
+    },
+    "location": "Northern Tamil Nadu and southern Andhra Pradesh",
+    "capitals": [
+      "Kanchipuram"
+    ],
+    "core": [
+      79.7,
+      12.83
+    ],
+    "extent": "approximate",
+    "extentNote": "Extent varied with wars against the Chalukyas and Pandyas.",
+    "summary": "Dynasty that pioneered rock-cut and structural stone temple architecture in South India, including the monuments at Mamallapuram.",
+    "rulers": [
+      "Mahendravarman I (r. c. 600–630)",
+      "Narasimhavarman I (r. c. 630–668)",
+      "Rajasimha / Narasimhavarman II"
+    ],
+    "sources": [
+      "wp:Pallava_dynasty",
+      "brit:Pallava dynasty",
+      "unesco:249"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Pallavas ruled from Kanchipuram in northern Tamil Nadu and are best known for their stone temples at Mamallapuram and Kanchipuram.",
+      "political": "Kings such as Mahendravarman I and Narasimhavarman I fought a long rivalry with the Chalukyas of Badami; Narasimhavarman I captured Badami c. 642.",
+      "economy": "Irrigated agriculture supported by tanks, and temple-centred land grants.",
+      "society": "Brahmin settlements (brahmadeyas) and temple communities grew in importance.",
+      "culture": "Tamil devotional (bhakti) saints, the Nayanars and Alvars, were active; Sanskrit literature was patronised at Kanchipuram.",
+      "architecture": "Rock-cut shrines, monolithic rathas, the 'Descent of the Ganga' relief and the Shore Temple at Mamallapuram, and the Kailasanatha temple at Kanchipuram.",
+      "science": "Kanchipuram was a centre of learning (ghatika).",
+      "military": "Repeated wars with the Chalukyas and later the Pandyas and Rashtrakutas.",
+      "trade": "Ports such as Mamallapuram linked south India with South-East Asia and Sri Lanka.",
+      "technology": "Mastery of carving granite, moving from rock-cut to structural stone temples.",
+      "riseDecline": "Emerged in the 3rd–4th centuries; were overthrown by the Cholas in the late 9th century.",
+      "legacy": "Pallava architecture influenced temple building in south India and South-East Asia; Mamallapuram is a World Heritage Site."
+    }
+  },
+  {
+    "id": "chalukya",
+    "name": "Chalukya dynasty (Badami)",
+    "kind": "dynasty",
+    "region": "South Asia",
+    "india": "early-medieval",
+    "period": {
+      "start": 543,
+      "end": 753
+    },
+    "location": "Western Deccan — present-day Karnataka and Maharashtra",
+    "capitals": [
+      "Vatapi (Badami)"
+    ],
+    "core": [
+      75.68,
+      15.92
+    ],
+    "extent": "approximate",
+    "extentNote": "Core in northern Karnataka; frontier with the Pallavas shifted repeatedly.",
+    "summary": "Deccan dynasty whose ruler Pulakeshin II halted Harsha's southward expansion; patrons of temples at Badami, Aihole and Pattadakal.",
+    "rulers": [
+      "Pulakeshin I",
+      "Pulakeshin II (r. c. 610–642)",
+      "Vikramaditya II"
+    ],
+    "sources": [
+      "wp:Chalukya_dynasty",
+      "brit:Chalukya dynasty",
+      "unesco:239"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Chalukyas of Badami (Vatapi) ruled much of the Deccan from the mid-6th to mid-8th centuries.",
+      "political": "Pulakeshin II (r. c. 610–642) defeated Harsha on the Narmada; his Aihole inscription (634) records his reign. Kings ruled through feudatories.",
+      "economy": "Agrarian base in the Deccan and coastal trade on the west coast.",
+      "society": "Patronage of Vedic, Jain and Shaiva and Vaishnava communities.",
+      "culture": "Sanskrit and Kannada inscriptions; Ravikirti's Aihole praise-poem.",
+      "architecture": "Experiments in both northern (nagara) and southern (dravida) temple forms at Aihole, Badami (cave temples) and Pattadakal.",
+      "science": "Temple-building texts and practices developed in Chalukya workshops.",
+      "military": "Long wars with the Pallavas, who captured Badami c. 642; Vikramaditya II later took Kanchipuram.",
+      "trade": "West-coast ports connected the Deccan with Arabia and Persia.",
+      "technology": "Sandstone carving and structural temple engineering.",
+      "riseDecline": "Founded by Pulakeshin I c. 543; overthrown c. 753 by their feudatory Dantidurga, founder of the Rashtrakutas. Later Chalukya branches ruled from Kalyani and Vengi.",
+      "legacy": "Pattadakal is a World Heritage Site illustrating the meeting of temple traditions."
+    }
+  },
+  {
+    "id": "rashtrakuta",
+    "name": "Rashtrakuta dynasty",
+    "kind": "dynasty",
+    "region": "South Asia",
+    "india": "early-medieval",
+    "period": {
+      "start": 753,
+      "end": 982,
+      "approx": "end"
+    },
+    "location": "Deccan",
+    "capitals": [
+      "Manyakheta (Malkhed)"
+    ],
+    "core": [
+      77.16,
+      17.19
+    ],
+    "extent": "approximate",
+    "extentNote": "Campaigns reached the Ganga plain and the far south at times; stable core in the Deccan.",
+    "summary": "Deccan power that contested northern India with the Palas and Gurjara-Pratiharas; under Krishna I the Kailasa temple at Ellora was carved from the rock.",
+    "rulers": [
+      "Dantidurga",
+      "Krishna I",
+      "Govinda III",
+      "Amoghavarsha I"
+    ],
+    "monuments": [
+      "ellora"
+    ],
+    "sources": [
+      "wp:Rashtrakuta_dynasty",
+      "brit:Rashtrakuta dynasty",
+      "unesco:243"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Rashtrakutas ruled the Deccan from Manyakheta and were among the strongest powers of 8th–10th century India.",
+      "political": "Kings such as Dhruva and Govinda III campaigned as far as Kannauj; Amoghavarsha I had a long, relatively peaceful reign.",
+      "economy": "Agriculture, control of west-coast trade, and revenue from extensive territories.",
+      "society": "Arab visitors such as Sulaiman described the Rashtrakuta king as one of the great rulers of the world.",
+      "culture": "Patrons of Kannada and Sanskrit literature; Amoghavarsha I is credited with the Kannada poetics Kavirajamarga. Jainism flourished alongside Shaivism.",
+      "architecture": "The monolithic Kailasa temple (Cave 16) at Ellora, attributed to Krishna I, carved down from the rock.",
+      "science": "The Jain mathematician Mahavira wrote the Ganitasarasangraha at Amoghavarsha's court (9th century).",
+      "military": "Part of the 'tripartite struggle' with the Palas and Gurjara-Pratiharas over Kannauj.",
+      "trade": "Good relations with Arab traders on the west coast.",
+      "technology": "Monumental rock excavation on an unprecedented scale at Ellora.",
+      "riseDecline": "Dantidurga overthrew the Chalukyas c. 753; the dynasty was replaced by the Western Chalukyas of Kalyani in the 970s–980s.",
+      "legacy": "Ellora's Kailasa temple is one of the greatest works of Indian architecture."
+    }
+  },
+  {
+    "id": "pala",
+    "name": "Pala Empire",
+    "kind": "empire",
+    "region": "South Asia",
+    "india": "early-medieval",
+    "period": {
+      "start": 750,
+      "end": 1161,
+      "approx": true,
+      "debated": "End dates between 1161 and 1174 are given in different sources."
+    },
+    "location": "Bengal and Bihar",
+    "capitals": [
+      "Pataliputra and other royal camps"
+    ],
+    "core": [
+      87.0,
+      24.5
+    ],
+    "extent": "approximate",
+    "extentNote": "Bengal-Bihar core; brief claims over Kannauj under Dharmapala.",
+    "summary": "Buddhist-patron dynasty of eastern India that supported the monastic universities of Nalanda and Vikramashila and influenced Buddhism in Tibet and South-East Asia.",
+    "rulers": [
+      "Gopala (said to have been chosen by notables)",
+      "Dharmapala",
+      "Devapala"
+    ],
+    "sources": [
+      "wp:Pala_Empire",
+      "brit:Pala dynasty"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Palas ruled Bengal and Bihar for about four centuries and were major patrons of Buddhism.",
+      "political": "Gopala was reportedly chosen by local leaders around 750; Dharmapala and Devapala extended power and contested Kannauj.",
+      "economy": "Fertile delta agriculture and trade through the Bay of Bengal.",
+      "society": "Buddhist, Brahmanical and Shaiva communities coexisted; copper-plate grants record land donations.",
+      "culture": "Mahayana and Vajrayana Buddhism; the monastic universities of Nalanda, Vikramashila and Odantapuri; distinctive bronze and black-stone sculpture.",
+      "architecture": "The great monastery of Somapura (Paharpur, Bangladesh), a World Heritage Site.",
+      "science": "Monasteries taught logic, grammar, medicine and astronomy; scholars such as Atisha travelled to Tibet.",
+      "military": "Wars with the Rashtrakutas and Gurjara-Pratiharas.",
+      "trade": "Contacts with South-East Asia, including the Shailendras of Srivijaya, who endowed a monastery at Nalanda.",
+      "technology": "Metal casting of bronze images.",
+      "riseDecline": "Declined in the 11th–12th centuries and gave way to the Sena dynasty.",
+      "legacy": "Transmitted Indian Buddhism to Tibet and South-East Asia."
+    }
+  },
+  {
+    "id": "chola",
+    "name": "Chola Empire (Imperial Cholas)",
+    "kind": "empire",
+    "region": "South Asia",
+    "india": "early-medieval",
+    "featured": true,
+    "period": {
+      "start": 848,
+      "end": 1279,
+      "approx": "start"
+    },
+    "location": "Kaveri delta, extending over South India and Sri Lanka, with naval expeditions to South-East Asia",
+    "capitals": [
+      "Thanjavur",
+      "Gangaikonda Cholapuram"
+    ],
+    "core": [
+      79.13,
+      10.79
+    ],
+    "extent": "approximate",
+    "extentNote": "Directly ruled Tamil country; overseas expeditions (e.g. against Srivijaya c. 1025) were raids, not lasting territorial control.",
+    "summary": "A South Indian empire famed for its bronze sculpture, monumental temples, village assemblies and the overseas campaigns of Rajendra I.",
+    "rulers": [
+      "Vijayalaya (founder, c. 848)",
+      "Rajaraja I (r. 985–1014)",
+      "Rajendra I (r. 1014–1044)",
+      "Kulottunga I (r. 1070–1122)"
+    ],
+    "people": [
+      "rajaraja-chola",
+      "rajendra-chola"
+    ],
+    "events": [
+      "chola-srivijaya"
+    ],
+    "monuments": [],
+    "profile": {
+      "intro": "The Imperial Cholas rose from the Kaveri delta in the 9th century and, under Rajaraja I and Rajendra I, became the dominant power in South India.",
+      "political": "Kingship supported by a dense network of temple and village institutions. Uttaramerur inscriptions (of Parantaka I's time) describe selection of village assembly members by lot.",
+      "economy": "Irrigated rice agriculture in the delta, temple-centred redistribution, land revenue surveys under Rajaraja I, and merchant guilds such as the Ainnurruvar.",
+      "society": "Brahmin settlements (brahmadeyas), non-Brahmin agrarian villages and merchant towns; temples employed dancers, musicians and craftspeople.",
+      "culture": "Tamil devotional (Bhakti) poetry was compiled into canons; Chola bronzes such as the Nataraja are celebrated worldwide.",
+      "architecture": "The Brihadisvara temple at Thanjavur (completed c. 1010) and the temples of Gangaikonda Cholapuram and Darasuram — together the 'Great Living Chola Temples' World Heritage Site.",
+      "science": "Advanced water management — tanks, canals and the earlier Kallanai on the Kaveri — and sophisticated bronze casting by the lost-wax method.",
+      "military": "Large armies and a navy capable of expeditions to Sri Lanka, the Maldives and, under Rajendra I, the Srivijaya kingdom in South-East Asia.",
+      "trade": "Indian Ocean trade with South-East Asia and Song China; Chola embassies to China are recorded in Chinese sources.",
+      "technology": "Lost-wax bronze casting, granite temple construction on a monumental scale.",
+      "riseDecline": "Rose by defeating the Pallavas and contesting the Pandyas and Rashtrakutas. Declined in the 13th century under pressure from the Pandyas and Hoysalas; the last Chola ruler is recorded c. 1279.",
+      "legacy": "Temple architecture, bronzes and administrative inscriptions that remain central to Tamil cultural identity."
+    },
+    "sources": [
+      "wp:Chola_dynasty",
+      "brit:Chola dynasty",
+      "unesco:250",
+      "src:sastri-cholas"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04",
+    "tags": [
+      "navy",
+      "bronze",
+      "thanjavur"
+    ]
+  },
+  {
+    "id": "rajput",
+    "name": "Rajput kingdoms",
+    "kind": "period",
+    "region": "South Asia",
+    "india": "early-medieval",
+    "period": {
+      "start": 700,
+      "end": 1200,
+      "approx": true,
+      "precision": "year",
+      "debated": "Rajput polities continued long after 1200 (e.g. Mewar, Marwar); this range covers the early-medieval phase."
+    },
+    "location": "North and central India, especially Rajasthan",
+    "capitals": [
+      "Various: Kannauj (Gurjara-Pratiharas), Ajmer (Chahamanas), Dhar (Paramaras), Khajuraho/Mahoba (Chandelas)"
+    ],
+    "core": [
+      74.6,
+      25.5
+    ],
+    "extent": "approximate",
+    "extentNote": "Many competing dynasties; no single polity.",
+    "summary": "Clan-based ruling lineages — Gurjara-Pratiharas, Chahamanas (Chauhans), Paramaras, Chandelas and others — that dominated north Indian politics before and alongside the Delhi Sultanate.",
+    "monuments": [
+      "khajuraho"
+    ],
+    "interpretations": [
+      {
+        "topic": "Origins of the Rajputs",
+        "views": [
+          "Some historians link Rajput emergence to the integration of local and immigrant groups into the warrior status.",
+          "Others emphasise processes of state formation and genealogical legitimisation by bards."
+        ]
+      }
+    ],
+    "sources": [
+      "wp:Rajput",
+      "brit:Rajput",
+      "src:thapar-2002"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "From the 8th century, ruling clans later known as Rajputs — including the Gurjara-Pratiharas, Chauhans, Paramaras, Chandelas and Guhilas — dominated western and northern India.",
+      "political": "Many competing lineages ruled from fortified capitals; the Gurjara-Pratiharas held Kannauj and resisted Arab expansion from Sindh.",
+      "economy": "Agriculture and control of trade routes through Rajasthan and Gujarat.",
+      "society": "Clan identity, genealogies composed by bards, and land held by warrior lineages.",
+      "culture": "Patronage of Sanskrit learning (the Paramara king Bhoja of Dhar was famous as a scholar-king) and of temples.",
+      "architecture": "Temples at Khajuraho (Chandela) and Mount Abu (Dilwara, Jain), and hill forts such as Chittorgarh.",
+      "science": "Treatises on architecture and polity attributed to King Bhoja, such as the Samarangana Sutradhara.",
+      "military": "Cavalry warfare; Prithviraj III Chauhan fought Muhammad of Ghor at Tarain in 1191 and was defeated in 1192.",
+      "trade": "Overland routes between the Ganga plain and Gujarat's ports.",
+      "technology": "Fortification on hilltops and stepwells.",
+      "riseDecline": "Rose amid the fragmentation after Harsha; many states were absorbed by the Delhi Sultanate, though others such as Mewar survived for centuries.",
+      "legacy": "Rajput states became Mughal allies and later princely states until 1947–49."
+    },
+    "events": [
+      "delhi-sultanate-founded"
+    ]
+  },
+  {
+    "id": "chandela",
+    "name": "Chandela dynasty",
+    "kind": "dynasty",
+    "region": "South Asia",
+    "india": "early-medieval",
+    "period": {
+      "start": 831,
+      "end": 1315,
+      "approx": true
+    },
+    "location": "Bundelkhand, central India",
+    "capitals": [
+      "Khajuraho",
+      "Mahoba",
+      "Kalinjar"
+    ],
+    "core": [
+      79.93,
+      24.85
+    ],
+    "extent": "approximate",
+    "extentNote": "Bundelkhand region; borders shifted with neighbouring Rajput powers.",
+    "summary": "Rajput dynasty of central India that built most of the Khajuraho temple group in the 10th–11th centuries.",
+    "monuments": [
+      "khajuraho"
+    ],
+    "sources": [
+      "wp:Chandela_dynasty",
+      "unesco:240"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Chandelas ruled Jejakabhukti (Bundelkhand) in central India and built the temples of Khajuraho.",
+      "political": "Initially feudatories of the Gurjara-Pratiharas, they became independent in the 10th century under Yashovarman and Dhanga.",
+      "economy": "Agriculture supported by large reservoirs and tanks in Bundelkhand.",
+      "society": "Temple building involved Hindu and Jain communities.",
+      "culture": "Patrons of Sanskrit drama; the play Prabodhachandrodaya was staged at a Chandela court.",
+      "architecture": "About 25 of the roughly 85 Khajuraho temples survive, including the Kandariya Mahadeva (c. 1030), with dense sculpture.",
+      "science": "Water management through large artificial lakes such as those at Mahoba.",
+      "military": "Hill forts at Kalinjar and Ajaygarh; conflicts with the Ghaznavids and later the Delhi Sultanate.",
+      "trade": "Local and regional trade in central India.",
+      "technology": "Sandstone construction and carving.",
+      "riseDecline": "Rose in the 9th–10th centuries; weakened after defeat by Qutb ud-Din Aibak in 1203 and disappeared in the early 14th century.",
+      "legacy": "Khajuraho is a World Heritage Site."
+    }
+  },
+  {
+    "id": "eastern-ganga",
+    "name": "Eastern Ganga dynasty",
+    "kind": "dynasty",
+    "region": "South Asia",
+    "india": "early-medieval",
+    "period": {
+      "start": 1078,
+      "end": 1434,
+      "approx": "start"
+    },
+    "location": "Odisha",
+    "capitals": [
+      "Kalinganagara",
+      "Cuttack"
+    ],
+    "core": [
+      85.88,
+      20.46
+    ],
+    "extent": "approximate",
+    "extentNote": "Odisha and adjoining coastal Andhra.",
+    "summary": "Dynasty of Odisha under which the Jagannath temple at Puri was begun and the Konark Sun Temple was built (attributed to Narasimhadeva I, 13th century).",
+    "monuments": [
+      "konark"
+    ],
+    "sources": [
+      "wp:Eastern_Ganga_dynasty",
+      "unesco:246"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Eastern Gangas ruled Kalinga (Odisha and parts of Andhra Pradesh) and built some of India's greatest temples.",
+      "political": "Anantavarman Chodaganga (r. 1078–1147) unified a large kingdom; the dynasty held off Delhi Sultanate armies for long periods.",
+      "economy": "Agriculture of the Mahanadi delta and maritime trade.",
+      "society": "Royal support for the cult of Jagannath at Puri, which became a state cult.",
+      "culture": "Odia and Sanskrit literature; temple dance traditions associated with Odissi.",
+      "architecture": "The Jagannath temple at Puri (begun under Anantavarman) and the Konark Sun Temple of Narasimhadeva I (c. 1250).",
+      "science": "Astronomical symbolism in Konark's carved wheels.",
+      "military": "Narasimhadeva I campaigned against the Muslim rulers of Bengal.",
+      "trade": "Ports of the Odisha coast traded with South-East Asia.",
+      "technology": "Large-scale construction in khondalite and laterite.",
+      "riseDecline": "Declined in the 15th century and was succeeded by the Gajapati (Suryavamsi) dynasty in 1434.",
+      "legacy": "Konark is a World Heritage Site; Puri remains a major pilgrimage centre."
+    }
+  },
+  {
+    "id": "delhi-sultanate",
+    "name": "Delhi Sultanate",
+    "kind": "sultanate",
+    "region": "South Asia",
+    "india": "medieval",
+    "featured": true,
+    "period": {
+      "start": 1206,
+      "end": 1526
+    },
+    "location": "Northern India, at times reaching the Deccan and far south",
+    "capitals": [
+      "Delhi",
+      "Daulatabad (briefly, 1327)",
+      "Agra (under the Lodis)"
+    ],
+    "core": [
+      77.21,
+      28.61
+    ],
+    "extent": "approximate",
+    "extentNote": "Reach expanded greatly under the Khaljis and Tughlaqs and contracted sharply after 1398.",
+    "summary": "Five successive dynasties — Mamluk (Slave), Khalji, Tughlaq, Sayyid and Lodi — ruled from Delhi until Babur's victory at Panipat in 1526.",
+    "rulers": [
+      "Qutb ud-Din Aibak",
+      "Iltutmish",
+      "Razia Sultan",
+      "Alauddin Khalji",
+      "Muhammad bin Tughlaq",
+      "Firoz Shah Tughlaq",
+      "Ibrahim Lodi"
+    ],
+    "events": [
+      "panipat-1526",
+      "delhi-sultanate-founded"
+    ],
+    "monuments": [],
+    "interpretations": [
+      {
+        "topic": "Characterising the Sultanate",
+        "views": [
+          "Older colonial and some nationalist histories stressed religious conflict.",
+          "Many recent historians emphasise political pragmatism, Persianate court culture, and collaboration with local elites alongside episodes of temple destruction and conflict."
+        ]
+      }
+    ],
+    "sources": [
+      "wp:Delhi_Sultanate",
+      "brit:Delhi sultanate",
+      "src:jackson-1999"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Delhi Sultanate was ruled successively by the Mamluk (Slave), Khalji, Tughluq, Sayyid and Lodi dynasties from 1206 to 1526.",
+      "political": "The sultan ruled with a nobility; revenue assignments (iqtas) supported officers. Razia Sultan (r. 1236–40) was a rare woman ruler.",
+      "economy": "Land revenue reforms and market price controls under Alauddin Khalji; growth of towns, coinage and textile production.",
+      "society": "Persian-speaking elites, Indian Muslim and Hindu groups, Sufi brotherhoods such as the Chishtis.",
+      "culture": "Indo-Persian literature and music, exemplified by Amir Khusrau; Bhakti movements in the regions.",
+      "architecture": "The Qutb Minar, Alai Darwaza, Tughluqabad and Firoz Shah Kotla.",
+      "science": "Persian historiography (Barani, Minhaj-us-Siraj) and translation of Sanskrit works under Firoz Shah Tughluq.",
+      "military": "Cavalry armies repelled repeated Mongol invasions, especially under Alauddin Khalji; campaigns reached the far south.",
+      "trade": "Integration with Central Asian and Indian Ocean trade networks.",
+      "technology": "Spread of the Persian wheel for irrigation and paper making.",
+      "riseDecline": "Founded after Muhammad of Ghor's victories; weakened by Timur's sack of Delhi (1398) and ended at Panipat (1526).",
+      "legacy": "Indo-Islamic architecture, Persian administrative vocabulary and the growth of Hindustani."
+    },
+    "people": [
+      "alauddin-khalji"
+    ]
+  },
+  {
+    "id": "vijayanagara",
+    "name": "Vijayanagara Empire",
+    "kind": "empire",
+    "region": "South Asia",
+    "india": "medieval",
+    "featured": true,
+    "period": {
+      "start": 1336,
+      "end": 1646
+    },
+    "location": "South India, centred on the Tungabhadra river",
+    "capitals": [
+      "Vijayanagara (Hampi)",
+      "Penukonda",
+      "Chandragiri",
+      "Vellore (after 1565)"
+    ],
+    "core": [
+      76.47,
+      15.33
+    ],
+    "extent": "approximate",
+    "extentNote": "Much of the peninsula south of the Krishna river at its height; frontier with the Deccan sultanates shifted constantly.",
+    "summary": "South Indian empire founded by Harihara I and Bukka Raya of the Sangama dynasty; its capital at Hampi was among the largest cities of the 15th–16th century world before its sack after the battle of 1565.",
+    "rulers": [
+      "Harihara I and Bukka Raya I (Sangama dynasty)",
+      "Deva Raya II",
+      "Krishnadevaraya (r. 1509–1529, Tuluva dynasty)",
+      "Aliya Rama Raya (regent, killed 1565)"
+    ],
+    "people": [
+      "krishnadevaraya"
+    ],
+    "events": [
+      "talikota"
+    ],
+    "monuments": [
+      "hampi"
+    ],
+    "profile": {
+      "intro": "Founded in 1336 according to tradition, Vijayanagara grew into the dominant power of South India and a centre of temple building, literature and trade.",
+      "political": "Kingship supported by nayakas — military chiefs granted revenue rights (amaram) in return for troops — a system that later produced independent Nayaka kingdoms at Madurai, Thanjavur and Ikkeri.",
+      "economy": "Irrigated agriculture using tanks and canals, a famous horse trade with Arab and Portuguese merchants, and temple-centred markets.",
+      "society": "Diverse religious communities; temples were major landowners and employers. Foreign visitors such as Domingo Paes and Fernão Nunes described the capital's markets and festivals.",
+      "culture": "Krishnadevaraya's court patronised Telugu, Kannada, Tamil and Sanskrit literature; the Mahanavami festival was celebrated on a large stone platform.",
+      "architecture": "The Vijayanagara style with tall gopurams, pillared mandapas and the Vitthala, Virupaksha and Hazara Rama temples at Hampi.",
+      "science": "Hydraulic engineering of tanks and aqueducts; contemporary texts on music and astronomy were produced in the region.",
+      "military": "Large armies relying on imported horses and, later, firearms; long wars with the Bahmani Sultanate and its successors.",
+      "trade": "Ports on both coasts traded textiles, spices and gemstones; the Portuguese at Goa were key horse suppliers.",
+      "technology": "Fortifications of interlocking stone, aqueducts and water channels.",
+      "riseDecline": "Defeated by an alliance of Deccan sultanates at the Battle of Talikota (Rakkasa-Tangadi) in 1565; the capital was sacked and abandoned. The Aravidu dynasty continued from Penukonda and Chandragiri until the mid-17th century.",
+      "legacy": "Hampi's ruins (UNESCO World Heritage Site) and a strong legacy in South Indian literature, temple architecture and regional kingdoms."
+    },
+    "sources": [
+      "wp:Vijayanagara_Empire",
+      "brit:Vijayanagar",
+      "unesco:241",
+      "src:paes-nunes"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04",
+    "tags": [
+      "hampi",
+      "deccan"
+    ]
+  },
+  {
+    "id": "bahmani",
+    "name": "Bahmani Sultanate",
+    "kind": "sultanate",
+    "region": "South Asia",
+    "india": "medieval",
+    "period": {
+      "start": 1347,
+      "end": 1527,
+      "approx": "end"
+    },
+    "location": "Deccan",
+    "capitals": [
+      "Gulbarga (Kalaburagi)",
+      "Bidar"
+    ],
+    "core": [
+      77.52,
+      17.91
+    ],
+    "extent": "approximate",
+    "extentNote": "Northern Deccan between the Krishna and the Godavari, varying over time.",
+    "summary": "Deccan sultanate founded by Alauddin Hasan Bahman Shah; it fragmented into five successor states (Bijapur, Golconda, Ahmadnagar, Bidar, Berar) that later defeated Vijayanagara.",
+    "rulers": [
+      "Alauddin Hasan Bahman Shah",
+      "Muhammad Shah III (minister Mahmud Gawan)"
+    ],
+    "sources": [
+      "wp:Bahmani_Sultanate",
+      "brit:Bahmani sultanate"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Bahmani Sultanate was founded in 1347 when nobles in the Deccan rebelled against Muhammad bin Tughluq.",
+      "political": "Founded by Alauddin Hasan Bahman Shah; the minister Mahmud Gawan centralised administration in the 15th century.",
+      "economy": "Revenue from the Deccan plateau and west-coast ports such as Goa and Dabhol.",
+      "society": "Rivalry between 'Deccanis' (long-settled Muslims) and 'Afaqis' (newcomers from Persia and Central Asia) shaped politics.",
+      "culture": "Persianate court culture and early Dakhni literature.",
+      "architecture": "Monuments at Gulbarga and Bidar, including Mahmud Gawan's madrasa (1472).",
+      "science": "The Bidar madrasa taught mathematics, astronomy and theology.",
+      "military": "Long wars with Vijayanagara over the Raichur doab.",
+      "trade": "Import of horses through west-coast ports.",
+      "technology": "Use of gunpowder artillery in the 15th century.",
+      "riseDecline": "After Mahmud Gawan's execution in 1481 it fragmented into five successor sultanates: Bijapur, Golconda, Ahmadnagar, Berar and Bidar.",
+      "legacy": "Its successor states shaped Deccani culture for two centuries."
+    }
+  },
+  {
+    "id": "mughal",
+    "name": "Mughal Empire",
+    "kind": "empire",
+    "region": "South Asia",
+    "india": "medieval",
+    "featured": true,
+    "period": {
+      "start": 1526,
+      "end": 1857,
+      "debated": "Effective imperial power declined after Aurangzeb's death in 1707; the dynasty formally ended when the British exiled Bahadur Shah II in 1858."
+    },
+    "location": "Most of the Indian subcontinent at its height (c. 1700)",
+    "capitals": [
+      "Agra",
+      "Fatehpur Sikri",
+      "Lahore",
+      "Delhi (Shahjahanabad)"
+    ],
+    "core": [
+      78.01,
+      27.18
+    ],
+    "extent": "approximate",
+    "extentNote": "Provincial (subah) structure is well documented, but control over hill, forest and frontier zones was uneven.",
+    "summary": "Founded by Babur after the First Battle of Panipat; under Akbar, Jahangir, Shah Jahan and Aurangzeb it became one of the largest and wealthiest early-modern states.",
+    "rulers": [
+      "Babur (r. 1526–1530)",
+      "Humayun (r. 1530–1540, 1555–1556)",
+      "Akbar (r. 1556–1605)",
+      "Jahangir (r. 1605–1627)",
+      "Shah Jahan (r. 1628–1658)",
+      "Aurangzeb (r. 1658–1707)",
+      "Bahadur Shah II (r. 1837–1857)"
+    ],
+    "people": [
+      "akbar",
+      "babur",
+      "shah-jahan"
+    ],
+    "events": [
+      "panipat-1526",
+      "revolt-1857"
+    ],
+    "monuments": [
+      "taj-mahal"
+    ],
+    "profile": {
+      "intro": "A dynasty of Timurid descent from Central Asia that built a centralised Persianate empire across South Asia.",
+      "political": "Akbar's mansabdari system ranked officers by personal and cavalry rank (zat and sawar); revenue was assigned as jagirs. Provinces (subahs) were run by governors with separate revenue officials.",
+      "economy": "Land revenue assessed under Todar Mal's zabt system, a silver rupee currency, and large textile exports; estimates suggest South Asia produced a large share of world manufacturing output.",
+      "society": "A multi-religious nobility including Rajputs, Persians, Turanis and Indian Muslims; Akbar's policy of sulh-i kul ('peace with all') is debated in its depth and continuity.",
+      "culture": "Persian was the language of administration; miniature painting, historiography (Akbarnama, Baburnama) and Indo-Persian music flourished.",
+      "architecture": "Humayun's Tomb, Fatehpur Sikri, the Red Fort and Jama Masjid of Delhi, and the Taj Mahal.",
+      "science": "Astronomical observation and translation projects; later Jai Singh II's observatories (Jantar Mantar) under Mughal suzerainty.",
+      "military": "Cavalry-based armies with artillery; field artillery contributed to victory at Panipat in 1526.",
+      "trade": "Overland trade with Central Asia and Persia, Indian Ocean trade through Surat and Bengal, and growing European company trade.",
+      "technology": "Gunpowder weapons, hydraulic gardens (charbagh) and advanced textile production.",
+      "riseDecline": "Expansion peaked under Aurangzeb. After 1707, succession wars, revenue crises, the rise of the Marathas, Nader Shah's invasion (1739) and regional successor states weakened imperial authority; after 1857 the British ended the dynasty.",
+      "legacy": "Administrative and revenue practices, Urdu and Hindustani culture, cuisine and monuments that remain central to South Asian heritage."
+    },
+    "interpretations": [
+      {
+        "topic": "Causes of decline",
+        "views": [
+          "Older views blamed Aurangzeb's religious policies.",
+          "Agrarian-crisis and jagirdari-crisis explanations (e.g. Irfan Habib, Satish Chandra) stress fiscal strain.",
+          "Revisionist work emphasises the rise of prosperous regional states rather than simple decline."
+        ]
+      }
+    ],
+    "sources": [
+      "wp:Mughal_Empire",
+      "brit:Mughal dynasty",
+      "src:richards-1993",
+      "unesco:252"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04",
+    "tags": [
+      "akbar",
+      "taj mahal",
+      "mansabdari"
+    ]
+  },
+  {
+    "id": "maratha",
+    "name": "Maratha Empire (Maratha Confederacy)",
+    "kind": "confederacy",
+    "region": "South Asia",
+    "india": "medieval",
+    "period": {
+      "start": 1674,
+      "end": 1818
+    },
+    "location": "Western and central India, with raids and influence across the north",
+    "capitals": [
+      "Raigad",
+      "Satara",
+      "Pune (seat of the Peshwas)"
+    ],
+    "core": [
+      73.86,
+      18.52
+    ],
+    "extent": "approximate",
+    "extentNote": "Direct rule in Maharashtra; elsewhere authority took the form of tribute (chauth) and allied chiefs (Scindia, Holkar, Gaekwad, Bhonsle).",
+    "summary": "Founded when Shivaji was crowned Chhatrapati in 1674; under the Peshwas it became the leading power in India before defeat at Panipat (1761) and final defeat by the British in 1818.",
+    "rulers": [
+      "Shivaji (crowned 1674)",
+      "Sambhaji",
+      "Shahu",
+      "Peshwa Bajirao I",
+      "Peshwa Bajirao II (surrendered 1818)"
+    ],
+    "people": [
+      "shivaji"
+    ],
+    "events": [
+      "panipat-1761"
+    ],
+    "sources": [
+      "wp:Maratha_Confederacy",
+      "brit:Maratha",
+      "src:gordon-1993"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Maratha state, founded by Shivaji, grew into the leading power of 18th-century India.",
+      "political": "Shivaji's council of eight ministers (Ashta Pradhan); later the Peshwas at Pune led a confederacy of chiefs such as the Scindias, Holkars, Gaekwads and Bhonsles.",
+      "economy": "Revenue claims (chauth and sardeshmukhi) over large areas and land revenue in the core.",
+      "society": "Brought new social groups into political power; Marathi became an administrative language.",
+      "culture": "Marathi literature and the devotional Varkari tradition flourished.",
+      "architecture": "Hill forts (Raigad, Rajgad, Pratapgad) and sea forts such as Sindhudurg; temples and wadas in Pune.",
+      "science": "Administrative record-keeping in the Peshwa daftar, now a major historical archive.",
+      "military": "Light cavalry, guerrilla tactics and a navy under Kanhoji Angre; heavy defeat at Panipat (1761).",
+      "trade": "Control of overland routes and some coastal trade.",
+      "technology": "Adoption of European-style artillery and infantry in the later 18th century.",
+      "riseDecline": "Shivaji was crowned in 1674; after three Anglo-Maratha wars, Maratha power ended in 1818.",
+      "legacy": "A major force in the shift from Mughal to regional and then British rule."
+    }
+  },
+  {
+    "id": "sikh-empire",
+    "name": "Sikh Empire",
+    "kind": "empire",
+    "region": "South Asia",
+    "india": "medieval",
+    "period": {
+      "start": 1799,
+      "end": 1849
+    },
+    "location": "Punjab and adjoining regions including Kashmir and Peshawar",
+    "capitals": [
+      "Lahore"
+    ],
+    "core": [
+      74.35,
+      31.55
+    ],
+    "extent": "approximate",
+    "extentNote": "Punjab core; Kashmir and Peshawar annexed in 1819 and 1834.",
+    "summary": "Kingdom built by Maharaja Ranjit Singh after he took Lahore in 1799; annexed by the British after the Second Anglo-Sikh War in 1849.",
+    "rulers": [
+      "Ranjit Singh (r. 1801–1839, as Maharaja)",
+      "Duleep Singh (last Maharaja)"
+    ],
+    "people": [
+      "ranjit-singh"
+    ],
+    "sources": [
+      "wp:Sikh_Empire",
+      "brit:Ranjit Singh"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "Maharaja Ranjit Singh united the Sikh misls and created a state centred on Lahore.",
+      "political": "Ranjit Singh took Lahore in 1799 and was proclaimed Maharaja in 1801; his court employed Sikhs, Hindus, Muslims and Europeans.",
+      "economy": "Agrarian revenue of the Punjab and trade along routes to Afghanistan.",
+      "society": "A religiously diverse state; Persian remained a court language.",
+      "culture": "The Harmandir Sahib in Amritsar was rebuilt and gilded under royal patronage.",
+      "architecture": "Fortifications and gurdwaras; additions to Lahore Fort.",
+      "science": "Military engineering by European-trained officers.",
+      "military": "The Khalsa army, modernised with European-style drill and artillery, was among the strongest in Asia.",
+      "trade": "Trade with Afghanistan, Kashmir and British India.",
+      "technology": "Cannon foundries and modern firearms.",
+      "riseDecline": "Instability after Ranjit Singh's death in 1839 led to two Anglo-Sikh wars and British annexation in 1849.",
+      "legacy": "A central chapter in Punjabi and Sikh history."
+    }
+  },
+  {
+    "id": "british-india",
+    "name": "Company rule and the British Raj",
+    "kind": "period",
+    "region": "South Asia",
+    "india": "colonial",
+    "period": {
+      "start": 1757,
+      "end": 1947,
+      "md": "06-23",
+      "endMd": "08-15",
+      "debated": "Company rule is often dated from Plassey (1757); Crown rule (the Raj) from 1858."
+    },
+    "location": "Indian subcontinent",
+    "capitals": [
+      "Calcutta (to 1911)",
+      "Delhi / New Delhi (from 1911)"
+    ],
+    "core": [
+      88.36,
+      22.57
+    ],
+    "extent": "documented",
+    "extentNote": "Boundaries of British provinces and princely states are documented in colonial records; this atlas does not yet draw them.",
+    "summary": "The East India Company expanded from trading posts to territorial power after Plassey (1757) and Buxar (1764); after the Revolt of 1857 the British Crown ruled directly until independence and partition in 1947.",
+    "events": [
+      "plassey",
+      "revolt-1857",
+      "inc-founded",
+      "independence-1947",
+      "eic-charter",
+      "sati-regulation"
+    ],
+    "interpretations": [
+      {
+        "topic": "Economic impact",
+        "views": [
+          "Nationalist economists (Dadabhai Naoroji, R. C. Dutt) argued for a 'drain of wealth' to Britain.",
+          "Some economic historians stress mixed outcomes such as railways and legal institutions, while others argue these primarily served colonial interests."
+        ]
+      }
+    ],
+    "sources": [
+      "wp:Company_rule_in_India",
+      "wp:British_Raj",
+      "src:national-archives-india",
+      "src:bose-jalal"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "British power in India began with the East India Company's victory at Plassey (1757); after the revolt of 1857 the Crown took direct control (the Raj) until 1947.",
+      "political": "Governors-General and later Viceroys ruled British India directly; over 560 princely states were ruled indirectly. Limited representative institutions grew through the Acts of 1909, 1919 and 1935.",
+      "economy": "Land revenue settlements, commercial crops, railways and irrigation, alongside famines and a long debate over the 'drain of wealth' and deindustrialisation.",
+      "society": "Social reform movements, Western education, new middle classes and the codification of caste and religious categories in censuses.",
+      "culture": "Print culture and literary renaissances in Bengal and elsewhere; growth of Indian nationalism.",
+      "architecture": "Colonial and Indo-Saracenic buildings, and New Delhi designed by Lutyens and Baker (inaugurated 1931).",
+      "science": "Survey of India, Archaeological Survey (1861) and new universities (1857); Indian scientists such as J. C. Bose and C. V. Raman.",
+      "military": "The British Indian Army, large parts of which served in both World Wars.",
+      "trade": "India became a market for British manufactures and a supplier of raw materials such as cotton, indigo, jute and opium.",
+      "technology": "Railways (from 1853), telegraph and steamships.",
+      "riseDecline": "Ended with independence and partition on 15 August 1947 after decades of national movement.",
+      "legacy": "Parliamentary and legal institutions, railways, English as a link language — and the trauma of famine and partition."
+    },
+    "people": [
+      "rammohun-roy",
+      "tagore"
+    ]
+  },
+  {
+    "id": "republic-india",
+    "name": "Republic of India",
+    "kind": "period",
+    "region": "South Asia",
+    "india": "modern",
+    "period": {
+      "start": 1950,
+      "md": "01-26",
+      "ongoing": true
+    },
+    "location": "India",
+    "capitals": [
+      "New Delhi"
+    ],
+    "core": [
+      77.21,
+      28.61
+    ],
+    "extent": "documented",
+    "extentNote": "Present-day borders include areas disputed with neighbouring states; the atlas does not draw modern borders.",
+    "summary": "India became a sovereign democratic republic when its Constitution came into force on 26 January 1950.",
+    "events": [
+      "constitution-adopted",
+      "constitution-in-force",
+      "kesavananda",
+      "emergency",
+      "reforms-1991",
+      "indo-pak-1971"
+    ],
+    "people": [
+      "ambedkar",
+      "nehru"
+    ],
+    "sources": [
+      "wp:Constitution_of_India",
+      "src:constitution-india",
+      "src:legislative-dept"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "India became a sovereign republic when its Constitution came into force on 26 January 1950.",
+      "political": "A federal parliamentary democracy with universal adult franchise; the first general election was held in 1951–52.",
+      "economy": "A planned mixed economy from 1951; the Green Revolution from the late 1960s; liberalisation from 1991.",
+      "society": "Constitutional abolition of untouchability, reservations for disadvantaged groups and linguistic reorganisation of states (1956).",
+      "culture": "A plural culture with 22 languages in the Eighth Schedule and a large film and literary industry.",
+      "architecture": "Chandigarh by Le Corbusier and a wide range of modern public architecture.",
+      "science": "Indian Institutes of Technology (from 1951), atomic energy and a space programme (ISRO, 1969) that launched the satellite Aryabhata in 1975.",
+      "military": "Wars with Pakistan (1947–48, 1965, 1971, 1999) and China (1962).",
+      "trade": "Shift from import substitution to an open economy after 1991.",
+      "technology": "Growth of information technology services and digital public infrastructure.",
+      "riseDecline": "The republic is ongoing; its history continues through constitutional amendments and judgments such as Kesavananda Bharati (1973).",
+      "legacy": "The world's most populous democracy."
+    }
+  },
+  {
+    "id": "egypt",
+    "name": "Ancient Egypt",
+    "kind": "civilisation",
+    "region": "Africa",
+    "featured": true,
+    "period": {
+      "start": -3100,
+      "end": -30,
+      "approx": "start",
+      "debated": "Absolute dates before c. 690 BCE vary by a few decades between chronologies."
+    },
+    "location": "Nile Valley and Delta",
+    "capitals": [
+      "Memphis",
+      "Thebes (Luxor)",
+      "Amarna (briefly)",
+      "Alexandria (Ptolemaic)"
+    ],
+    "core": [
+      31.25,
+      29.85
+    ],
+    "extent": "approximate",
+    "extentNote": "The Nile valley core is clear; control of Nubia and the Levant varied by period.",
+    "summary": "A civilisation of the Nile spanning three millennia from unification under the first pharaohs to annexation by Rome in 30 BCE, renowned for monumental architecture, hieroglyphic writing and administration.",
+    "rulers": [
+      "Narmer (traditional unifier)",
+      "Khufu (4th Dynasty)",
+      "Hatshepsut",
+      "Thutmose III",
+      "Akhenaten",
+      "Ramesses II",
+      "Cleopatra VII"
+    ],
+    "people": [],
+    "events": [
+      "egypt-unification"
+    ],
+    "monuments": [
+      "giza-pyramids",
+      "sphinx"
+    ],
+    "profile": {
+      "intro": "Egyptian history is conventionally divided into the Early Dynastic period, Old, Middle and New Kingdoms with Intermediate periods between, followed by the Late and Ptolemaic periods.",
+      "political": "Divine kingship: the pharaoh was the intermediary between gods and people, supported by viziers, provincial governors (nomarchs) and temple institutions.",
+      "economy": "Agriculture dependent on the annual Nile flood, state granaries, labour obligations, and trade for timber, metals and luxury goods.",
+      "society": "A hierarchy of king, officials, priests, scribes, craftspeople and farmers. Women could own property and bring legal cases.",
+      "culture": "Hieroglyphic, hieratic and later demotic scripts; elaborate funerary beliefs reflected in tombs and texts such as the Book of the Dead.",
+      "architecture": "Pyramids of the Old Kingdom, rock-cut tombs in the Valley of the Kings, and temple complexes at Karnak and Luxor.",
+      "science": "Practical mathematics (Rhind papyrus), a 365-day civil calendar, and medical knowledge recorded in papyri such as the Edwin Smith papyrus.",
+      "military": "Chariot-based armies in the New Kingdom; the Battle of Kadesh (c. 1274 BCE) against the Hittites is among the best-documented ancient battles.",
+      "trade": "Expeditions to Punt, trade with the Levant, Nubia and the Aegean.",
+      "technology": "Stone quarrying and moving on a massive scale, papyrus making, faience and glass production.",
+      "riseDecline": "Repeated cycles of unity and fragmentation; later conquered by Kushites, Assyrians, Persians and Macedonians. Rome annexed Egypt after the death of Cleopatra VII in 30 BCE.",
+      "legacy": "Monuments, writing and religious ideas that fascinated later civilisations; the decipherment of hieroglyphs in 1822 founded modern Egyptology."
+    },
+    "sources": [
+      "wp:Ancient_Egypt",
+      "brit:ancient Egypt",
+      "src:british-museum",
+      "unesco:86",
+      "src:shaw-2000"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04",
+    "tags": [
+      "pharaoh",
+      "nile",
+      "pyramids"
+    ]
+  },
+  {
+    "id": "kush",
+    "name": "Kingdom of Kush",
+    "kind": "kingdom",
+    "region": "Africa",
+    "period": {
+      "start": -1070,
+      "end": 350,
+      "approx": true
+    },
+    "location": "Nubia — present-day northern Sudan",
+    "capitals": [
+      "Napata",
+      "Meroë"
+    ],
+    "core": [
+      33.75,
+      16.94
+    ],
+    "extent": "approximate",
+    "extentNote": "Nile valley between the cataracts; its 25th-dynasty rulers also governed Egypt (c. 744–656 BCE).",
+    "summary": "Nubian kingdom whose rulers governed Egypt as its 25th Dynasty and later flourished at Meroë, known for its pyramids and iron working.",
+    "monuments": [],
+    "sources": [
+      "wp:Kingdom_of_Kush",
+      "brit:Kush",
+      "unesco:1336"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "Kush was a Nubian kingdom on the middle Nile in present-day Sudan, with capitals at Napata and later Meroë.",
+      "political": "Kushite kings ruled Egypt as its 25th Dynasty (c. 747–656 BCE), including Piye and Taharqa; queens (kandake) held significant power in the Meroitic period.",
+      "economy": "Agriculture along the Nile, cattle, gold and iron production.",
+      "society": "Royal and temple elites; queens and queen mothers were prominent.",
+      "culture": "Egyptian-style religion at Napata (Jebel Barkal) alongside local gods such as Apedemak; the Meroitic script, readable phonetically but only partly understood.",
+      "architecture": "Over 200 steep-sided pyramids at Meroë, Nuri and El-Kurru.",
+      "science": "Large-scale iron smelting at Meroë.",
+      "military": "Famed archers; resisted Roman invasion in the 20s BCE.",
+      "trade": "A link between sub-Saharan Africa and the Mediterranean for gold, ivory and ebony.",
+      "technology": "Iron working and water reservoirs (hafirs).",
+      "riseDecline": "Rose after Egyptian control of Nubia ended c. 1070 BCE; declined in the 4th century CE, associated with campaigns by Aksum.",
+      "legacy": "The Island of Meroë is a World Heritage Site."
+    }
+  },
+  {
+    "id": "aksum",
+    "name": "Kingdom of Aksum",
+    "kind": "kingdom",
+    "region": "Africa",
+    "period": {
+      "start": 100,
+      "end": 940,
+      "approx": true
+    },
+    "location": "Northern Ethiopia and Eritrea",
+    "capitals": [
+      "Aksum"
+    ],
+    "core": [
+      38.72,
+      14.13
+    ],
+    "extent": "approximate",
+    "extentNote": "Highland core with influence across the Red Sea at times.",
+    "summary": "Red Sea trading kingdom that minted its own coins and whose king Ezana adopted Christianity in the 4th century; known for monumental stelae.",
+    "sources": [
+      "wp:Kingdom_of_Aksum",
+      "brit:Aksum",
+      "unesco:15"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "Aksum was a trading kingdom of northern Ethiopia and Eritrea, one of the great powers of late antiquity.",
+      "political": "Kings styled themselves 'king of kings' and at times controlled parts of southern Arabia.",
+      "economy": "Agriculture of the highlands and taxation of Red Sea trade.",
+      "society": "A royal court at Aksum and a network of towns and ports.",
+      "culture": "King Ezana adopted Christianity in the 4th century; the Ge'ez script and language became the basis of Ethiopian Christian literature.",
+      "architecture": "Monumental carved granite stelae, the tallest standing over 20 metres.",
+      "science": "Aksum minted its own gold, silver and bronze coins from the late 3rd century.",
+      "military": "Campaigns into Nubia and Yemen.",
+      "trade": "The port of Adulis linked Aksum with Rome, India and Persia; exports included ivory and gold.",
+      "technology": "Stone quarrying and erection of monoliths.",
+      "riseDecline": "Declined from the 7th century as Red Sea trade shifted; the capital was abandoned by the 10th century.",
+      "legacy": "Foundation of Ethiopian Christian civilisation."
+    }
+  },
+  {
+    "id": "mali",
+    "name": "Mali Empire",
+    "kind": "empire",
+    "region": "Africa",
+    "featured": true,
+    "period": {
+      "start": 1235,
+      "end": 1670,
+      "approx": true,
+      "debated": "The empire's founding is traditionally linked to Sundiata's victory at Kirina (c. 1235); its decline was gradual."
+    },
+    "location": "West African Sahel along the upper and middle Niger",
+    "capitals": [
+      "Niani (traditional; location debated)"
+    ],
+    "core": [
+      -8.5,
+      12.0
+    ],
+    "extent": "approximate",
+    "extentNote": "Known mainly from Arabic writers and oral tradition; extent is approximate and the capital's location is debated.",
+    "summary": "West African empire built on gold, salt and trans-Saharan trade; Mansa Musa's pilgrimage to Mecca in 1324 made Mali famous across the Islamic world and Europe.",
+    "rulers": [
+      "Sundiata Keita (founder)",
+      "Mansa Musa (r. c. 1312–1337)",
+      "Mansa Sulayman"
+    ],
+    "people": [
+      "mansa-musa",
+      "ibn-battuta"
+    ],
+    "events": [
+      "mansa-musa-hajj"
+    ],
+    "monuments": [],
+    "profile": {
+      "intro": "The Mali Empire grew from the Malinke (Mandinka) kingdoms of the upper Niger and succeeded the earlier Ghana Empire as the dominant power of the western Sahel.",
+      "political": "A mansa (emperor) ruled with provincial governors and allied rulers; griots preserved royal history orally, notably the Sundiata epic.",
+      "economy": "Control of goldfields (Bambuk, Bure), trade in salt from the Sahara, and agriculture along the Niger.",
+      "society": "Clan-based social organisation with hereditary occupational groups; Islam was practised by rulers and merchants alongside local religious traditions.",
+      "culture": "Oral epic traditions, Arabic scholarship in towns such as Timbuktu, and Islamic architecture in mud brick.",
+      "architecture": "The Djinguereber mosque in Timbuktu, attributed to the architect al-Sahili in Mansa Musa's time.",
+      "science": "Manuscript traditions in Timbuktu grew especially in the later Songhai period; Mali laid foundations for this scholarly culture.",
+      "military": "Cavalry and infantry armies; the empire expanded through conquest and alliances.",
+      "trade": "Trans-Saharan caravan routes linking Mali to North Africa and the Mediterranean; Mali gold appears on the Catalan Atlas (1375).",
+      "technology": "Mud-brick construction, iron working and textile production.",
+      "riseDecline": "Expanded in the 13th–14th centuries; succession disputes and the rise of Songhai in the 15th century reduced it to a regional kingdom.",
+      "legacy": "A powerful image of African wealth and learning; the Sundiata epic remains central to Mande identity."
+    },
+    "sources": [
+      "wp:Mali_Empire",
+      "brit:Mali empire",
+      "src:ibn-battuta-rihla",
+      "unesco:119",
+      "src:levtzion-1973"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-04",
+    "tags": [
+      "gold",
+      "trans-saharan",
+      "timbuktu"
+    ]
+  },
+  {
+    "id": "songhai",
+    "name": "Songhai Empire",
+    "kind": "empire",
+    "region": "Africa",
+    "period": {
+      "start": 1464,
+      "end": 1591,
+      "approx": "start"
+    },
+    "location": "Middle Niger, West Africa",
+    "capitals": [
+      "Gao"
+    ],
+    "core": [
+      -0.04,
+      16.27
+    ],
+    "extent": "approximate",
+    "extentNote": "Along the Niger bend; extent from Arabic chronicles (Tarikh al-Sudan).",
+    "summary": "Expanded under Sonni Ali and Askia Muhammad to become one of the largest African empires; defeated by a Moroccan army with firearms at Tondibi in 1591.",
+    "rulers": [
+      "Sonni Ali",
+      "Askia Muhammad I"
+    ],
+    "sources": [
+      "wp:Songhai_Empire",
+      "brit:Songhai empire"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "Songhai was the largest West African empire of the 15th–16th centuries, centred on Gao on the Niger.",
+      "political": "Sunni Ali (r. 1464–1492) built the empire; Askia Muhammad I (r. 1493–1528) organised provinces and governors.",
+      "economy": "Agriculture along the Niger, fishing and control of trans-Saharan trade.",
+      "society": "Islam was the religion of rulers and towns, while many rural people kept local beliefs.",
+      "culture": "Timbuktu and Djenné as centres of Islamic scholarship and manuscripts.",
+      "architecture": "Mud-brick mosques such as the Tomb of Askia at Gao.",
+      "science": "Scholars in Timbuktu copied works on law, astronomy and medicine.",
+      "military": "River fleets and cavalry; defeated by a Moroccan army with firearms at Tondibi in 1591.",
+      "trade": "Gold, salt, slaves and books moved across the Sahara.",
+      "technology": "Riverine transport on the Niger.",
+      "riseDecline": "Rose as Mali weakened; collapsed after the Moroccan invasion of 1591.",
+      "legacy": "Timbuktu's manuscript tradition survives today."
+    }
+  },
+  {
+    "id": "great-zimbabwe",
+    "name": "Great Zimbabwe",
+    "kind": "civilisation",
+    "region": "Africa",
+    "period": {
+      "start": 1100,
+      "end": 1450,
+      "approx": true
+    },
+    "location": "South-eastern Zimbabwe",
+    "capitals": [
+      "Great Zimbabwe"
+    ],
+    "core": [
+      30.93,
+      -20.27
+    ],
+    "extent": "approximate",
+    "extentNote": "Regional state of the Zimbabwe plateau; extent inferred from related stone enclosures.",
+    "summary": "Shona-speaking state whose capital of dry-stone enclosures was a centre of cattle wealth and gold trade connected to the Swahili coast.",
+    "interpretations": [
+      {
+        "topic": "Who built it",
+        "views": [
+          "Archaeology establishes that ancestors of the Shona built Great Zimbabwe.",
+          "Colonial-era claims of foreign builders were politically motivated and have been rejected."
+        ]
+      }
+    ],
+    "sources": [
+      "wp:Great_Zimbabwe",
+      "brit:Great Zimbabwe",
+      "unesco:364"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "Great Zimbabwe was the capital of a Shona-speaking state in southern Africa that flourished between the 11th and 15th centuries.",
+      "political": "A centralised elite lived in stone enclosures; the Hill Complex is often interpreted as a royal or ritual centre.",
+      "economy": "Cattle herding, agriculture and control of gold sources.",
+      "society": "A population estimated in the thousands lived around the stone walls.",
+      "culture": "Carved soapstone birds, now a national emblem of Zimbabwe.",
+      "architecture": "Mortarless dry-stone walls, the Great Enclosure and conical tower.",
+      "science": "Sophisticated stone masonry without mortar.",
+      "military": "Little direct evidence of warfare.",
+      "trade": "Linked to Indian Ocean trade through Swahili ports; Chinese ceramics and Persian glass were found on site.",
+      "technology": "Gold and copper working.",
+      "riseDecline": "Declined in the 15th century, possibly due to environmental pressure and shifting trade; successors included Mutapa and Torwa.",
+      "legacy": "Colonial claims that Africans could not have built it were refuted by archaeology; it gave modern Zimbabwe its name."
+    }
+  },
+  {
+    "id": "ancient-greece",
+    "name": "Ancient Greece",
+    "kind": "civilisation",
+    "region": "Europe",
+    "featured": true,
+    "period": {
+      "start": -800,
+      "end": -146,
+      "approx": "start",
+      "debated": "Ranges vary: the Archaic period begins c. 800 BCE; Roman conquest (146 BCE) or the death of Cleopatra (30 BCE) are used as end points."
+    },
+    "location": "Greek mainland, Aegean islands, western Anatolia and colonies around the Mediterranean and Black Sea",
+    "capitals": [
+      "No single capital — independent poleis such as Athens, Sparta, Corinth and Thebes"
+    ],
+    "core": [
+      23.73,
+      37.98
+    ],
+    "extent": "approximate",
+    "extentNote": "A network of city-states and colonies, not a territorial state.",
+    "summary": "A world of independent city-states that produced democracy at Athens, philosophy, drama, historiography and mathematics that deeply shaped later civilisations.",
+    "rulers": [
+      "Cleisthenes (Athenian reformer)",
+      "Pericles (Athenian statesman)",
+      "Philip II of Macedon",
+      "Alexander the Great"
+    ],
+    "people": [
+      "socrates",
+      "aristotle",
+      "alexander"
+    ],
+    "events": [
+      "marathon",
+      "peloponnesian-war",
+      "alexander-conquests"
+    ],
+    "monuments": [],
+    "profile": {
+      "intro": "Greek civilisation re-emerged after the collapse of the Mycenaean palaces, organising itself in poleis — self-governing communities of citizens.",
+      "political": "Diverse constitutions: Athenian democracy (from Cleisthenes' reforms of 508/507 BCE), Spartan dual kingship with an assembly and ephors, oligarchies and tyrannies.",
+      "economy": "Mediterranean agriculture (olives, grapes, grain), craft production, silver mining at Laurion, coinage and seaborne trade.",
+      "society": "Citizenship was limited to free adult men; women, foreign residents (metics) and enslaved people were excluded from political rights.",
+      "culture": "Epic (Homer), lyric poetry, tragedy and comedy, the Olympic Games and the historians Herodotus and Thucydides.",
+      "architecture": "Doric, Ionic and Corinthian orders; the Parthenon on the Athenian Acropolis (447–432 BCE).",
+      "science": "Euclid's geometry, Archimedes' mechanics, Eratosthenes' estimate of Earth's circumference, and Hippocratic medicine.",
+      "military": "Hoplite phalanx warfare and trireme navies; the Persian Wars and the Peloponnesian War.",
+      "trade": "Colonies from Spain to the Black Sea, exchange with Egypt, Phoenicia and Persia.",
+      "technology": "Trireme design, the Antikythera mechanism (2nd–1st century BCE) for astronomical calculation.",
+      "riseDecline": "Classical city-states were exhausted by internal wars and came under Macedonian control after Chaeronea (338 BCE); Alexander's conquests spread Hellenistic culture, and Rome conquered Greece by 146 BCE.",
+      "legacy": "Foundations of Western philosophy, political theory, theatre, mathematics and architecture."
+    },
+    "sources": [
+      "wp:Ancient_Greece",
+      "brit:ancient Greek civilization",
+      "src:herodotus",
+      "src:thucydides"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04",
+    "tags": [
+      "democracy",
+      "polis",
+      "philosophy"
+    ]
+  },
+  {
+    "id": "roman-republic",
+    "name": "Roman Republic",
+    "kind": "civilisation",
+    "region": "Europe",
+    "period": {
+      "start": -509,
+      "end": -27,
+      "approx": "start",
+      "debated": "509 BCE is the traditional date for the expulsion of the kings."
+    },
+    "location": "Italy, expanding across the Mediterranean",
+    "capitals": [
+      "Rome"
+    ],
+    "core": [
+      12.49,
+      41.89
+    ],
+    "extent": "approximate",
+    "extentNote": "Expanding provinces; frontiers shifted with conquest.",
+    "summary": "Rome governed by elected magistrates, the Senate and popular assemblies, expanding across the Mediterranean before civil wars ended the Republic.",
+    "people": [
+      "julius-caesar"
+    ],
+    "events": [
+      "caesar-assassination",
+      "punic-wars"
+    ],
+    "sources": [
+      "wp:Roman_Republic",
+      "brit:Roman Republic"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Roman Republic replaced kingship in Rome and expanded to dominate the Mediterranean.",
+      "political": "Two consuls elected annually, the Senate, and popular assemblies; tribunes protected the plebeians after the Conflict of the Orders.",
+      "economy": "Agriculture on estates increasingly worked by slaves, plunder and tribute from conquests.",
+      "society": "Divisions between patricians and plebeians, citizens and non-citizens, free and enslaved.",
+      "culture": "Latin literature developed under Greek influence; Cicero's speeches and letters.",
+      "architecture": "Temples, aqueducts (Aqua Appia, 312 BCE) and roads (Via Appia).",
+      "science": "Engineering and surveying, and the Julian calendar reform of 46 BCE.",
+      "military": "Citizen legions; victory over Carthage in the Punic Wars.",
+      "trade": "Mediterranean trade in grain, wine and olive oil.",
+      "technology": "Roman concrete and road building.",
+      "riseDecline": "Traditionally founded in 509 BCE; civil wars of the 1st century BCE ended with Augustus becoming sole ruler in 27 BCE.",
+      "legacy": "Republican institutions inspired later constitutions."
+    }
+  },
+  {
+    "id": "roman-empire",
+    "name": "Roman Empire",
+    "kind": "empire",
+    "region": "Europe",
+    "featured": true,
+    "period": {
+      "start": -27,
+      "end": 476,
+      "debated": "The Eastern Roman (Byzantine) Empire continued until 1453; 476 marks the deposition of the last Western emperor."
+    },
+    "location": "The Mediterranean basin, western and southern Europe, North Africa and the Near East",
+    "capitals": [
+      "Rome",
+      "Constantinople (from 330)",
+      "Ravenna (Western court from 402)"
+    ],
+    "core": [
+      12.49,
+      41.89
+    ],
+    "extent": "documented",
+    "extentNote": "Provinces and frontiers such as Hadrian's Wall and the Rhine-Danube limes are well documented; this atlas does not yet draw them.",
+    "summary": "From Augustus to the fall of the West, the Roman Empire united the Mediterranean under one state, with lasting effects on law, language, religion and urbanism.",
+    "rulers": [
+      "Augustus (r. 27 BCE – 14 CE)",
+      "Trajan (r. 98–117)",
+      "Hadrian (r. 117–138)",
+      "Marcus Aurelius (r. 161–180)",
+      "Diocletian (r. 284–305)",
+      "Constantine I (r. 306–337)",
+      "Romulus Augustulus (deposed 476)"
+    ],
+    "people": [
+      "augustus",
+      "julius-caesar",
+      "constantine"
+    ],
+    "events": [
+      "fall-western-rome",
+      "constantinople-founded"
+    ],
+    "monuments": [
+      "colosseum"
+    ],
+    "profile": {
+      "intro": "After the civil wars of the late Republic, Octavian became Augustus in 27 BCE, establishing rule by an emperor (princeps) while preserving republican forms.",
+      "political": "Emperor supported by the Senate, provincial governors and a professional army; Roman citizenship was extended to all free inhabitants by the Constitutio Antoniniana (212 CE).",
+      "economy": "A Mediterranean-wide market with standard coinage, large estates worked partly by enslaved labour, and grain supply from Egypt and North Africa.",
+      "society": "Strong distinctions between citizens and non-citizens, free and enslaved, and honestiores and humiliores; patronage was central to social life.",
+      "culture": "Latin literature (Virgil, Ovid, Tacitus), Greek-influenced art and philosophy, and the spread and eventual adoption of Christianity.",
+      "architecture": "Concrete vaults and domes (the Pantheon), amphitheatres (the Colosseum), aqueducts, baths and road networks.",
+      "science": "Engineering knowledge collected by Vitruvius; Galen's medicine; Ptolemy's astronomy and geography (in Greek, within the empire).",
+      "military": "Professional legions and auxiliaries; frontier defences along the Rhine, Danube and in Britain.",
+      "trade": "Mediterranean shipping, overland routes, and trade with India — Roman coins and amphorae have been found at sites such as Arikamedu and Muziris.",
+      "technology": "Hydraulic concrete, arches, water mills and surveying.",
+      "riseDecline": "The 3rd-century crisis, administrative division under Diocletian, migrations and invasions, and fiscal strain led to the end of Western imperial rule in 476; the East endured as the Byzantine Empire.",
+      "legacy": "Roman law, Romance languages, the institutional Church and urban models across Europe and the Mediterranean."
+    },
+    "interpretations": [
+      {
+        "topic": "The 'fall' of Rome",
+        "views": [
+          "Edward Gibbon emphasised moral and religious change.",
+          "Many modern historians emphasise military and fiscal pressures and migrations.",
+          "Others describe a 'transformation' of the Roman world rather than a sudden fall."
+        ]
+      }
+    ],
+    "sources": [
+      "wp:Roman_Empire",
+      "brit:Roman Empire",
+      "unesco:91",
+      "src:beard-spqr"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04",
+    "tags": [
+      "rome",
+      "latin",
+      "law"
+    ]
+  },
+  {
+    "id": "byzantine",
+    "name": "Byzantine Empire",
+    "kind": "empire",
+    "region": "Europe",
+    "period": {
+      "start": 330,
+      "end": 1453,
+      "endMd": "05-29",
+      "debated": "Start dates include 330 (dedication of Constantinople) and 395 (division of the empire)."
+    },
+    "location": "Eastern Mediterranean, Anatolia and the Balkans",
+    "capitals": [
+      "Constantinople"
+    ],
+    "core": [
+      28.98,
+      41.01
+    ],
+    "extent": "approximate",
+    "extentNote": "Territory changed dramatically, from Justinian's reconquests to a small region around Constantinople by 1453.",
+    "summary": "The continuation of the Roman Empire in the East, Greek-speaking and Orthodox Christian, which preserved Roman law and Greek learning until the Ottoman conquest of Constantinople in 1453.",
+    "rulers": [
+      "Justinian I (r. 527–565)",
+      "Heraclius",
+      "Basil II",
+      "Constantine XI (died 1453)"
+    ],
+    "people": [
+      "justinian",
+      "constantine",
+      "mehmed-ii"
+    ],
+    "events": [
+      "fall-constantinople",
+      "constantinople-founded"
+    ],
+    "sources": [
+      "wp:Byzantine_Empire",
+      "brit:Byzantine Empire"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Byzantine Empire was the continuation of the Roman Empire in the east, ruled from Constantinople.",
+      "political": "Emperors ruled with a professional bureaucracy; its people called themselves Romans.",
+      "economy": "A monetary economy based on the gold solidus, agriculture and trade.",
+      "society": "Greek-speaking and Orthodox Christian, with diverse peoples across its territories.",
+      "culture": "Icons, liturgy and the preservation of classical Greek texts.",
+      "architecture": "Hagia Sophia (537) and domed churches with mosaics.",
+      "science": "Codification of Roman law under Justinian; medicine and astronomy in Constantinople.",
+      "military": "'Greek fire' in naval warfare; long wars with Persians, Arabs, Bulgars and Turks.",
+      "trade": "Constantinople linked Europe and Asia; silk production began in the 6th century.",
+      "technology": "Massive land walls of Theodosius II.",
+      "riseDecline": "Lost territories to Arabs in the 7th century and Seljuks after 1071; sacked by the Fourth Crusade in 1204; fell to the Ottomans in 1453.",
+      "legacy": "Orthodox Christianity in eastern Europe and Russia, and transmission of Greek learning."
+    }
+  },
+  {
+    "id": "frankish",
+    "name": "Frankish Empire (Carolingian)",
+    "kind": "empire",
+    "region": "Europe",
+    "period": {
+      "start": 481,
+      "end": 843,
+      "debated": "From Clovis I's accession (481) to the Treaty of Verdun (843), which divided the Carolingian realm."
+    },
+    "location": "Western and central Europe",
+    "capitals": [
+      "Aachen (Charlemagne's main seat)",
+      "Paris and other royal centres"
+    ],
+    "core": [
+      6.08,
+      50.78
+    ],
+    "extent": "approximate",
+    "extentNote": "Merovingian and Carolingian realms with shifting internal divisions.",
+    "summary": "Frankish kingdoms under the Merovingians and Carolingians; Charlemagne was crowned emperor in Rome on 25 December 800.",
+    "rulers": [
+      "Clovis I",
+      "Charles Martel (mayor of the palace)",
+      "Charlemagne (emperor from 800)",
+      "Louis the Pious"
+    ],
+    "sources": [
+      "wp:Francia",
+      "brit:Carolingian dynasty"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Franks built the most powerful kingdom of early medieval western Europe.",
+      "political": "Merovingian kings from Clovis I; then Carolingians, including Charlemagne, crowned emperor in Rome on 25 December 800.",
+      "economy": "Agrarian estates; Charlemagne's silver penny reform.",
+      "society": "A warrior aristocracy, the Church and a peasantry increasingly bound to estates.",
+      "culture": "The Carolingian Renaissance: schools, copying of Latin texts and the Carolingian minuscule script.",
+      "architecture": "The Palatine Chapel at Aachen.",
+      "science": "Preservation of classical texts in monastic scriptoria.",
+      "military": "Campaigns against Saxons, Lombards and Avars; Charles Martel's victory near Tours (732).",
+      "trade": "Limited long-distance trade; markets and North Sea commerce grew.",
+      "technology": "Water mills and heavy ploughs spread in this period.",
+      "riseDecline": "Divided among Charlemagne's grandsons by the Treaty of Verdun (843).",
+      "legacy": "The origins of France and Germany."
+    }
+  },
+  {
+    "id": "hre",
+    "name": "Holy Roman Empire",
+    "kind": "empire",
+    "region": "Europe",
+    "period": {
+      "start": 962,
+      "end": 1806,
+      "debated": "Often dated from Otto I's imperial coronation (962); some include Charlemagne's coronation (800)."
+    },
+    "location": "Central Europe",
+    "capitals": [
+      "No fixed capital; later Vienna, Prague and Regensburg (Imperial Diet) were key centres"
+    ],
+    "core": [
+      10.0,
+      50.5
+    ],
+    "extent": "approximate",
+    "extentNote": "A complex, decentralised realm of hundreds of territories; dissolved in 1806.",
+    "summary": "A multi-ethnic, decentralised empire in central Europe whose elected emperors shared power with princes, bishops and cities; dissolved in 1806 during the Napoleonic Wars.",
+    "events": [
+      "westphalia"
+    ],
+    "sources": [
+      "wp:Holy_Roman_Empire",
+      "brit:Holy Roman Empire",
+      "src:wilson-hre"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Holy Roman Empire was a complex union of territories in central Europe under an elected emperor.",
+      "political": "Electors chose the emperor; the Golden Bull of 1356 fixed seven electors. Princes, cities and bishoprics enjoyed wide autonomy.",
+      "economy": "Agriculture, mining in central Europe and powerful trading cities of the Hanseatic League.",
+      "society": "Hundreds of semi-sovereign states, imperial cities and ecclesiastical territories.",
+      "culture": "The Protestant Reformation began within its borders in 1517.",
+      "architecture": "Romanesque and Gothic cathedrals such as Speyer and Cologne.",
+      "science": "Printing (Gutenberg, Mainz) and figures such as Kepler.",
+      "military": "Wars of religion culminating in the Thirty Years' War (1618–48).",
+      "trade": "Imperial cities such as Augsburg and Nuremberg were commercial centres.",
+      "technology": "Movable-type printing and mining technology.",
+      "riseDecline": "Weakened after the Peace of Westphalia (1648); dissolved by Francis II in 1806 under Napoleonic pressure.",
+      "legacy": "A federal tradition that influenced later German political structures."
+    }
+  },
+  {
+    "id": "ottoman",
+    "name": "Ottoman Empire",
+    "kind": "empire",
+    "region": "Middle East",
+    "featured": true,
+    "period": {
+      "start": 1299,
+      "end": 1922,
+      "approx": "start",
+      "debated": "1299 is a traditional founding date; the sultanate was abolished in 1922 and the Republic of Turkey proclaimed in 1923."
+    },
+    "location": "Anatolia, south-eastern Europe, the Middle East and North Africa",
+    "capitals": [
+      "Söğüt",
+      "Bursa",
+      "Edirne",
+      "Constantinople (Istanbul) from 1453"
+    ],
+    "core": [
+      28.98,
+      41.01
+    ],
+    "extent": "approximate",
+    "extentNote": "Provinces (eyalets, later vilayets) are documented; control over desert and frontier regions was uneven.",
+    "summary": "A dynastic empire founded by Osman I that conquered Constantinople in 1453 and, under Suleiman, became one of the most powerful states of the early-modern world.",
+    "rulers": [
+      "Osman I",
+      "Mehmed II (conquered Constantinople, 1453)",
+      "Selim I",
+      "Suleiman I (r. 1520–1566)",
+      "Mehmed VI (last sultan)"
+    ],
+    "people": [
+      "suleiman",
+      "mehmed-ii"
+    ],
+    "events": [
+      "fall-constantinople"
+    ],
+    "monuments": [],
+    "profile": {
+      "intro": "From a frontier principality in north-western Anatolia, the Ottomans expanded into the Balkans and Anatolia and absorbed the Byzantine capital.",
+      "political": "A sultanate with a central bureaucracy (the Divan), provincial governors, the devshirme system of recruiting Christian boys into state service, and religious law administered alongside sultanic law (kanun).",
+      "economy": "Land-revenue grants (timar) supporting cavalry, control of trade routes between Europe and Asia, and later tax farming.",
+      "society": "A multi-religious empire; non-Muslim communities had legal recognition and some self-administration, while paying distinct taxes.",
+      "culture": "Ottoman Turkish literature, calligraphy, miniature painting, and coffee-house culture.",
+      "architecture": "Mimar Sinan's mosques, including the Süleymaniye in Istanbul and the Selimiye in Edirne.",
+      "science": "Observatories (Taqi al-Din's Istanbul observatory, 1577), cartography (Piri Reis map, 1513) and medicine.",
+      "military": "Janissary infantry, gunpowder artillery and a Mediterranean navy.",
+      "trade": "Control of the eastern Mediterranean and routes to the Indian Ocean; trade with Venice, Genoa and later France and England.",
+      "technology": "Large-scale artillery (used at the siege of Constantinople) and monumental domed architecture.",
+      "riseDecline": "Expansion peaked in the 16th–17th centuries. Military defeats, economic change, nationalism in the Balkans and the First World War led to dissolution after 1918.",
+      "legacy": "Lasting influence on law, cuisine, architecture and the borders of the modern Middle East and Balkans."
+    },
+    "interpretations": [
+      {
+        "topic": "'Decline' thesis",
+        "views": [
+          "Older scholarship described a long decline after Suleiman.",
+          "Recent historians describe transformation and adaptation, with decline mainly in the 19th–20th centuries."
+        ]
+      }
+    ],
+    "sources": [
+      "wp:Ottoman_Empire",
+      "brit:Ottoman Empire",
+      "src:finkel-2005"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04",
+    "tags": [
+      "istanbul",
+      "sultan",
+      "janissary"
+    ]
+  },
+  {
+    "id": "british-empire",
+    "name": "British Empire",
+    "kind": "empire",
+    "region": "Europe",
+    "period": {
+      "start": 1600,
+      "end": 1997,
+      "approx": "start",
+      "debated": "Starting points vary (late 16th-century colonisation, the East India Company charter of 1600); the 1997 handover of Hong Kong is often cited as its symbolic end."
+    },
+    "location": "Global — colonies, dominions and protectorates on every inhabited continent",
+    "capitals": [
+      "London"
+    ],
+    "core": [
+      -0.13,
+      51.51
+    ],
+    "extent": "documented",
+    "extentNote": "Colonial boundaries are documented but changed constantly; not drawn yet.",
+    "summary": "The largest empire in history by territory at its peak (c. 1920), built through trade, settlement and conquest, and dismantled through decolonisation in the 20th century.",
+    "events": [
+      "plassey",
+      "independence-1947",
+      "eic-charter"
+    ],
+    "sources": [
+      "wp:British_Empire",
+      "brit:British Empire"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The British Empire comprised colonies, protectorates and other territories ruled or administered by Britain; at its height it covered about a quarter of the world's land.",
+      "political": "Settler colonies with self-government, Crown colonies and protectorates, and India, governed in very different ways.",
+      "economy": "Atlantic trade including the slave trade (abolished in 1807; slavery abolished in most colonies 1833–34), plantations, and industrial trade.",
+      "society": "Racial hierarchies, indentured labour migration and resistance movements across the empire.",
+      "culture": "English spread as a global language; colonial education systems.",
+      "architecture": "Colonial capitals and public buildings from Calcutta to Nairobi.",
+      "science": "Imperial surveying, botany and medicine, often bound up with colonial power.",
+      "military": "The Royal Navy's dominance in the 19th century and armies drawn heavily from India.",
+      "trade": "Free-trade policy from the 1840s, and control of shipping routes such as Suez.",
+      "technology": "Steamships, telegraph cables and railways.",
+      "riseDecline": "Expanded from the 17th century; decolonisation after 1945 ended most rule by the 1960s; the 1997 handover of Hong Kong is often cited as its symbolic end.",
+      "legacy": "The Commonwealth and global English — and enduring debates over violence, famine and exploitation."
+    }
+  },
+  {
+    "id": "shang",
+    "name": "Shang dynasty",
+    "kind": "dynasty",
+    "region": "East Asia",
+    "period": {
+      "start": -1600,
+      "end": -1046,
+      "approx": "start"
+    },
+    "location": "Yellow River valley",
+    "capitals": [
+      "Yin (near Anyang) in the late period"
+    ],
+    "core": [
+      114.31,
+      36.1
+    ],
+    "extent": "approximate",
+    "extentNote": "Core around Anyang; influence beyond is debated.",
+    "summary": "The earliest Chinese dynasty confirmed by contemporary written records — oracle-bone inscriptions — and famous for ritual bronzes.",
+    "sources": [
+      "wp:Shang_dynasty",
+      "brit:Shang dynasty",
+      "unesco:1114"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Shang is the earliest Chinese dynasty confirmed by contemporary written evidence: oracle-bone inscriptions from its last capital at Yinxu (Anyang).",
+      "political": "Kings ruled a core area in the Yellow River valley, with shifting alliances and wars with neighbours.",
+      "economy": "Millet agriculture, pig and cattle raising, and royal workshops.",
+      "society": "A royal lineage and elites; human sacrifice in royal burials.",
+      "culture": "Ancestor worship and divination by heating bones and turtle shells.",
+      "architecture": "Rammed-earth walls and palace foundations; royal tombs at Yinxu, a World Heritage Site.",
+      "science": "Records of eclipses and a calendar in the oracle bones.",
+      "military": "Chariots and bronze weapons; armies numbering thousands.",
+      "trade": "Imports of turtle shells, jade and cowries.",
+      "technology": "Exceptionally fine piece-mould bronze casting.",
+      "riseDecline": "Traditionally c. 1600 BCE; overthrown by the Zhou in 1046 BCE.",
+      "legacy": "The oracle-bone script is the ancestor of Chinese characters."
+    }
+  },
+  {
+    "id": "zhou",
+    "name": "Zhou dynasty",
+    "kind": "dynasty",
+    "region": "East Asia",
+    "period": {
+      "start": -1046,
+      "end": -256
+    },
+    "location": "Northern and central China",
+    "capitals": [
+      "Haojing (Western Zhou)",
+      "Luoyi (Eastern Zhou)"
+    ],
+    "core": [
+      108.8,
+      34.2
+    ],
+    "extent": "approximate",
+    "extentNote": "Royal domain with many vassal states that became independent over time.",
+    "summary": "The longest-ruling Chinese dynasty, associated with the 'Mandate of Heaven' and the Spring and Autumn and Warring States periods in which Confucius and other thinkers lived.",
+    "people": [
+      "confucius"
+    ],
+    "sources": [
+      "wp:Zhou_dynasty",
+      "brit:Zhou dynasty"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Zhou was China's longest-ruling dynasty, divided into the Western Zhou (to 771 BCE) and Eastern Zhou.",
+      "political": "Early kings ruled through relatives enfeoffed as regional lords; justified by the Mandate of Heaven. Royal power faded during the Spring and Autumn and Warring States periods.",
+      "economy": "Expansion of agriculture, iron tools from the 6th century BCE and early coinage.",
+      "society": "An aristocracy gave way to bureaucratic states; the shi (scholar-officials) grew in importance.",
+      "culture": "The Hundred Schools of Thought, including Confucianism, Daoism, Mohism and Legalism.",
+      "architecture": "Walled cities and the earliest frontier walls.",
+      "science": "Astronomy, mathematics and military theory (Sunzi's Art of War, traditionally).",
+      "military": "Mass infantry armies and crossbows in the Warring States period.",
+      "trade": "Growing markets and bronze and later coin money.",
+      "technology": "Iron casting.",
+      "riseDecline": "Founded in 1046 BCE; the last Zhou king was deposed by Qin in 256 BCE.",
+      "legacy": "Classical Chinese philosophy and the idea of the Mandate of Heaven."
+    }
+  },
+  {
+    "id": "qin",
+    "name": "Qin dynasty",
+    "kind": "dynasty",
+    "region": "East Asia",
+    "period": {
+      "start": -221,
+      "end": -206
+    },
+    "location": "China",
+    "capitals": [
+      "Xianyang"
+    ],
+    "core": [
+      108.7,
+      34.33
+    ],
+    "extent": "approximate",
+    "extentNote": "Unified the Warring States; frontier zones uncertain.",
+    "summary": "First unified imperial Chinese state under Qin Shi Huang, which standardised script, weights, measures and currency.",
+    "people": [
+      "qin-shi-huang"
+    ],
+    "events": [
+      "qin-unification"
+    ],
+    "sources": [
+      "wp:Qin_dynasty",
+      "brit:Qin dynasty",
+      "unesco:441"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Qin unified China in 221 BCE and founded the imperial system that lasted until 1912.",
+      "political": "Legalist centralisation: commanderies and counties under appointed officials, and harsh laws.",
+      "economy": "State-directed agriculture and labour service for public works.",
+      "society": "Forced labour on large projects; suppression of rival schools (book burning, 213 BCE, as reported by Sima Qian).",
+      "culture": "Standardised script.",
+      "architecture": "Linked earlier walls; built roads and canals; the First Emperor's mausoleum with the Terracotta Army.",
+      "science": "Standardised weights, measures and axle widths.",
+      "military": "Mass conscript armies that conquered the other Warring States.",
+      "trade": "Standardised coinage eased trade.",
+      "technology": "Mass production of weapons with standardised parts.",
+      "riseDecline": "Collapsed in revolts after the First Emperor's death in 210 BCE; replaced by the Han in 206 BCE.",
+      "legacy": "The name 'China' may derive from Qin."
+    }
+  },
+  {
+    "id": "han",
+    "name": "Han dynasty",
+    "kind": "dynasty",
+    "region": "East Asia",
+    "featured": true,
+    "period": {
+      "start": -206,
+      "end": 220,
+      "debated": "Interrupted by Wang Mang's Xin dynasty (9–23 CE), dividing Western and Eastern Han."
+    },
+    "location": "China, Korea's north-west, and the Tarim Basin at times",
+    "capitals": [
+      "Chang'an (Western Han)",
+      "Luoyang (Eastern Han)"
+    ],
+    "core": [
+      108.94,
+      34.34
+    ],
+    "extent": "approximate",
+    "extentNote": "Commanderies are documented; control of the Western Regions fluctuated.",
+    "summary": "A formative dynasty for Chinese civilisation that made Confucianism the state ideology, expanded into Central Asia and opened the routes later called the Silk Road.",
+    "rulers": [
+      "Emperor Gaozu (Liu Bang)",
+      "Emperor Wu (r. 141–87 BCE)",
+      "Emperor Guangwu (restored Han, 25 CE)"
+    ],
+    "people": [],
+    "events": [],
+    "monuments": [],
+    "profile": {
+      "intro": "Founded by Liu Bang after the collapse of the Qin, the Han lasted over four centuries and gave its name to the majority ethnic group of China.",
+      "political": "A centralised bureaucracy with commanderies and counties; officials increasingly trained in Confucian classics; imperial academy founded in 124 BCE.",
+      "economy": "Agriculture with iron tools, state monopolies on salt and iron under Emperor Wu, and coinage.",
+      "society": "Families of officials and landowners gained influence; peasants bore taxes and labour service.",
+      "culture": "Sima Qian's Records of the Grand Historian (Shiji), Confucian scholarship, and the arrival of Buddhism in the 1st century CE.",
+      "architecture": "Few above-ground buildings survive; tombs, pottery models and the Great Wall extensions show building practices.",
+      "science": "Paper making (improved by Cai Lun, 105 CE), Zhang Heng's seismoscope (132 CE) and armillary spheres.",
+      "military": "Campaigns against the Xiongnu confederation and expansion into the Tarim Basin.",
+      "trade": "Zhang Qian's missions to Central Asia (from 138 BCE) helped open overland routes to the west.",
+      "technology": "Paper, cast iron, wheelbarrows and improved ploughs.",
+      "riseDecline": "Court factionalism, the Yellow Turban rebellion (184 CE) and regional warlords ended the dynasty in 220, beginning the Three Kingdoms period.",
+      "legacy": "A model of the imperial bureaucratic state and Confucian governance in East Asia."
+    },
+    "sources": [
+      "wp:Han_dynasty",
+      "brit:Han dynasty",
+      "src:sima-qian"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04",
+    "tags": [
+      "silk road",
+      "confucianism",
+      "paper"
+    ]
+  },
+  {
+    "id": "tang",
+    "name": "Tang dynasty",
+    "kind": "dynasty",
+    "region": "East Asia",
+    "period": {
+      "start": 618,
+      "end": 907
+    },
+    "location": "China and Central Asia",
+    "capitals": [
+      "Chang'an",
+      "Luoyang"
+    ],
+    "core": [
+      108.94,
+      34.34
+    ],
+    "extent": "approximate",
+    "extentNote": "Reach into Central Asia ended after the An Lushan rebellion (755–763).",
+    "summary": "A cosmopolitan dynasty famous for poetry (Li Bai, Du Fu), woodblock printing and Chang'an as one of the world's largest cities; weakened by the An Lushan rebellion.",
+    "events": [
+      "talas"
+    ],
+    "sources": [
+      "wp:Tang_dynasty",
+      "brit:Tang dynasty"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Tang was a cosmopolitan Chinese dynasty whose capital Chang'an was among the largest cities in the world.",
+      "political": "Civil service examinations grew in importance; Empress Wu Zetian ruled in her own name (690–705).",
+      "economy": "The equal-field land system early on and later commercial growth.",
+      "society": "Contacts with Central Asians, Persians and others; foreign communities lived in Chang'an.",
+      "culture": "Golden age of Chinese poetry (Li Bai, Du Fu); Buddhism flourished, including Xuanzang's journey to India.",
+      "architecture": "Grid-planned Chang'an and pagodas such as the Big Wild Goose Pagoda.",
+      "science": "Woodblock printing; the Diamond Sutra of 868 is the oldest dated printed book.",
+      "military": "Expanded into Central Asia; defeated by the Abbasids at Talas (751).",
+      "trade": "Silk Road and maritime trade through Guangzhou.",
+      "technology": "Woodblock printing and porcelain.",
+      "riseDecline": "The An Lushan rebellion (755–763) weakened central power; the dynasty ended in 907.",
+      "legacy": "Tang culture influenced Japan, Korea and Vietnam."
+    }
+  },
+  {
+    "id": "song",
+    "name": "Song dynasty",
+    "kind": "dynasty",
+    "region": "East Asia",
+    "period": {
+      "start": 960,
+      "end": 1279
+    },
+    "location": "China (Southern Song from 1127)",
+    "capitals": [
+      "Kaifeng",
+      "Lin'an (Hangzhou)"
+    ],
+    "core": [
+      114.31,
+      34.8
+    ],
+    "extent": "approximate",
+    "extentNote": "Northern territories lost to the Jin in 1127.",
+    "summary": "An era of commercial growth, paper money, movable type experiments, and advances in navigation and gunpowder; conquered by the Mongol Yuan dynasty in 1279.",
+    "sources": [
+      "wp:Song_dynasty",
+      "brit:Song dynasty"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Song dynasty saw commercial expansion, urban growth and remarkable technological innovation.",
+      "political": "Civil officials recruited by examination dominated government; the Northern Song (960–1127) lost the north to the Jurchen Jin, and the Southern Song ruled from Hangzhou.",
+      "economy": "Paper money, growth of markets and expansion of rice agriculture in the south.",
+      "society": "A scholar-official class; urban life in large cities.",
+      "culture": "Neo-Confucianism (Zhu Xi), landscape painting and ceramics.",
+      "architecture": "Building manual Yingzao Fashi (1103).",
+      "science": "Shen Kuo's writings; astronomical clock of Su Song.",
+      "military": "Gunpowder weapons and a navy; long wars with northern states and the Mongols.",
+      "trade": "Maritime trade from ports such as Quanzhou.",
+      "technology": "Movable type (Bi Sheng) and the magnetic compass for navigation.",
+      "riseDecline": "Founded in 960; conquered by the Mongol Yuan in 1279.",
+      "legacy": "Often seen as an early commercial revolution."
+    }
+  },
+  {
+    "id": "mongol",
+    "name": "Mongol Empire",
+    "kind": "empire",
+    "region": "Central Asia",
+    "period": {
+      "start": 1206,
+      "end": 1368,
+      "debated": "1206 is Genghis Khan's proclamation; the unified empire split into khanates after 1260."
+    },
+    "location": "Eurasia from Korea to eastern Europe",
+    "capitals": [
+      "Karakorum",
+      "Khanbaliq (Beijing, Yuan)"
+    ],
+    "core": [
+      102.84,
+      47.2
+    ],
+    "extent": "approximate",
+    "extentNote": "The largest contiguous land empire; khanate borders were fluid.",
+    "summary": "Founded by Genghis Khan, it became the largest contiguous land empire in history and connected Eurasian trade and diplomacy.",
+    "people": [
+      "genghis-khan"
+    ],
+    "sources": [
+      "wp:Mongol_Empire",
+      "brit:Mongol empire"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Mongol Empire was the largest contiguous land empire in history.",
+      "political": "Chinggis Khan united the tribes in 1206; succession was decided by assemblies (kurultai). After 1260 it divided into four khanates.",
+      "economy": "Tribute and taxation of conquered regions; pastoral economy in the steppe.",
+      "society": "A decimal military-social organisation; religious tolerance among subjects.",
+      "culture": "Patronage of artisans and scholars moved across Eurasia.",
+      "architecture": "Karakorum as capital; later Yuan Dadu (Beijing).",
+      "science": "Exchange of astronomical and medical knowledge between China and Iran.",
+      "military": "Mounted archers, mobility, intelligence and siege engineering; conquest caused huge loss of life.",
+      "trade": "Protected trade routes and a relay postal system (yam).",
+      "technology": "Spread of gunpowder and printing knowledge across Eurasia.",
+      "riseDecline": "Split into the Yuan, Ilkhanate, Chagatai Khanate and Golden Horde; the Yuan fell in 1368.",
+      "legacy": "Reshaped Eurasian politics, including through successors such as the Timurids and Mughals."
+    },
+    "events": [
+      "sack-of-baghdad"
+    ]
+  },
+  {
+    "id": "ming",
+    "name": "Ming dynasty",
+    "kind": "dynasty",
+    "region": "East Asia",
+    "period": {
+      "start": 1368,
+      "end": 1644
+    },
+    "location": "China",
+    "capitals": [
+      "Nanjing",
+      "Beijing (from 1421)"
+    ],
+    "core": [
+      116.39,
+      39.91
+    ],
+    "extent": "approximate",
+    "extentNote": "Frontiers well documented in Ming sources; not drawn yet.",
+    "summary": "Dynasty that rebuilt much of the Great Wall in brick and stone, built the Forbidden City and sponsored Zheng He's maritime voyages (1405–1433).",
+    "monuments": [
+      "great-wall"
+    ],
+    "sources": [
+      "wp:Ming_dynasty",
+      "brit:Ming dynasty"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Ming restored Han Chinese rule after the Mongol Yuan dynasty.",
+      "political": "Founded by Zhu Yuanzhang (Hongwu Emperor); the capital moved to Beijing under the Yongle Emperor.",
+      "economy": "Agricultural recovery and a silver-based economy fed by Japanese and American silver.",
+      "society": "Examination-based officialdom and a growing commercial class.",
+      "culture": "Novels such as Journey to the West; blue-and-white porcelain.",
+      "architecture": "The Forbidden City and the brick Great Wall.",
+      "science": "Encyclopedic works such as Song Yingxing's Tiangong Kaiwu (1637).",
+      "military": "Zheng He's voyages (1405–1433) and northern frontier defence.",
+      "trade": "Maritime trade restrictions, later relaxed; Portuguese at Macau.",
+      "technology": "Porcelain production at Jingdezhen.",
+      "riseDecline": "Founded in 1368; rebellions and the Manchu conquest brought it down in 1644.",
+      "legacy": "Much of Beijing's historic architecture."
+    },
+    "people": [
+      "zheng-he"
+    ]
+  },
+  {
+    "id": "qing",
+    "name": "Qing dynasty",
+    "kind": "dynasty",
+    "region": "East Asia",
+    "period": {
+      "start": 1644,
+      "end": 1912
+    },
+    "location": "China, Mongolia, Tibet and Xinjiang",
+    "capitals": [
+      "Beijing"
+    ],
+    "core": [
+      116.39,
+      39.91
+    ],
+    "extent": "approximate",
+    "extentNote": "Imperial extent documented; some frontiers contested.",
+    "summary": "Manchu-led dynasty that greatly expanded China's territory, faced Western imperialism in the 19th century and ended with the 1911 revolution.",
+    "sources": [
+      "wp:Qing_dynasty",
+      "brit:Qing dynasty"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Qing, founded by the Manchus, was China's last imperial dynasty.",
+      "political": "Manchu emperors ruled a multi-ethnic empire including Mongolia, Tibet and Xinjiang.",
+      "economy": "Population growth and an export trade in tea, silk and porcelain.",
+      "society": "Manchu and Han elites; population rose to around 400 million by the mid-19th century.",
+      "culture": "Kangxi and Qianlong emperors patronised scholarship and encyclopedias.",
+      "architecture": "Imperial gardens such as the Summer Palace.",
+      "science": "Jesuit astronomers served at court.",
+      "military": "Expanded to China's largest extent; defeated in the Opium Wars (1839–42, 1856–60) and by Japan (1894–95).",
+      "trade": "The Canton system restricted European trade.",
+      "technology": "Late self-strengthening industrial projects.",
+      "riseDecline": "Took Beijing in 1644; the Taiping rebellion and foreign pressure weakened it; the 1911 revolution ended it in 1912.",
+      "legacy": "The territorial outline of modern China."
+    }
+  },
+  {
+    "id": "khmer",
+    "name": "Khmer Empire",
+    "kind": "empire",
+    "region": "Southeast Asia",
+    "period": {
+      "start": 802,
+      "end": 1431,
+      "approx": "end"
+    },
+    "location": "Mainland South-East Asia",
+    "capitals": [
+      "Yasodharapura (Angkor)"
+    ],
+    "core": [
+      103.87,
+      13.41
+    ],
+    "extent": "approximate",
+    "extentNote": "Core around Angkor; wider extent known from inscriptions.",
+    "summary": "South-East Asian empire centred at Angkor, builder of Angkor Wat and Angkor Thom and an extensive hydraulic network.",
+    "monuments": [
+      "angkor-wat"
+    ],
+    "sources": [
+      "wp:Khmer_Empire",
+      "unesco:668"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Khmer Empire, centred on Angkor, dominated mainland South-East Asia.",
+      "political": "God-king (devaraja) ideology; Jayavarman II's consecration in 802 is the conventional start.",
+      "economy": "Rice agriculture supported by large reservoirs (barays) and canals.",
+      "society": "Temple institutions controlled land and labour.",
+      "culture": "Hindu and later Mahayana and Theravada Buddhist kingship drawing on Indian traditions.",
+      "architecture": "Angkor Wat (12th century) and the Bayon.",
+      "science": "Hydraulic engineering on a vast scale.",
+      "military": "Wars with the Cham and later Thai kingdoms.",
+      "trade": "Trade with China and India.",
+      "technology": "Sandstone and laterite construction.",
+      "riseDecline": "Declined from the 13th century; Angkor was not abruptly abandoned in 1431 as once thought.",
+      "legacy": "Angkor Wat appears on the flag of Cambodia."
+    }
+  },
+  {
+    "id": "nabataean",
+    "name": "Nabataean Kingdom",
+    "kind": "kingdom",
+    "region": "Middle East",
+    "period": {
+      "start": -300,
+      "end": 106,
+      "approx": "start"
+    },
+    "location": "Southern Jordan, Negev and north-western Arabia",
+    "capitals": [
+      "Petra"
+    ],
+    "core": [
+      35.44,
+      30.33
+    ],
+    "extent": "approximate",
+    "extentNote": "Trade-based kingdom; annexed by Rome in 106 CE.",
+    "summary": "Arab trading kingdom that controlled incense routes and carved the city of Petra; annexed by Rome as the province of Arabia Petraea in 106 CE.",
+    "monuments": [
+      "petra"
+    ],
+    "sources": [
+      "wp:Nabataean_Kingdom",
+      "unesco:326"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Nabataeans were an Arab people whose kingdom controlled incense routes from southern Arabia.",
+      "political": "Kings ruled from Petra; the kingdom was annexed by Rome in 106 CE.",
+      "economy": "Caravan trade in frankincense, myrrh and spices.",
+      "society": "Initially nomadic, later urban.",
+      "culture": "Nabataean Aramaic script, an ancestor of the Arabic script.",
+      "architecture": "Rock-cut façades at Petra such as the Khazneh.",
+      "science": "Water harvesting with dams, cisterns and channels.",
+      "military": "Resisted Hellenistic attacks; client kingdom of Rome.",
+      "trade": "Linked Arabia, Egypt and the Mediterranean.",
+      "technology": "Hydraulic engineering in desert conditions.",
+      "riseDecline": "Prominent from the 4th century BCE; became the Roman province of Arabia Petraea.",
+      "legacy": "Petra is a World Heritage Site."
+    }
+  },
+  {
+    "id": "olmec",
+    "name": "Olmec civilisation",
+    "kind": "civilisation",
+    "region": "Americas",
+    "period": {
+      "start": -1500,
+      "end": -400,
+      "approx": true
+    },
+    "location": "Gulf Coast of Mexico (Veracruz and Tabasco)",
+    "capitals": [
+      "San Lorenzo",
+      "La Venta"
+    ],
+    "core": [
+      -94.04,
+      18.1
+    ],
+    "extent": "approximate",
+    "extentNote": "Heartland sites; Olmec-style objects are found widely across Mesoamerica.",
+    "summary": "Early Mesoamerican civilisation known for colossal stone heads and ceremonial centres; its influence on later cultures is debated ('mother culture' versus 'sister cultures').",
+    "sources": [
+      "wp:Olmecs",
+      "brit:Olmec"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Olmec culture of Mexico's Gulf Coast is one of the earliest complex societies in Mesoamerica.",
+      "political": "Centres such as San Lorenzo and La Venta were probably ruled by powerful elites.",
+      "economy": "Maize agriculture, fishing and long-distance exchange.",
+      "society": "Elite leaders commemorated in monumental sculpture.",
+      "culture": "Colossal basalt heads, jade carving and symbols later widespread in Mesoamerica.",
+      "architecture": "Earthen platforms and mounds, the pyramid-mound at La Venta.",
+      "science": "Possible early calendar and writing, though evidence is debated.",
+      "military": "Limited direct evidence.",
+      "trade": "Exchange of jade, obsidian and other goods.",
+      "technology": "Transport of multi-ton stone blocks.",
+      "riseDecline": "Flourished c. 1500–400 BCE; declined for reasons still unclear.",
+      "legacy": "Debated as a 'mother culture' or one of several interacting cultures."
+    }
+  },
+  {
+    "id": "maya",
+    "name": "Maya civilisation",
+    "kind": "civilisation",
+    "region": "Americas",
+    "period": {
+      "start": -2000,
+      "end": 1697,
+      "approx": "start",
+      "debated": "The Classic period (c. 250–900 CE) is the best known; the last independent Maya city, Nojpetén, fell in 1697."
+    },
+    "location": "Southern Mexico, Guatemala, Belize and western Honduras",
+    "capitals": [
+      "Independent city-states including Tikal, Calakmul, Palenque, Copán, Chichén Itzá"
+    ],
+    "core": [
+      -89.62,
+      17.22
+    ],
+    "extent": "approximate",
+    "extentNote": "A network of city-states with shifting alliances.",
+    "summary": "A civilisation of city-states with a fully developed writing system, a sophisticated calendar and astronomy, and monumental architecture; Maya people and languages continue today.",
+    "sources": [
+      "wp:Maya_civilization",
+      "brit:Maya",
+      "unesco:64"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Maya created city-states across southern Mexico and Central America with one of the Americas' fully developed writing systems.",
+      "political": "Divine kings (k'uhul ajaw) ruled rival cities; Tikal and Calakmul led major alliances in the Classic period.",
+      "economy": "Maize agriculture, raised fields and terraces, and markets.",
+      "society": "Royal families, nobles, artisans and farmers.",
+      "culture": "Logosyllabic script, largely deciphered since the 1970s–80s; ball game and ritual.",
+      "architecture": "Pyramids, palaces and ball courts at Tikal, Palenque, Copán and Chichén Itzá.",
+      "science": "Long Count calendar, positional numbers with a zero sign, and astronomical tables (Dresden Codex).",
+      "military": "Warfare between city-states recorded on monuments.",
+      "trade": "Exchange of jade, obsidian, cacao and salt.",
+      "technology": "Water management and lime plaster.",
+      "riseDecline": "Southern lowland cities declined c. 800–900 CE; northern cities continued; the last independent city fell in 1697.",
+      "legacy": "Millions of Maya people today speak Mayan languages."
+    }
+  },
+  {
+    "id": "aztec",
+    "name": "Aztec Empire (Triple Alliance)",
+    "kind": "empire",
+    "region": "Americas",
+    "period": {
+      "start": 1428,
+      "end": 1521,
+      "endMd": "08-13"
+    },
+    "location": "Central Mexico",
+    "capitals": [
+      "Tenochtitlan (founded c. 1325)"
+    ],
+    "core": [
+      -99.13,
+      19.43
+    ],
+    "extent": "approximate",
+    "extentNote": "A tributary empire; provinces paid tribute rather than being directly governed.",
+    "summary": "Alliance of Tenochtitlan, Texcoco and Tlacopan that dominated central Mexico until the fall of Tenochtitlan to Spanish forces and their Indigenous allies in 1521.",
+    "sources": [
+      "wp:Aztec_Empire",
+      "brit:Aztec"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Aztec Empire was the Triple Alliance of Tenochtitlan, Texcoco and Tlacopan, which dominated central Mexico.",
+      "political": "The Mexica ruler (huey tlatoani) led a tributary empire.",
+      "economy": "Chinampa agriculture, tribute and great markets such as Tlatelolco.",
+      "society": "Nobles, commoners, merchants (pochteca) and enslaved people.",
+      "culture": "Nahuatl poetry and pictorial codices.",
+      "architecture": "Tenochtitlan's Templo Mayor and causeways across Lake Texcoco.",
+      "science": "Calendar systems and botanical knowledge.",
+      "military": "Warfare for tribute and captives for sacrifice.",
+      "trade": "Long-distance merchants traded cacao, feathers and textiles.",
+      "technology": "Chinampa raised-field farming and aqueducts.",
+      "riseDecline": "Founded in 1428; conquered by Spanish forces and Indigenous allies in 1521 amid smallpox epidemics.",
+      "legacy": "Mexico City is built on Tenochtitlan."
+    }
+  },
+  {
+    "id": "inca",
+    "name": "Inca Empire (Tawantinsuyu)",
+    "kind": "empire",
+    "region": "Americas",
+    "featured": true,
+    "period": {
+      "start": 1438,
+      "end": 1533,
+      "approx": "start",
+      "debated": "1438 follows a chronology based on Spanish chronicles; radiocarbon studies suggest Inca expansion may have begun earlier."
+    },
+    "location": "Andes, from present-day Ecuador to central Chile",
+    "capitals": [
+      "Cusco"
+    ],
+    "core": [
+      -71.97,
+      -13.53
+    ],
+    "extent": "approximate",
+    "extentNote": "Four quarters (suyus) are documented; edges in the Amazon and southern Chile are uncertain.",
+    "summary": "The largest empire in the pre-Columbian Americas, administered without a known writing system using khipu records, a road network of some 40,000 km and labour obligations.",
+    "rulers": [
+      "Pachacuti (r. c. 1438–1471)",
+      "Topa Inca Yupanqui",
+      "Huayna Capac",
+      "Atahualpa (executed 1533)"
+    ],
+    "people": [
+      "pachacuti"
+    ],
+    "events": [],
+    "monuments": [
+      "machu-picchu"
+    ],
+    "profile": {
+      "intro": "From a kingdom around Cusco, the Incas expanded rapidly under Pachacuti and his successors to rule an empire called Tawantinsuyu, 'the four parts together'.",
+      "political": "The Sapa Inca ruled through Inca nobles and local lords (kurakas); populations were organised in decimal units for administration and labour.",
+      "economy": "No markets or money in the European sense; the state collected labour (mit'a) and stored goods in warehouses (qollqa). Terraced agriculture of maize and potatoes.",
+      "society": "Kin groups (ayllu) were the basis of life; resettlement (mitma) moved communities for political and economic reasons.",
+      "culture": "Worship of the sun (Inti) and ancestors; Quechua spread as an administrative language.",
+      "architecture": "Precisely fitted ashlar stone masonry at Cusco, Sacsayhuamán and Machu Picchu.",
+      "science": "Khipu (knotted-cord) record-keeping, astronomical observation for agriculture, and freeze-drying of potatoes (chuño).",
+      "military": "Large armies supported by the road and storehouse system.",
+      "trade": "Redistribution rather than market trade; goods moved along the Qhapaq Ñan road network.",
+      "technology": "Suspension bridges of woven grass, terraces and irrigation, earthquake-resistant masonry.",
+      "riseDecline": "A civil war between Atahualpa and Huáscar, and epidemics of European diseases, preceded the Spanish conquest led by Francisco Pizarro (Cajamarca, 1532).",
+      "legacy": "Quechua languages, Andean agricultural practices and the Qhapaq Ñan (a World Heritage Site)."
+    },
+    "sources": [
+      "wp:Inca_Empire",
+      "brit:Inca",
+      "unesco:274",
+      "unesco:1459"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-04",
+    "tags": [
+      "andes",
+      "khipu",
+      "cusco"
+    ]
+  },
+  {
+    "id": "sumer",
+    "name": "Sumerian civilisation",
+    "kind": "civilisation",
+    "region": "Middle East",
+    "period": {
+      "start": -4500,
+      "end": -1900,
+      "approx": true
+    },
+    "location": "Southern Mesopotamia (southern Iraq)",
+    "capitals": [
+      "City-states: Uruk, Ur, Lagash, Nippur, Eridu"
+    ],
+    "core": [
+      45.64,
+      31.32
+    ],
+    "extent": "approximate",
+    "extentNote": "City-states between the Tigris and Euphrates; no single state for most of the period.",
+    "summary": "Among the earliest urban societies; the Sumerians developed cuneiform writing around 3200 BCE, monumental temples (ziggurats), and early law and literature.",
+    "sources": [
+      "wp:Sumer",
+      "brit:Sumer",
+      "src:british-museum"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "Sumer was the land of city-states in southern Mesopotamia where writing and early cities developed.",
+      "political": "Independent city-states (Uruk, Ur, Lagash) ruled by kings and temples, often at war over land and water.",
+      "economy": "Irrigated barley agriculture, wool and textiles.",
+      "society": "Temple and palace institutions organised labour and rations.",
+      "culture": "Cuneiform literature, including early versions of the Gilgamesh stories.",
+      "architecture": "Mud-brick temples and ziggurats such as the Ziggurat of Ur.",
+      "science": "Base-60 counting, which survives in hours and degrees.",
+      "military": "Infantry phalanxes shown on the Stele of the Vultures.",
+      "trade": "Imported metals, timber and stone, including from the Indus region.",
+      "technology": "Writing, the potter's wheel and wheeled vehicles.",
+      "riseDecline": "Absorbed by Akkad, revived under the Third Dynasty of Ur, then superseded by Amorite states; Sumerian survived as a scholarly language.",
+      "legacy": "The earliest known writing system."
+    },
+    "events": [
+      "writing-uruk"
+    ]
+  },
+  {
+    "id": "akkad",
+    "name": "Akkadian Empire",
+    "kind": "empire",
+    "region": "Middle East",
+    "period": {
+      "start": -2334,
+      "end": -2154,
+      "approx": true,
+      "debated": "Dates follow the 'middle chronology'; other chronologies differ by decades."
+    },
+    "location": "Mesopotamia",
+    "capitals": [
+      "Akkad (location not yet identified)"
+    ],
+    "core": [
+      44.4,
+      33.1
+    ],
+    "extent": "approximate",
+    "extentNote": "The capital Akkad has not been located.",
+    "summary": "Often described as the first empire, founded by Sargon of Akkad, uniting Akkadian- and Sumerian-speaking cities.",
+    "sources": [
+      "wp:Akkadian_Empire",
+      "brit:Akkad"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Akkadian Empire, founded by Sargon of Akkad, is often called the first empire.",
+      "political": "Sargon and his grandson Naram-Sin ruled through governors; Naram-Sin claimed divinity.",
+      "economy": "Tribute from conquered cities and irrigated agriculture.",
+      "society": "Akkadian-speaking elites ruled Sumerian cities.",
+      "culture": "Sargon's daughter Enheduanna is the earliest named author.",
+      "architecture": "The capital Akkad has never been located.",
+      "science": "Standardised administrative practices and weights.",
+      "military": "Campaigns from the Gulf to the Mediterranean.",
+      "trade": "Royal claims of ships from Meluhha (probably the Indus) at Akkad.",
+      "technology": "Fine stone sculpture such as the Victory Stele of Naram-Sin.",
+      "riseDecline": "Collapsed amid rebellion, Gutian incursions and possibly drought; the role of climate is debated.",
+      "legacy": "Akkadian became the lingua franca of the Near East."
+    }
+  },
+  {
+    "id": "babylon",
+    "name": "Babylonian Empire (Old Babylonian)",
+    "kind": "empire",
+    "region": "Middle East",
+    "period": {
+      "start": -1894,
+      "end": -1595,
+      "approx": true,
+      "debated": "Middle chronology."
+    },
+    "location": "Mesopotamia",
+    "capitals": [
+      "Babylon"
+    ],
+    "core": [
+      44.42,
+      32.54
+    ],
+    "extent": "approximate",
+    "extentNote": "Mesopotamia under Hammurabi; reduced under his successors.",
+    "summary": "Babylon rose to rule Mesopotamia under Hammurabi, whose law code is one of the best-preserved ancient legal texts. (The later Neo-Babylonian Empire, 626–539 BCE, is a separate period.)",
+    "people": [
+      "hammurabi"
+    ],
+    "events": [
+      "hammurabi-code",
+      "fall-of-babylon-539"
+    ],
+    "sources": [
+      "wp:Babylonia",
+      "brit:Babylonia",
+      "unesco:278"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "Old Babylonian Babylon rose under Hammurabi to dominate Mesopotamia.",
+      "political": "Hammurabi (r. c. 1792–1750 BCE) unified southern and central Mesopotamia.",
+      "economy": "Irrigated agriculture, temple and palace estates, and private business.",
+      "society": "Social classes are distinguished in the Laws of Hammurabi.",
+      "culture": "Literature such as the Old Babylonian Gilgamesh epic.",
+      "architecture": "Babylon's temples; later Neo-Babylonian monuments such as the Ishtar Gate are from a different era.",
+      "science": "Babylonian mathematics (e.g. Plimpton 322 tablet) and astronomy.",
+      "military": "Wars with Larsa, Mari and Eshnunna.",
+      "trade": "Trade along the Euphrates.",
+      "technology": "Clay-tablet mathematics with place-value notation in base 60.",
+      "riseDecline": "Sacked by the Hittites c. 1595 BCE; Babylon later revived under the Kassites and the Neo-Babylonian kings.",
+      "legacy": "Babylon is a World Heritage Site."
+    }
+  },
+  {
+    "id": "assyria",
+    "name": "Neo-Assyrian Empire",
+    "kind": "empire",
+    "region": "Middle East",
+    "period": {
+      "start": -911,
+      "end": -609
+    },
+    "location": "Mesopotamia, the Levant, Egypt (briefly) and western Iran",
+    "capitals": [
+      "Ashur",
+      "Nimrud",
+      "Dur-Sharrukin",
+      "Nineveh"
+    ],
+    "core": [
+      43.15,
+      36.36
+    ],
+    "extent": "approximate",
+    "extentNote": "Provinces are partly documented in Assyrian records.",
+    "summary": "A powerful Iron Age empire known for its military organisation, palace reliefs and the library of Ashurbanipal at Nineveh.",
+    "sources": [
+      "wp:Neo-Assyrian_Empire",
+      "brit:Assyria",
+      "src:british-museum"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Neo-Assyrian Empire dominated the Near East from the 9th to 7th centuries BCE.",
+      "political": "Provinces under governors; kings such as Tiglath-Pileser III and Sennacherib.",
+      "economy": "Tribute, deportation of labour and agriculture.",
+      "society": "Mass deportations created a mixed population.",
+      "culture": "Ashurbanipal's library at Nineveh.",
+      "architecture": "Palace reliefs at Nimrud and Nineveh.",
+      "science": "Astronomical observation and record-keeping.",
+      "military": "Standing army, siege warfare and iron weapons.",
+      "trade": "Control of routes from the Gulf to the Mediterranean.",
+      "technology": "Aqueducts such as Jerwan.",
+      "riseDecline": "Nineveh fell to Babylonians and Medes in 612 BCE; resistance ended in 609 BCE.",
+      "legacy": "A major source of cuneiform texts in the British Museum."
+    }
+  },
+  {
+    "id": "achaemenid",
+    "name": "Achaemenid Persian Empire",
+    "kind": "empire",
+    "region": "Middle East",
+    "featured": true,
+    "period": {
+      "start": -550,
+      "end": -330
+    },
+    "location": "From the Balkans and Egypt to the Indus",
+    "capitals": [
+      "Pasargadae",
+      "Susa",
+      "Persepolis",
+      "Ecbatana",
+      "Babylon"
+    ],
+    "core": [
+      52.89,
+      29.94
+    ],
+    "extent": "approximate",
+    "extentNote": "Satrapies are listed in royal inscriptions and Herodotus; their boundaries are approximate.",
+    "summary": "Founded by Cyrus the Great, the first Persian empire was then the largest the world had seen, governing diverse peoples through satraps, roads and royal inscriptions.",
+    "rulers": [
+      "Cyrus II (r. c. 550–530 BCE)",
+      "Cambyses II",
+      "Darius I (r. 522–486 BCE)",
+      "Xerxes I",
+      "Darius III (died 330 BCE)"
+    ],
+    "people": [
+      "cyrus",
+      "darius-i"
+    ],
+    "events": [
+      "marathon",
+      "fall-of-babylon-539",
+      "alexander-conquests"
+    ],
+    "monuments": [],
+    "profile": {
+      "intro": "Cyrus II overthrew the Median king and conquered Lydia and Babylon; Darius I organised the empire that stretched from Egypt to north-western India.",
+      "political": "Provinces (satrapies) governed by satraps, with royal inspectors; local laws and religions were generally tolerated.",
+      "economy": "Tribute assessed by province, standardised gold coinage (the daric), and state-sponsored irrigation (qanats).",
+      "society": "A multi-ethnic empire; the Persepolis Fortification Tablets record wages and rations for workers including women.",
+      "culture": "Royal inscriptions in Old Persian, Elamite and Akkadian (e.g. Behistun); Zoroastrian influence on royal ideology.",
+      "architecture": "Persepolis with its Apadana audience hall, Pasargadae and the tomb of Cyrus.",
+      "science": "Administrative record-keeping and engineering of qanats (underground water channels).",
+      "military": "Multi-ethnic armies including the elite 'Immortals'; wars with the Greeks (490 and 480–479 BCE).",
+      "trade": "The Royal Road from Sardis to Susa and a courier system; a canal linking the Nile and the Red Sea completed under Darius.",
+      "technology": "Qanat irrigation, road building and standardised coinage.",
+      "riseDecline": "Conquered by Alexander of Macedon between 334 and 330 BCE; Darius III was killed in 330 BCE.",
+      "legacy": "A model of imperial administration adopted by later empires; the Cyrus Cylinder is often cited in discussions of ancient governance."
+    },
+    "interpretations": [
+      {
+        "topic": "Cyrus Cylinder as a 'human rights charter'",
+        "views": [
+          "It is sometimes called the first charter of human rights.",
+          "Most historians read it as a traditional Mesopotamian royal building inscription legitimising Cyrus's rule."
+        ]
+      }
+    ],
+    "sources": [
+      "wp:Achaemenid_Empire",
+      "brit:Achaemenian dynasty",
+      "unesco:114",
+      "src:british-museum",
+      "src:herodotus"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04",
+    "tags": [
+      "persia",
+      "satrap",
+      "persepolis"
+    ]
+  },
+  {
+    "id": "sasanian",
+    "name": "Sasanian Empire",
+    "kind": "empire",
+    "region": "Middle East",
+    "period": {
+      "start": 224,
+      "end": 651
+    },
+    "location": "Iran, Mesopotamia and parts of Central Asia",
+    "capitals": [
+      "Ctesiphon"
+    ],
+    "core": [
+      44.58,
+      33.09
+    ],
+    "extent": "approximate",
+    "extentNote": "Frontier with Rome/Byzantium shifted with war.",
+    "summary": "The last pre-Islamic Persian empire, a long-term rival of Rome and Byzantium; it fell to the Arab conquests in the 7th century.",
+    "sources": [
+      "wp:Sasanian_Empire",
+      "brit:Sasanian dynasty"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Sasanian Empire was the last pre-Islamic Persian empire.",
+      "political": "Kings of kings with Zoroastrian priesthood and great aristocratic houses.",
+      "economy": "Agriculture of Mesopotamia and Iran, and silver coinage.",
+      "society": "Hierarchical estates of priests, warriors, scribes and commoners.",
+      "culture": "Court culture that shaped later Persianate Islamic traditions.",
+      "architecture": "The Taq Kasra arch at Ctesiphon.",
+      "science": "The academy of Gundishapur (its role is debated).",
+      "military": "Armoured cavalry; wars with Rome and Byzantium.",
+      "trade": "Silk Road and Gulf trade.",
+      "technology": "Large vaulted brick architecture.",
+      "riseDecline": "Founded by Ardashir I in 224; exhausted by war with Byzantium (602–628); conquered by Arab Muslim armies by 651.",
+      "legacy": "Persian administrative and courtly models."
+    }
+  },
+  {
+    "id": "abbasid",
+    "name": "Abbasid Caliphate (Islamic Golden Age)",
+    "kind": "empire",
+    "region": "Middle East",
+    "period": {
+      "start": 750,
+      "end": 1258,
+      "debated": "The caliphate continued in Cairo (1261–1517) as a religious institution."
+    },
+    "location": "Middle East, North Africa, Iran and Central Asia",
+    "capitals": [
+      "Kufa",
+      "Baghdad (from 762)",
+      "Samarra"
+    ],
+    "core": [
+      44.36,
+      33.31
+    ],
+    "extent": "approximate",
+    "extentNote": "Effective control shrank after the 9th century as regional dynasties emerged.",
+    "summary": "The caliphate under which Baghdad became a centre of scholarship and translation, the setting of the Islamic Golden Age; ended by the Mongol sack of Baghdad in 1258.",
+    "people": [
+      "al-khwarizmi",
+      "ibn-al-haytham"
+    ],
+    "events": [
+      "baghdad-founded",
+      "talas",
+      "sack-of-baghdad"
+    ],
+    "sources": [
+      "wp:Abbasid_Caliphate",
+      "brit:Abbasid caliphate"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06",
+    "profile": {
+      "intro": "The Abbasid Caliphate, centred on Baghdad, presided over a flowering of science and scholarship.",
+      "political": "Caliphs ruled through a bureaucracy led by viziers; regional dynasties later acknowledged them nominally.",
+      "economy": "Agriculture, paper production and long-distance trade.",
+      "society": "A cosmopolitan society of Arabs, Persians, Turks and others.",
+      "culture": "Arabic literature and the translation movement of Greek, Persian and Indian works.",
+      "architecture": "The round city of Baghdad and the great mosque of Samarra.",
+      "science": "Al-Khwarizmi's algebra, observatories and medicine.",
+      "military": "Reliance on Turkish slave soldiers from the 9th century.",
+      "trade": "From the Mediterranean to China.",
+      "technology": "Paper making spread from China.",
+      "riseDecline": "Came to power in 750; Baghdad was sacked by the Mongols in 1258.",
+      "legacy": "Transmission of knowledge to Europe; words such as 'algebra' and 'algorithm'."
+    }
+  }
+]

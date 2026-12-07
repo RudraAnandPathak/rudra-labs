@@ -1,0 +1,19 @@
+# SynBioX — Cloudflare Pages (static Next.js export) + Pages Functions (Workers runtime)
+name = "synbiox"
+pages_build_output_dir = "out"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+GEMINI_MODEL = "gemini-3.5-flash"
+NCBI_TOOL = "synbiox"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "synbiox-db"
+database_id = "37fb41a6-253b-420f-8bf0-33d56fc82803"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "synbiox-files"

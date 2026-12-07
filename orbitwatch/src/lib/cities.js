@@ -1,0 +1,22 @@
+// Pass-prediction presets (approximate city-centre coordinates, metres above sea level).
+export const CITIES = [
+  { name: 'New Delhi', lat: 28.614, lon: 77.209, altM: 216 },
+  { name: 'Mumbai', lat: 19.076, lon: 72.878, altM: 14 },
+  { name: 'Bengaluru', lat: 12.972, lon: 77.595, altM: 920 },
+  { name: 'Kolkata', lat: 22.573, lon: 88.364, altM: 9 },
+  { name: 'Chennai', lat: 13.083, lon: 80.271, altM: 6 },
+  { name: 'Hyderabad', lat: 17.385, lon: 78.487, altM: 505 },
+  { name: 'Lucknow', lat: 26.847, lon: 80.947, altM: 123 },
+  { name: 'Pune', lat: 18.520, lon: 73.857, altM: 560 },
+  { name: 'Ahmedabad', lat: 23.023, lon: 72.571, altM: 53 },
+  { name: 'Jaipur', lat: 26.912, lon: 75.787, altM: 431 },
+  { name: 'Prayagraj', lat: 25.436, lon: 81.846, altM: 98 },
+  { name: 'Varanasi', lat: 25.318, lon: 82.974, altM: 80 },
+  { name: 'Sriharikota', lat: 13.720, lon: 80.230, altM: 5 },
+  { name: 'London', lat: 51.507, lon: -0.128, altM: 11 },
+  { name: 'New York', lat: 40.713, lon: -74.006, altM: 10 },
+  { name: 'Dubai', lat: 25.205, lon: 55.271, altM: 5 },
+  { name: 'Singapore', lat: 1.352, lon: 103.820, altM: 15 },
+  { name: 'Tokyo', lat: 35.676, lon: 139.650, altM: 40 },
+  { name: 'Sydney', lat: -33.869, lon: 151.209, altM: 3 },
+];

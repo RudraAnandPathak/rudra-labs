@@ -1,0 +1,10 @@
+# Cloudflare Pages configuration for the THINKFORGE frontend.
+# Docs: https://developers.cloudflare.com/pages/functions/wrangler-configuration/
+name = "thinkforge"
+pages_build_output_dir = "dist"
+compatibility_date = "2025-09-01"
+
+[vars]
+# Origin of the API Worker, used by Pages Functions for problem-page metadata and the sitemap.
+# Set this to your deployed API, e.g. "https://thinkforge-api.<subdomain>.workers.dev".
+ALLOWED_ORIGINS = "https://thinkforge-1kr.pages.dev,https://1091c6f6.thinkforge-1kr.pages.dev"

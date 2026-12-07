@@ -1,0 +1,2 @@
+# Design
+Palette: Deep Forest #123C2D, Agricultural Green #27864A, Fresh Leaf #83B96B, Warm Cream #F7F6EF, Earth Brown #8B6748, Charcoal #202923. Fonts: Manrope plus Noto Sans Devanagari. Motion: page fade-in, 3D tilt and drag on user action, all disabled under `prefers-reduced-motion`. The 3D farm view shows only the plots the user entered. The soil block is labelled illustrative unless the user has saved measured values.

@@ -1,0 +1,16 @@
+name = "civicresolve"
+compatibility_date = "2026-11-16"
+pages_build_output_dir = "out"
+
+[vars]
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+MAX_UPLOAD_BYTES = "6291456"
+AI_DAILY_LIMIT = "300"
+
+# D1 holds salted-hash rate-limit counters and a read-only mirror of the verified reference dataset.
+# No user records, uploads, complaints or chat are ever stored here.
+[[d1_databases]]
+binding = "DB"
+database_name = "civicresolve"
+database_id = "448fbe17-6c5d-4ac7-85dd-e720d390d78f"
+migrations_dir = "migrations"

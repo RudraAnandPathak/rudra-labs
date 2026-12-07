@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Manrope Variable", "Noto Sans Devanagari Variable", system-ui, sans-serif;
+  --font-sans: "Manrope Variable", "Noto Sans Devanagari Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Brand palette from the design brief */
+  --color-forest: #123c2d;
+  --color-forest-2: #1b4f3c;
+  --color-green: #27864a;
+  --color-green-deep: #1d6b3a;
+  --color-leaf: #83b96b;
+  --color-cream: #f7f6ef;
+  --color-earth: #8b6748;
+  --color-earth-wash: #f1e9df;
+  --color-charcoal: #202923;
+
+  --color-ink: #202923;
+  --color-paper: #f7f6ef;
+  --color-surface: #ffffff;
+  --color-line: #d9dccf;
+  --color-hair: #e9eadf;
+  --color-muted: #4f5b53;
+  --color-leaf-wash: #e9f3e3;
+
+  --color-ok: #1d6b3a;
+  --color-ok-wash: #e4f2e6;
+  --color-warn: #7a4f00;
+  --color-warn-wash: #fbf0d3;
+  --color-bad: #a8262a;
+  --color-bad-wash: #fbe9e7;
+  --color-info: #1d5a73;
+  --color-info-wash: #e3eff3;
+
+  /* Chart series, in fixed order. Validated for colour-blind separation in docs/DESIGN.md */
+  --color-s1: #27864a;
+  --color-s2: #8b6748;
+  --color-s3: #2f6fa3;
+  --color-s4: #c4881a;
+  --color-s5: #a23b72;
+  --color-s6: #5a6b3a;
+}
+
+:root { color-scheme: light; }
+html { background: var(--color-paper); scroll-behavior: smooth; }
+body { font-family: var(--font-sans); color: var(--color-ink); background: var(--color-paper); -webkit-font-smoothing: antialiased; line-height: 1.55; }
+h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.012em; text-wrap: balance; line-height: 1.2; }
+html[lang="hi"] h1, html[lang="hi"] h2, html[lang="hi"] h3 { letter-spacing: 0; line-height: 1.35; }
+html[lang="hi"] body { line-height: 1.7; }
+p { text-wrap: pretty; }
+:focus-visible { outline: 3px solid #2f6fa3; outline-offset: 2px; border-radius: 4px; }
+input, select, textarea { font: inherit; }
+.num { font-variant-numeric: tabular-nums; }
+.dark-surface :focus-visible { outline-color: #bfe3a8; }
+
+@keyframes settle { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.settle { animation: settle 420ms ease-out both; }
+@keyframes drift { from { background-position: 0 0; } to { background-position: 120px 0; } }
+
+/* CSS 3D crop cards */
+.scene3d { perspective: 900px; }
+.card3d { transform-style: preserve-3d; transition: transform 160ms ease-out; will-change: transform; }
+.card3d > .lift { transform: translateZ(28px); }
+
+/* Soil cross-section block */
+.soilblock { transform-style: preserve-3d; transition: transform 200ms ease-out; }
+
+.leaflet-container { font-family: inherit; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .card3d, .soilblock { transform: none !important; }
+}
+@media print { aside, .no-print { display: none !important; } body { background: white; } }

@@ -1,0 +1,802 @@
+[
+ {
+  "id": "T10358",
+  "name": "Advanced Radiotherapy Techniques",
+  "discipline": "physics",
+  "why": "volume",
+  "recent_avg": 4766,
+  "early_avg": 5180
+ },
+ {
+  "id": "T10020",
+  "name": "Quantum Information and Cryptography",
+  "discipline": "physics",
+  "why": "volume",
+  "recent_avg": 4598,
+  "early_avg": 2994
+ },
+ {
+  "id": "T10025",
+  "name": "Black Holes and Theoretical Physics",
+  "discipline": "physics",
+  "why": "volume",
+  "recent_avg": 4326,
+  "early_avg": 3314
+ },
+ {
+  "id": "T10682",
+  "name": "Quantum Computing Algorithms and Architecture",
+  "discipline": "physics",
+  "why": "volume",
+  "recent_avg": 4303,
+  "early_avg": 937
+ },
+ {
+  "id": "T11206",
+  "name": "Model Reduction and Neural Networks",
+  "discipline": "physics",
+  "why": "growth",
+  "recent_avg": 3388,
+  "early_avg": 555
+ },
+ {
+  "id": "T12442",
+  "name": "Thermal Radiation and Cooling Technologies",
+  "discipline": "physics",
+  "why": "growth",
+  "recent_avg": 1210,
+  "early_avg": 413
+ },
+ {
+  "id": "T11262",
+  "name": "Quantum Mechanics and Non-Hermitian Physics",
+  "discipline": "physics",
+  "why": "growth",
+  "recent_avg": 967,
+  "early_avg": 444
+ },
+ {
+  "id": "T10095",
+  "name": "Cosmology and Gravitation Theories",
+  "discipline": "astronomy",
+  "why": "volume",
+  "recent_avg": 5137,
+  "early_avg": 3702
+ },
+ {
+  "id": "T10039",
+  "name": "Stellar, planetary, and galactic studies",
+  "discipline": "astronomy",
+  "why": "volume",
+  "recent_avg": 4263,
+  "early_avg": 4566
+ },
+ {
+  "id": "T10026",
+  "name": "Galaxies: Formation, Evolution, Phenomena",
+  "discipline": "astronomy",
+  "why": "volume",
+  "recent_avg": 3724,
+  "early_avg": 3503
+ },
+ {
+  "id": "T11960",
+  "name": "Relativity and Gravitational Theory",
+  "discipline": "astronomy",
+  "why": "volume",
+  "recent_avg": 2784,
+  "early_avg": 1965
+ },
+ {
+  "id": "T10463",
+  "name": "Pulsars and Gravitational Waves Research",
+  "discipline": "astronomy",
+  "why": "growth",
+  "recent_avg": 2568,
+  "early_avg": 1462
+ },
+ {
+  "id": "T10744",
+  "name": "Astrophysical Phenomena and Observations",
+  "discipline": "astronomy",
+  "why": "growth",
+  "recent_avg": 1751,
+  "early_avg": 1481
+ },
+ {
+  "id": "T11323",
+  "name": "Gamma-ray bursts and supernovae",
+  "discipline": "astronomy",
+  "why": "growth",
+  "recent_avg": 1069,
+  "early_avg": 952
+ },
+ {
+  "id": "T10482",
+  "name": "Mathematical and Theoretical Epidemiology and Ecology Models",
+  "discipline": "mathematics",
+  "why": "volume",
+  "recent_avg": 5174,
+  "early_avg": 3140
+ },
+ {
+  "id": "T10410",
+  "name": "COVID-19 epidemiological studies",
+  "discipline": "mathematics",
+  "why": "volume",
+  "recent_avg": 4369,
+  "early_avg": 14
+ },
+ {
+  "id": "T10061",
+  "name": "Algebraic Geometry and Number Theory",
+  "discipline": "mathematics",
+  "why": "volume",
+  "recent_avg": 3387,
+  "early_avg": 2698
+ },
+ {
+  "id": "T10194",
+  "name": "Nonlinear Partial Differential Equations",
+  "discipline": "mathematics",
+  "why": "volume",
+  "recent_avg": 3266,
+  "early_avg": 2444
+ },
+ {
+  "id": "T10845",
+  "name": "Advanced Causal Inference Techniques",
+  "discipline": "mathematics",
+  "why": "growth",
+  "recent_avg": 1807,
+  "early_avg": 1020
+ },
+ {
+  "id": "T11476",
+  "name": "Graph theory and applications",
+  "discipline": "mathematics",
+  "why": "growth",
+  "recent_avg": 1849,
+  "early_avg": 1175
+ },
+ {
+  "id": "T10288",
+  "name": "Fractional Differential Equations Solutions",
+  "discipline": "mathematics",
+  "why": "growth",
+  "recent_avg": 2893,
+  "early_avg": 1874
+ },
+ {
+  "id": "T10212",
+  "name": "Electrochemical sensors and biosensors",
+  "discipline": "chemistry",
+  "why": "volume",
+  "recent_avg": 6229,
+  "early_avg": 4343
+ },
+ {
+  "id": "T10096",
+  "name": "Metal-Organic Frameworks: Synthesis and Applications",
+  "discipline": "chemistry",
+  "why": "volume",
+  "recent_avg": 4966,
+  "early_avg": 3576
+ },
+ {
+  "id": "T11460",
+  "name": "Analytical Methods in Pharmaceuticals",
+  "discipline": "chemistry",
+  "why": "volume",
+  "recent_avg": 4531,
+  "early_avg": 4256
+ },
+ {
+  "id": "T10180",
+  "name": "Analytical chemistry methods development",
+  "discipline": "chemistry",
+  "why": "volume",
+  "recent_avg": 3866,
+  "early_avg": 4752
+ },
+ {
+  "id": "T10701",
+  "name": "Radical Photochemical Reactions",
+  "discipline": "chemistry",
+  "why": "growth",
+  "recent_avg": 2930,
+  "early_avg": 1020
+ },
+ {
+  "id": "T10640",
+  "name": "Spectroscopy and Chemometric Analyses",
+  "discipline": "chemistry",
+  "why": "growth",
+  "recent_avg": 3854,
+  "early_avg": 2593
+ },
+ {
+  "id": "T10532",
+  "name": "Molecular Sensors and Ion Detection",
+  "discipline": "chemistry",
+  "why": "growth",
+  "recent_avg": 3320,
+  "early_avg": 2426
+ },
+ {
+  "id": "T10616",
+  "name": "Smart Agriculture and AI",
+  "discipline": "biology",
+  "why": "volume",
+  "recent_avg": 10601,
+  "early_avg": 2177
+ },
+ {
+  "id": "T10066",
+  "name": "Gut microbiota and health",
+  "discipline": "biology",
+  "why": "volume",
+  "recent_avg": 9954,
+  "early_avg": 3523
+ },
+ {
+  "id": "T10004",
+  "name": "Soil Carbon and Nitrogen Dynamics",
+  "discipline": "biology",
+  "why": "volume",
+  "recent_avg": 7475,
+  "early_avg": 5453
+ },
+ {
+  "id": "T12294",
+  "name": "Agricultural Science and Fertilization",
+  "discipline": "biology",
+  "why": "volume",
+  "recent_avg": 7377,
+  "early_avg": 5793
+ },
+ {
+  "id": "T11164",
+  "name": "Remote Sensing and LiDAR Applications",
+  "discipline": "biology",
+  "why": "growth",
+  "recent_avg": 1395,
+  "early_avg": 254
+ },
+ {
+  "id": "T10676",
+  "name": "Genetics, Aging, and Longevity in Model Organisms",
+  "discipline": "biology",
+  "why": "growth",
+  "recent_avg": 1263,
+  "early_avg": 243
+ },
+ {
+  "id": "T11641",
+  "name": "Insect and Pesticide Research",
+  "discipline": "biology",
+  "why": "growth",
+  "recent_avg": 1211,
+  "early_avg": 256
+ },
+ {
+  "id": "T10270",
+  "name": "Blockchain Technology Applications and Security",
+  "discipline": "computer-science",
+  "why": "volume",
+  "recent_avg": 8975,
+  "early_avg": 1546
+ },
+ {
+  "id": "T13681",
+  "name": "Engineering and Information Technology",
+  "discipline": "computer-science",
+  "why": "volume",
+  "recent_avg": 6147,
+  "early_avg": 3533
+ },
+ {
+  "id": "T10400",
+  "name": "Network Security and Intrusion Detection",
+  "discipline": "computer-science",
+  "why": "volume",
+  "recent_avg": 6059,
+  "early_avg": 1905
+ },
+ {
+  "id": "T14496",
+  "name": "Educational Technology and E-Learning",
+  "discipline": "computer-science",
+  "why": "volume",
+  "recent_avg": 4413,
+  "early_avg": 2824
+ },
+ {
+  "id": "T12127",
+  "name": "Software System Performance and Reliability",
+  "discipline": "computer-science",
+  "why": "growth",
+  "recent_avg": 1315,
+  "early_avg": 349
+ },
+ {
+  "id": "T10273",
+  "name": "IoT and Edge/Fog Computing",
+  "discipline": "computer-science",
+  "why": "growth",
+  "recent_avg": 3864,
+  "early_avg": 1092
+ },
+ {
+  "id": "T10719",
+  "name": "3D Shape Modeling and Analysis",
+  "discipline": "computer-science",
+  "why": "growth",
+  "recent_avg": 2282,
+  "early_avg": 768
+ },
+ {
+  "id": "T10036",
+  "name": "Advanced Neural Network Applications",
+  "discipline": "ai",
+  "why": "volume",
+  "recent_avg": 11615,
+  "early_avg": 1384
+ },
+ {
+  "id": "T10883",
+  "name": "Ethics and Social Impacts of AI",
+  "discipline": "ai",
+  "why": "volume",
+  "recent_avg": 6496,
+  "early_avg": 813
+ },
+ {
+  "id": "T10028",
+  "name": "Topic Modeling",
+  "discipline": "ai",
+  "why": "volume",
+  "recent_avg": 5861,
+  "early_avg": 920
+ },
+ {
+  "id": "T10664",
+  "name": "Sentiment Analysis and Opinion Mining",
+  "discipline": "ai",
+  "why": "volume",
+  "recent_avg": 5282,
+  "early_avg": 1486
+ },
+ {
+  "id": "T11689",
+  "name": "Adversarial Robustness in Machine Learning",
+  "discipline": "ai",
+  "why": "growth",
+  "recent_avg": 2772,
+  "early_avg": 182
+ },
+ {
+  "id": "T11714",
+  "name": "Multimodal Machine Learning Applications",
+  "discipline": "ai",
+  "why": "growth",
+  "recent_avg": 2602,
+  "early_avg": 192
+ },
+ {
+  "id": "T11273",
+  "name": "Advanced Graph Neural Networks",
+  "discipline": "ai",
+  "why": "growth",
+  "recent_avg": 1992,
+  "early_avg": 168
+ },
+ {
+  "id": "T10001",
+  "name": "Geological and Geochemical Analysis",
+  "discipline": "earth-sciences",
+  "why": "volume",
+  "recent_avg": 6670,
+  "early_avg": 7340
+ },
+ {
+  "id": "T10075",
+  "name": "Atmospheric chemistry and aerosols",
+  "discipline": "earth-sciences",
+  "why": "volume",
+  "recent_avg": 4071,
+  "early_avg": 3902
+ },
+ {
+  "id": "T10399",
+  "name": "Hydrocarbon exploration and reservoir analysis",
+  "discipline": "earth-sciences",
+  "why": "volume",
+  "recent_avg": 3673,
+  "early_avg": 3449
+ },
+ {
+  "id": "T10109",
+  "name": "Paleontology and Stratigraphy of Fossils",
+  "discipline": "earth-sciences",
+  "why": "volume",
+  "recent_avg": 3308,
+  "early_avg": 3478
+ },
+ {
+  "id": "T11483",
+  "name": "Tropical and Extratropical Cyclones Research",
+  "discipline": "earth-sciences",
+  "why": "growth",
+  "recent_avg": 1006,
+  "early_avg": 797
+ },
+ {
+  "id": "T10801",
+  "name": "Synthetic Aperture Radar (SAR) Applications and Techniques",
+  "discipline": "earth-sciences",
+  "why": "growth",
+  "recent_avg": 1410,
+  "early_avg": 1162
+ },
+ {
+  "id": "T11211",
+  "name": "3D Surveying and Cultural Heritage",
+  "discipline": "earth-sciences",
+  "why": "growth",
+  "recent_avg": 2499,
+  "early_avg": 2074
+ },
+ {
+  "id": "T10079",
+  "name": "Nanoparticles: synthesis and applications",
+  "discipline": "materials",
+  "why": "volume",
+  "recent_avg": 7071,
+  "early_avg": 3906
+ },
+ {
+  "id": "T10179",
+  "name": "Supercapacitor Materials and Fabrication",
+  "discipline": "materials",
+  "why": "volume",
+  "recent_avg": 6912,
+  "early_avg": 4175
+ },
+ {
+  "id": "T10063",
+  "name": "Nanoparticle-Based Drug Delivery",
+  "discipline": "materials",
+  "why": "volume",
+  "recent_avg": 6720,
+  "early_avg": 5106
+ },
+ {
+  "id": "T10275",
+  "name": "2D Materials and Applications",
+  "discipline": "materials",
+  "why": "volume",
+  "recent_avg": 5676,
+  "early_avg": 3186
+ },
+ {
+  "id": "T11948",
+  "name": "Machine Learning in Materials Science",
+  "discipline": "materials",
+  "why": "growth",
+  "recent_avg": 3748,
+  "early_avg": 539
+ },
+ {
+  "id": "T12302",
+  "name": "Advanced Nanomaterials in Catalysis",
+  "discipline": "materials",
+  "why": "growth",
+  "recent_avg": 1765,
+  "early_avg": 280
+ },
+ {
+  "id": "T12038",
+  "name": "Covalent Organic Framework Applications",
+  "discipline": "materials",
+  "why": "growth",
+  "recent_avg": 1737,
+  "early_avg": 370
+ },
+ {
+  "id": "T10018",
+  "name": "Lithium- and Sodium-Ion Battery Electrodes",
+  "discipline": "engineering",
+  "why": "volume",
+  "recent_avg": 9449,
+  "early_avg": 6703
+ },
+ {
+  "id": "T10033",
+  "name": "Concrete and Cement Materials Research",
+  "discipline": "engineering",
+  "why": "volume",
+  "recent_avg": 8658,
+  "early_avg": 4924
+ },
+ {
+  "id": "T10247",
+  "name": "Perovskite Materials and Applications",
+  "discipline": "engineering",
+  "why": "volume",
+  "recent_avg": 8510,
+  "early_avg": 2908
+ },
+ {
+  "id": "T10281",
+  "name": "Solid Electrolytes, Lithium-Metal and Lithium-Sulfur Batteries",
+  "discipline": "engineering",
+  "why": "volume",
+  "recent_avg": 7737,
+  "early_avg": 2829
+ },
+ {
+  "id": "T11690",
+  "name": "Aqueous and Flow Batteries",
+  "discipline": "engineering",
+  "why": "growth",
+  "recent_avg": 4717,
+  "early_avg": 294
+ },
+ {
+  "id": "T11099",
+  "name": "Autonomous Vehicle Technology and Safety",
+  "discipline": "engineering",
+  "why": "growth",
+  "recent_avg": 2301,
+  "early_avg": 279
+ },
+ {
+  "id": "T10338",
+  "name": "Advanced Sensor and Energy Harvesting Materials",
+  "discipline": "engineering",
+  "why": "growth",
+  "recent_avg": 5758,
+  "early_avg": 801
+ },
+ {
+  "id": "T10009",
+  "name": "Dementia and Cognitive Impairment Research",
+  "discipline": "medicine",
+  "why": "volume",
+  "recent_avg": 13271,
+  "early_avg": 9287
+ },
+ {
+  "id": "T10041",
+  "name": "COVID-19 Clinical Research Studies",
+  "discipline": "medicine",
+  "why": "volume",
+  "recent_avg": 10785,
+  "early_avg": 0
+ },
+ {
+  "id": "T10118",
+  "name": "SARS-CoV-2 and COVID-19 Research",
+  "discipline": "medicine",
+  "why": "volume",
+  "recent_avg": 10141,
+  "early_avg": 0
+ },
+ {
+  "id": "T10211",
+  "name": "Computational Drug Discovery Methods",
+  "discipline": "medicine",
+  "why": "volume",
+  "recent_avg": 9473,
+  "early_avg": 3591
+ },
+ {
+  "id": "T10912",
+  "name": "Telemedicine and Telehealth Implementation",
+  "discipline": "medicine",
+  "why": "growth",
+  "recent_avg": 5490,
+  "early_avg": 1031
+ },
+ {
+  "id": "T10614",
+  "name": "Transcranial Magnetic Stimulation Studies",
+  "discipline": "medicine",
+  "why": "growth",
+  "recent_avg": 2917,
+  "early_avg": 563
+ },
+ {
+  "id": "T10961",
+  "name": "Hernia repair and management",
+  "discipline": "medicine",
+  "why": "growth",
+  "recent_avg": 1365,
+  "early_avg": 522
+ },
+ {
+  "id": "T10016",
+  "name": "Adsorption and biosorption for pollutant removal",
+  "discipline": "environment",
+  "why": "volume",
+  "recent_avg": 11354,
+  "early_avg": 7842
+ },
+ {
+  "id": "T10753",
+  "name": "Microplastics and Plastic Pollution",
+  "discipline": "environment",
+  "why": "volume",
+  "recent_avg": 7572,
+  "early_avg": 871
+ },
+ {
+  "id": "T10139",
+  "name": "Heavy metals in environment",
+  "discipline": "environment",
+  "why": "volume",
+  "recent_avg": 6981,
+  "early_avg": 5599
+ },
+ {
+  "id": "T10210",
+  "name": "Advanced oxidation water treatment",
+  "discipline": "environment",
+  "why": "volume",
+  "recent_avg": 6770,
+  "early_avg": 3313
+ },
+ {
+  "id": "T14179",
+  "name": "Waste Management and Recycling",
+  "discipline": "environment",
+  "why": "growth",
+  "recent_avg": 5631,
+  "early_avg": 1328
+ },
+ {
+  "id": "T11869",
+  "name": "Per- and polyfluoroalkyl substances research",
+  "discipline": "environment",
+  "why": "growth",
+  "recent_avg": 2131,
+  "early_avg": 516
+ },
+ {
+  "id": "T12697",
+  "name": "Water Quality Monitoring Technologies",
+  "discipline": "environment",
+  "why": "growth",
+  "recent_avg": 1343,
+  "early_avg": 389
+ },
+ {
+  "id": "T10007",
+  "name": "Monetary Policy and Economic Impact",
+  "discipline": "economics",
+  "why": "volume",
+  "recent_avg": 7936,
+  "early_avg": 8446
+ },
+ {
+  "id": "T10438",
+  "name": "Energy, Environment, Economic Growth",
+  "discipline": "economics",
+  "why": "volume",
+  "recent_avg": 7722,
+  "early_avg": 1910
+ },
+ {
+  "id": "T10019",
+  "name": "Corporate Finance and Governance",
+  "discipline": "economics",
+  "why": "volume",
+  "recent_avg": 7520,
+  "early_avg": 7568
+ },
+ {
+  "id": "T10047",
+  "name": "Financial Markets and Investment Strategies",
+  "discipline": "economics",
+  "why": "volume",
+  "recent_avg": 6996,
+  "early_avg": 7551
+ },
+ {
+  "id": "T13146",
+  "name": "Sustainable Finance and Green Bonds",
+  "discipline": "economics",
+  "why": "growth",
+  "recent_avg": 3862,
+  "early_avg": 485
+ },
+ {
+  "id": "T13346",
+  "name": "Digital Transformation in Financial Services",
+  "discipline": "economics",
+  "why": "growth",
+  "recent_avg": 3429,
+  "early_avg": 1145
+ },
+ {
+  "id": "T12446",
+  "name": "Regional Public Finance and Local Taxation",
+  "discipline": "economics",
+  "why": "growth",
+  "recent_avg": 4623,
+  "early_avg": 2364
+ },
+ {
+  "id": "T10044",
+  "name": "Protein Structure and Dynamics",
+  "discipline": "biology",
+  "why": "named in brief: protein structure prediction",
+  "recent_avg": null,
+  "early_avg": null
+ },
+ {
+  "id": "T12026",
+  "name": "Explainable Artificial Intelligence (XAI)",
+  "discipline": "ai",
+  "why": "named in brief: explainable artificial intelligence",
+  "recent_avg": null,
+  "early_avg": null
+ },
+ {
+  "id": "T10878",
+  "name": "CRISPR and Genetic Engineering",
+  "discipline": "biology",
+  "why": "named in brief: CRISPR genome editing",
+  "recent_avg": null,
+  "early_avg": null
+ },
+ {
+  "id": "T11090",
+  "name": "Dark Matter and Cosmic Phenomena",
+  "discipline": "physics",
+  "why": "named in brief: dark matter",
+  "recent_avg": null,
+  "early_avg": null
+ },
+ {
+  "id": "T10029",
+  "name": "Climate variability and models",
+  "discipline": "environment",
+  "why": "named in brief: climate modeling",
+  "recent_avg": null,
+  "early_avg": null
+ },
+ {
+  "id": "T10303",
+  "name": "Photosynthetic Processes and Mechanisms",
+  "discipline": "biology",
+  "why": "named in brief: photosynthesis",
+  "recent_avg": null,
+  "early_avg": null
+ },
+ {
+  "id": "T10083",
+  "name": "Graphene research and applications",
+  "discipline": "materials",
+  "why": "named in brief: graphene",
+  "recent_avg": null,
+  "early_avg": null
+ },
+ {
+  "id": "T10434",
+  "name": "Chromosomal and Genetic Variations",
+  "discipline": "biology",
+  "why": "named in brief: genetic variation",
+  "recent_avg": null,
+  "early_avg": null
+ },
+ {
+  "id": "T10402",
+  "name": "Phase Equilibria and Thermodynamics",
+  "discipline": "chemistry",
+  "why": "named in brief: thermodynamics",
+  "recent_avg": null,
+  "early_avg": null
+ }
+]

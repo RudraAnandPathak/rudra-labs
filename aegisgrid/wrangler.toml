@@ -1,0 +1,14 @@
+# Cloudflare Pages configuration for AegisGrid (Rudra Labs Project 06).
+# Deploy (manual, by the project owner):
+#   npm run build && npx wrangler pages deploy dist --project-name aegisgrid
+name = "aegisgrid"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-01"
+
+# Workers AI powers the research assistant's phrasing. Remove this block to run without AI;
+# the assistant then returns retrieved records only.
+[ai]
+binding = "AI"
+
+[vars]
+AI_MODEL = "@cf/google/gemma-4-26b-a4b-it"

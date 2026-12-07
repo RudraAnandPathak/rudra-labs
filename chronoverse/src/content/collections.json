@@ -1,0 +1,7 @@
+[
+  { "id": "c-empires-india", "title": "Empires of the Indian subcontinent", "description": "From the Mauryas to the Mughals: how large states were built and governed in South Asia.", "items": ["civ:maurya", "civ:gupta", "civ:chola", "civ:delhi-sultanate", "civ:vijayanagara", "civ:mughal", "civ:maratha"] },
+  { "id": "c-freedom", "title": "Road to Indian independence", "description": "Key moments of the freedom movement, 1857–1947.", "items": ["event:revolt-1857", "event:inc-founded", "event:bengal-partition", "event:jallianwala", "event:non-cooperation", "event:salt-march", "event:quit-india", "event:independence-1947"] },
+  { "id": "c-writing-law", "title": "Writing, law and the state", "description": "Inscriptions and legal texts that reveal how early states spoke to their subjects.", "items": ["document:doc-hammurabi", "document:doc-ashoka", "document:doc-allahabad", "document:doc-magna-carta", "document:doc-constitution-india"] },
+  { "id": "c-engineering", "title": "Engineering marvels", "description": "Monuments that pushed the limits of their builders' technology.", "items": ["monument:giza-pyramids", "monument:great-wall", "monument:colosseum", "monument:ellora", "monument:machu-picchu", "monument:angkor-wat"] },
+  { "id": "c-turning-points", "title": "Turning points of world history", "description": "Moments after which the world looked different.", "items": ["event:fall-western-rome", "event:fall-constantinople", "event:columbus-1492", "event:printing-press", "event:industrial-revolution", "event:ww2", "event:www"] }
+]

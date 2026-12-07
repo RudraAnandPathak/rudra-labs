@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-11-25T10:07:41Z",
+ "note": "Written by scripts/data/update.py. A dataset is \"due\" when its last clean run is older than its schedule. Nothing runs by itself: a person or a timer has to start update.py.",
+ "datasets": [
+  {
+   "id": "connector-probe",
+   "label": "Connector reachability probe",
+   "everyDays": 7,
+   "why": "Hosts change what they allow. The probe is one request per connector.",
+   "needsNetwork": false,
+   "touches": [
+    "data-sources/connector_tests.json"
+   ],
+   "last": null,
+   "due": true,
+   "dueReason": "never completed"
+  },
+  {
+   "id": "contributions",
+   "label": "Community contributions ledger",
+   "everyDays": 1,
+   "why": "New packages and reviews should appear on the ledger within a day.",
+   "needsNetwork": false,
+   "touches": [
+    "public/data/contributions.json"
+   ],
+   "last": null,
+   "due": true,
+   "dueReason": "never completed"
+  },
+  {
+   "id": "facilities",
+   "label": "Civic facilities (Wikidata)",
+   "everyDays": 30,
+   "why": "Wikidata is edited continuously; a monthly snapshot keeps the map reasonably current without hammering the Query Service.",
+   "needsNetwork": true,
+   "touches": [
+    "public/data/facilities/"
+   ],
+   "last": null,
+   "due": true,
+   "dueReason": "never completed"
+  },
+  {
+   "id": "city-data",
+   "label": "City figures (GeoNames, Wikidata, Wikipedia list)",
+   "everyDays": 90,
+   "why": "City figures move slowly. Census 2011 tables are fixed and are not re-fetched unless the source changes.",
+   "needsNetwork": true,
+   "touches": [
+    "public/data/"
+   ],
+   "last": null,
+   "due": true,
+   "dueReason": "never completed"
+  }
+ ],
+ "recentRuns": []
+}

@@ -1,0 +1,2062 @@
+[
+ {
+  "id": "harvard",
+  "name": "Harvard University",
+  "website": "https://www.harvard.edu",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.harvard.edu/",
+  "title": "Harvard University",
+  "nameMatch": true
+ },
+ {
+  "id": "nyuad",
+  "name": "New York University Abu Dhabi",
+  "website": "https://nyuad.nyu.edu",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://nyuad.nyu.edu/en/",
+  "title": "NYU Abu Dhabi",
+  "nameMatch": true
+ },
+ {
+  "id": "nus",
+  "name": "National University of Singapore",
+  "website": "https://nus.edu.sg",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://nus.edu.sg/",
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "aub",
+  "name": "American University of Beirut",
+  "website": "https://www.aub.edu.lb",
+  "status": 503,
+  "error": null,
+  "finalUrl": "https://www.aub.edu.lb/",
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "stanford",
+  "name": "Stanford University",
+  "website": "https://stanford.edu",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.stanford.edu/",
+  "title": "Stanford University",
+  "nameMatch": true
+ },
+ {
+  "id": "mit",
+  "name": "Massachusetts Institute of Technology",
+  "website": "https://mit.edu",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://web.mit.edu/",
+  "title": "MIT - Massachusetts Institute of Technology",
+  "nameMatch": true
+ },
+ {
+  "id": "metu",
+  "name": "Middle East Technical University",
+  "website": "https://www.metu.edu.tr",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.metu.edu.tr/",
+  "title": "METU - Middle East Technical University | WE CAN CHANGE THE WORLD",
+  "nameMatch": true
+ },
+ {
+  "id": "aalto",
+  "name": "Aalto University",
+  "website": "https://www.aalto.fi",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.aalto.fi/fi",
+  "title": "Aalto-yliopisto",
+  "nameMatch": true
+ },
+ {
+  "id": "edinburgh",
+  "name": "University of Edinburgh",
+  "website": "https://www.ed.ac.uk",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ed.ac.uk/",
+  "title": "The University of Edinburgh",
+  "nameMatch": true
+ },
+ {
+  "id": "snu",
+  "name": "Seoul National University",
+  "website": "https://www.snu.ac.kr",
+  "status": 503,
+  "error": null,
+  "finalUrl": "https://www.snu.ac.kr/",
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "lund",
+  "name": "Lund University",
+  "website": "https://www.lu.se",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.lu.se/",
+  "title": "Start | Lunds universitet",
+  "nameMatch": true
+ },
+ {
+  "id": "anu",
+  "name": "Australian National University",
+  "website": "https://www.anu.edu.au",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.anu.edu.au/",
+  "title": "The Australian National University",
+  "nameMatch": true
+ },
+ {
+  "id": "auckland",
+  "name": "University of Auckland",
+  "website": "https://www.auckland.ac.nz",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.auckland.ac.nz/en.html",
+  "title": "Waipapa Taumata Rau – University of Auckland",
+  "nameMatch": true
+ },
+ {
+  "id": "melbourne",
+  "name": "University of Melbourne",
+  "website": "https://www.unimelb.edu.au",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.unimelb.edu.au/",
+  "title": "The University of Melbourne - Australia's #1 Ranked University",
+  "nameMatch": true
+ },
+ {
+  "id": "delft",
+  "name": "Delft University of Technology",
+  "website": "https://www.tudelft.nl/en",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.tudelft.nl/en",
+  "title": "Delft University of Technology | TU Delft | Challenge. Change. Impact!",
+  "nameMatch": true
+ },
+ {
+  "id": "nairobi",
+  "name": "University of Nairobi",
+  "website": "https://www.uonbi.ac.ke",
+  "status": 503,
+  "error": null,
+  "finalUrl": "https://www.uonbi.ac.ke/",
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "usp",
+  "name": "University of São Paulo",
+  "website": "https://www5.usp.br/#english",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www5.usp.br/",
+  "title": "USP &#8211; Universidade de São Paulo &#8211; Universidade pública, autarquia ligada à Sec",
+  "nameMatch": true
+ },
+ {
+  "id": "uct",
+  "name": "University of Cape Town",
+  "website": "https://www.uct.ac.za",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.uct.ac.za/",
+  "title": "Home | University of Cape Town",
+  "nameMatch": true
+ },
+ {
+  "id": "tsinghua",
+  "name": "Tsinghua University",
+  "website": "https://www.tsinghua.edu.cn/en",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.tsinghua.edu.cn/en/",
+  "title": "Tsinghua University",
+  "nameMatch": true
+ },
+ {
+  "id": "toronto",
+  "name": "University of Toronto",
+  "website": "https://www.utoronto.ca",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.utoronto.ca/",
+  "title": "",
+  "nameMatch": true
+ },
+ {
+  "id": "tum",
+  "name": "Technical University of Munich",
+  "website": "https://www.tum.de",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.tum.de/",
+  "title": "The Entrepreneurial University - TUM",
+  "nameMatch": false
+ },
+ {
+  "id": "eth",
+  "name": "ETH Zurich",
+  "website": "https://www.ethz.ch",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://ethz.ch/de.html",
+  "title": "ETH Zürich - Homepage | ETH Zürich",
+  "nameMatch": true
+ },
+ {
+  "id": "oxford",
+  "name": "University of Oxford",
+  "website": "https://ox.ac.uk",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ox.ac.uk/",
+  "title": "University of Oxford",
+  "nameMatch": true
+ },
+ {
+  "id": "copenhagen",
+  "name": "University of Copenhagen",
+  "website": "https://www.ku.dk",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ku.dk/",
+  "title": "Københavns Universitet - Københavns Universitet",
+  "nameMatch": false
+ },
+ {
+  "id": "berkeley",
+  "name": "University of California, Berkeley",
+  "website": "https://berkeley.edu",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.berkeley.edu/",
+  "title": "University of California, Berkeley: Home",
+  "nameMatch": true
+ },
+ {
+  "id": "mcgill",
+  "name": "McGill University",
+  "website": "https://www.mcgill.ca",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.mcgill.ca/",
+  "title": "McGill University",
+  "nameMatch": true
+ },
+ {
+  "id": "ubc",
+  "name": "University of British Columbia",
+  "website": "https://www.ubc.ca",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ubc.ca/",
+  "title": "The University of British Columbia",
+  "nameMatch": true
+ },
+ {
+  "id": "imperial",
+  "name": "Imperial College London",
+  "website": "https://www.imperial.ac.uk",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.imperial.ac.uk/",
+  "title": "Imperial College London",
+  "nameMatch": true
+ },
+ {
+  "id": "ntu",
+  "name": "Nanyang Technological University",
+  "website": "https://ntu.edu.sg",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ntu.edu.sg/",
+  "title": "Nanyang Technological University - NTU Singapore",
+  "nameMatch": true
+ },
+ {
+  "id": "pku",
+  "name": "Peking University",
+  "website": "https://pku.edu.cn",
+  "status": 503,
+  "error": null,
+  "finalUrl": "https://pku.edu.cn/",
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "cambridge",
+  "name": "University of Cambridge",
+  "website": "https://www.cam.ac.uk",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.cam.ac.uk/",
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "amsterdam",
+  "name": "University of Amsterdam",
+  "website": "https://www.uva.nl",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.uva.nl/",
+  "title": "Universiteit van Amsterdam",
+  "nameMatch": true
+ },
+ {
+  "id": "princeton-university",
+  "name": "Princeton University",
+  "website": "https://princeton.edu",
+  "status": 403,
+  "error": null,
+  "finalUrl": "https://www.princeton.edu/",
+  "title": "Just a moment...",
+  "nameMatch": true
+ },
+ {
+  "id": "sydney",
+  "name": "University of Sydney",
+  "website": "https://www.sydney.edu.au",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.sydney.edu.au/",
+  "title": "One of Australia’s top universities - The University of Sydney",
+  "nameMatch": true
+ },
+ {
+  "id": "tokyo",
+  "name": "University of Tokyo",
+  "website": "https://www.u-tokyo.ac.jp/en",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.u-tokyo.ac.jp/en/",
+  "title": "The University of Tokyo",
+  "nameMatch": true
+ },
+ {
+  "id": "columbia-university",
+  "name": "Columbia University",
+  "website": "https://columbia.edu",
+  "status": 403,
+  "error": null,
+  "finalUrl": "http://www.columbia.edu/",
+  "title": "Just a moment...",
+  "nameMatch": true
+ },
+ {
+  "id": "iitb",
+  "name": "Indian Institute of Technology Bombay",
+  "website": "https://www.iitb.ac.in",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.iitb.ac.in/",
+  "title": "Home | भारतीय प्रौद्योगिकी संस्थान मुंबई",
+  "nameMatch": true
+ },
+ {
+  "id": "yale-university",
+  "name": "Yale University",
+  "website": "https://yale.edu",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.yale.edu/",
+  "title": "Yale University",
+  "nameMatch": true
+ },
+ {
+  "id": "kaist",
+  "name": "KAIST",
+  "website": "https://kaist.ac.kr",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://kaist.ac.kr/",
+  "title": "KAIST",
+  "nameMatch": true
+ },
+ {
+  "id": "california-institute-of-technology",
+  "name": "California Institute of Technology",
+  "website": "https://caltech.edu",
+  "status": 503,
+  "error": null,
+  "finalUrl": "https://caltech.edu/",
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "hku",
+  "name": "University of Hong Kong",
+  "website": "https://hku.hk",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.hku.hk/",
+  "title": "index",
+  "nameMatch": true
+ },
+ {
+  "id": "cornell-university",
+  "name": "Cornell University",
+  "website": "https://cornell.edu",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.cornell.edu/",
+  "title": "Cornell University",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-pennsylvania",
+  "name": "University of Pennsylvania",
+  "website": "https://upenn.edu",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.upenn.edu/",
+  "title": "University of Pennsylvania",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-michigan",
+  "name": "University of Michigan",
+  "website": "https://umich.edu",
+  "status": 403,
+  "error": null,
+  "finalUrl": "https://umich.edu/",
+  "title": "Just a moment...",
+  "nameMatch": false
+ },
+ {
+  "id": "johns-hopkins-university",
+  "name": "Johns Hopkins University",
+  "website": "https://jhu.edu",
+  "status": 403,
+  "error": null,
+  "finalUrl": "https://www.jhu.edu/",
+  "title": "Just a moment...",
+  "nameMatch": false
+ },
+ {
+  "id": "carnegie-mellon-university",
+  "name": "Carnegie Mellon University",
+  "website": "https://cmu.edu",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.cmu.edu/",
+  "title": "Carnegie Mellon University | CMU",
+  "nameMatch": true
+ },
+ {
+  "id": "new-york-university",
+  "name": "New York University",
+  "website": "https://nyu.edu",
+  "status": 503,
+  "error": null,
+  "finalUrl": "https://nyu.edu/",
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "duke-university",
+  "name": "Duke University",
+  "website": "https://duke.edu",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.duke.edu/",
+  "title": "Duke University - Fueled by creativity, informed by scholarship",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-california-los-angeles",
+  "name": "University of California, Los Angeles",
+  "website": "https://ucla.edu",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ucla.edu/",
+  "title": "A World Leader in Education and Research Excellence | UCLA",
+  "nameMatch": false
+ },
+ {
+  "id": "university-of-chicago",
+  "name": "University of Chicago",
+  "website": "https://urb-bd.org",
+  "status": 503,
+  "error": null,
+  "finalUrl": "https://urb-bd.org/",
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "university-of-warwick",
+  "name": "University of Warwick",
+  "website": "https://warwick.ac.uk",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://warwick.ac.uk/",
+  "title": "University of Warwick - Study at a top 10 UK University",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-glasgow",
+  "name": "University of Glasgow",
+  "website": "https://gla.ac.uk",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.gla.ac.uk/",
+  "title": "The University of Glasgow, Scotland, UK. A world top 100 university",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-manchester",
+  "name": "University of Manchester",
+  "website": "https://manchester.ac.uk",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.manchester.ac.uk/",
+  "title": "The University of Manchester",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-waterloo",
+  "name": "University of Waterloo",
+  "website": "https://uwaterloo.ca",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://uwaterloo.ca/",
+  "title": "",
+  "nameMatch": true
+ },
+ {
+  "id": "london-school-of-economics-and-political",
+  "name": "London School of Economics and Political Science",
+  "website": "https://lse.ac.uk",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.lse.ac.uk/",
+  "title": "The London School of Economics and Political Science - LSE",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-bristol",
+  "name": "University of Bristol",
+  "website": "https://bristol.ac.uk",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.bristol.ac.uk/",
+  "title": "Homepage | University of Bristol",
+  "nameMatch": true
+ },
+ {
+  "id": "mcmaster-university",
+  "name": "McMaster University",
+  "website": "https://www.mcmaster.ca",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.mcmaster.ca/",
+  "title": "McMaster: Benefits of Studying at an Ontario University",
+  "nameMatch": true
+ },
+ {
+  "id": "king-s-college-london",
+  "name": "King's College London",
+  "website": "https://kcl.ac.uk",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.kcl.ac.uk/",
+  "title": "King's College London",
+  "nameMatch": true
+ },
+ {
+  "id": "simon-fraser-university",
+  "name": "Simon Fraser University",
+  "website": "https://www.sfu.ca",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.sfu.ca/",
+  "title": "Simon Fraser University",
+  "nameMatch": true
+ },
+ {
+  "id": "durham-university",
+  "name": "Durham University",
+  "website": "https://durham.ac.uk",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.durham.ac.uk/",
+  "title": "Durham University",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-alberta",
+  "name": "University of Alberta",
+  "website": "https://www.ualberta.ca",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ualberta.ca/en/index.html",
+  "title": "University of Alberta",
+  "nameMatch": true
+ },
+ {
+  "id": "queen-s-university",
+  "name": "Queen's University",
+  "website": "https://queensu.ca",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.queensu.ca/",
+  "title": "Queen’s University Canada",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-new-south-wales",
+  "name": "University of New South Wales",
+  "website": "https://www.unsw.edu.au",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.unsw.edu.au/",
+  "title": "UNSW Sydney | Australia&#39;s #1 university",
+  "nameMatch": true
+ },
+ {
+  "id": "macquarie-university",
+  "name": "Macquarie University",
+  "website": "https://www.mq.edu.au",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.mq.edu.au/",
+  "title": "Macquarie University | Top 1.5% in the world | Multiply your potential",
+  "nameMatch": true
+ },
+ {
+  "id": "heidelberg-university",
+  "name": "Heidelberg University",
+  "website": "https://www.uni-heidelberg.de",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.uni-heidelberg.de/en",
+  "title": "Heidelberg University - Zukunft seit 1386",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-western-australia",
+  "name": "University of Western Australia",
+  "website": "https://www.uwa.edu.au",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.uwa.edu.au/home",
+  "title": "The University of Western Australia | UWA",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-queensland",
+  "name": "University of Queensland",
+  "website": "https://www.uq.edu.au",
+  "status": 503,
+  "error": null,
+  "finalUrl": "https://www.uq.edu.au/",
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "university-of-freiburg",
+  "name": "University of Freiburg",
+  "website": "https://uni-freiburg.de",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://uni-freiburg.de/",
+  "title": "Universität Freiburg",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-zurich",
+  "name": "University of Zurich",
+  "website": "https://www.uzh.ch",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.uzh.ch/de.html",
+  "title": "Universität Zürich | Universität Zürich | UZH",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-geneva",
+  "name": "University of Geneva",
+  "website": "https://www.unige.ch",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.unige.ch/",
+  "title": "Vérification de sécurité / Security Check",
+  "nameMatch": true
+ },
+ {
+  "id": "monash-university",
+  "name": "Monash University",
+  "website": "https://www.monashuniversity.cn",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.monashuniversity.cn/",
+  "title": "蒙纳士大学 - Monash China",
+  "nameMatch": true
+ },
+ {
+  "id": "rwth-aachen-university",
+  "name": "RWTH Aachen University",
+  "website": "https://www.rwth-aachen.de",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.rwth-aachen.de/go/id/a/?lidx=1",
+  "title": "RWTH Aachen University | Rheinisch-Westfälische Technische Hochschule | EN",
+  "nameMatch": true
+ },
+ {
+  "id": "tokyo-institute-of-technology",
+  "name": "Tokyo Institute of Technology",
+  "website": "https://www.titech.ac.jp",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.titech.ac.jp/",
+  "title": "Science Tokyo 旧・東京工業大学",
+  "nameMatch": true
+ },
+ {
+  "id": "tohoku-university",
+  "name": "Tohoku University",
+  "website": "https://www.tohoku.ac.jp",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.tohoku.ac.jp/en/",
+  "title": "Tohoku University",
+  "nameMatch": true
+ },
+ {
+  "id": "yonsei-university",
+  "name": "Yonsei University",
+  "website": "https://www.yonsei.ac.kr",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.yonsei.ac.kr/",
+  "title": "site move",
+  "nameMatch": true
+ },
+ {
+  "id": "kyoto-university",
+  "name": "Kyoto University",
+  "website": "https://kyoto-u.ac.jp/en",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.kyoto-u.ac.jp/en",
+  "title": "KYOTO UNIVERSITY",
+  "nameMatch": true
+ },
+ {
+  "id": "nagoya-university",
+  "name": "Nagoya University",
+  "website": "https://www.nagoya-u.ac.jp",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.nagoya-u.ac.jp/",
+  "title": "名古屋大学",
+  "nameMatch": true
+ },
+ {
+  "id": "sorbonne-university",
+  "name": "Sorbonne University",
+  "website": "https://www.sorbonne-universite.fr",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.sorbonne-universite.fr/",
+  "title": "Sorbonne Université| Sorbonne université",
+  "nameMatch": true
+ },
+ {
+  "id": "sungkyunkwan-university",
+  "name": "Sungkyunkwan University",
+  "website": "https://www.skku.edu",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.skku.edu/skku/index.do",
+  "title": "성균관대학교",
+  "nameMatch": true
+ },
+ {
+  "id": "korea-university",
+  "name": "Korea University",
+  "website": "https://www.korea.edu",
+  "status": 503,
+  "error": null,
+  "finalUrl": "https://www.korea.edu/",
+  "title": "",
+  "nameMatch": true
+ },
+ {
+  "id": "aix-marseille-university",
+  "name": "Aix-Marseille University",
+  "website": "https://www.univ-amu.fr/en",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.univ-amu.fr/en",
+  "title": "Accueil | Aix Marseille Université - amU",
+  "nameMatch": true
+ },
+ {
+  "id": "uppsala-university",
+  "name": "Uppsala University",
+  "website": "https://www.uu.se",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.uu.se/",
+  "title": "Uppsala universitet",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-strasbourg",
+  "name": "University of Strasbourg",
+  "website": "https://www.unistra.fr",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.unistra.fr/fr",
+  "title": "Accueil | Université de Strasbourg",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-turku",
+  "name": "University of Turku",
+  "website": "https://www.utu.fi/en",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.utu.fi/en",
+  "title": "University of Turku",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-helsinki",
+  "name": "University of Helsinki",
+  "website": "https://www.helsinki.fi/sv",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.helsinki.fi/sv",
+  "title": "Helsingfors universitet",
+  "nameMatch": true
+ },
+ {
+  "id": "pohang-university-of-science-and-technol",
+  "name": "Pohang University of Science and Technology",
+  "website": "https://postech.ac.kr",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://postech.ac.kr/kor/index.do",
+  "title": "가치창출대학 POSTECH",
+  "nameMatch": false
+ },
+ {
+  "id": "university-of-galway",
+  "name": "University of Galway",
+  "website": "https://www.universityofgalway.ie",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.universityofgalway.ie/",
+  "title": "University of Galway - University of Galway",
+  "nameMatch": true
+ },
+ {
+  "id": "stockholm-university",
+  "name": "Stockholm University",
+  "website": "https://su.se",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.su.se/",
+  "title": "Stockholms universitet",
+  "nameMatch": true
+ },
+ {
+  "id": "university-college-dublin",
+  "name": "University College Dublin",
+  "website": "https://www.ucd.ie",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ucd.ie/",
+  "title": "University College Dublin",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-otago",
+  "name": "University of Otago",
+  "website": "https://www.otago.ac.nz",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.otago.ac.nz/",
+  "title": "University of Otago",
+  "nameMatch": true
+ },
+ {
+  "id": "chalmers-university-of-technology",
+  "name": "Chalmers University of Technology",
+  "website": "https://chalmers.se",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.chalmers.se/",
+  "title": "Chalmers tekniska högskola",
+  "nameMatch": true
+ },
+ {
+  "id": "victoria-university-of-wellington",
+  "name": "Victoria University of Wellington",
+  "website": "https://www.wgtn.ac.nz",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.wgtn.ac.nz/",
+  "title": "Home | Te Herenga Waka—Victoria University of Wellington",
+  "nameMatch": true
+ },
+ {
+  "id": "tampere-university",
+  "name": "Tampere University",
+  "website": "https://www.tuni.fi/en",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.tuni.fi/en",
+  "title": "Human Potential Unlimited | Tampere University and TAMK",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-canterbury",
+  "name": "University of Canterbury",
+  "website": "https://www.canterbury.ac.nz",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.canterbury.ac.nz/",
+  "title": "Top 2 in NZ for employment outcomes | University of Canterbury",
+  "nameMatch": true
+ },
+ {
+  "id": "university-college-cork",
+  "name": "University College Cork",
+  "website": "https://www.ucc.ie",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ucc.ie/en/",
+  "title": "World-class Undergraduate and Postgraduate Education in Ireland - University College Cork",
+  "nameMatch": true
+ },
+ {
+  "id": "shanghai-jiao-tong-university",
+  "name": "Shanghai Jiao Tong University",
+  "website": "https://www.sjtu.edu.cn",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.sjtu.edu.cn/",
+  "title": "上海交通大学中文主页门户网站",
+  "nameMatch": false
+ },
+ {
+  "id": "university-of-science-and-technology-of-",
+  "name": "University of Science and Technology of China",
+  "website": "https://ustc.edu.cn",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://ustc.edu.cn/",
+  "title": "中国科学技术大学",
+  "nameMatch": false
+ },
+ {
+  "id": "fudan-university",
+  "name": "Fudan University",
+  "website": "https://www.fudan.edu.cn",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.fudan.edu.cn/",
+  "title": "复旦大学 Fudan University",
+  "nameMatch": true
+ },
+ {
+  "id": "zhejiang-university",
+  "name": "Zhejiang University",
+  "website": "https://www.zju.edu.cn",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.zju.edu.cn/",
+  "title": "浙江大学",
+  "nameMatch": true
+ },
+ {
+  "id": "indian-institute-of-technology-madras",
+  "name": "Indian Institute of Technology Madras",
+  "website": "https://www.iitm.ac.in",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.iitm.ac.in/",
+  "title": "Indian Institute of Technology Madras",
+  "nameMatch": true
+ },
+ {
+  "id": "nanjing-university",
+  "name": "Nanjing University",
+  "website": "https://www.nju.edu.cn/main.htm",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.nju.edu.cn/",
+  "title": "南京大学",
+  "nameMatch": false
+ },
+ {
+  "id": "aarhus-university",
+  "name": "Aarhus University",
+  "website": "https://www.au.dk",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.au.dk/",
+  "title": "Aarhus Universitet",
+  "nameMatch": true
+ },
+ {
+  "id": "technical-university-of-denmark",
+  "name": "Technical University of Denmark",
+  "website": "https://www.dtu.dk",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.dtu.dk/",
+  "title": "Danmarks Tekniske Universitet - DTU",
+  "nameMatch": false
+ },
+ {
+  "id": "indian-institute-of-technology-delhi",
+  "name": "Indian Institute of Technology Delhi",
+  "website": "https://www.iitd.ac.in",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://home.iitd.ac.in/",
+  "title": "Home Page : IIT Delhi",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-oslo",
+  "name": "University of Oslo",
+  "website": "https://www.uio.no",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.uio.no/",
+  "title": "Forsiden - Universitetet i Oslo",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-delhi",
+  "name": "University of Delhi",
+  "website": "https://www.du.ac.in",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.du.ac.in/",
+  "title": "Home - Delhi University",
+  "nameMatch": true
+ },
+ {
+  "id": "jawaharlal-nehru-university",
+  "name": "Jawaharlal Nehru University",
+  "website": "https://www.jnu.ac.in",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.jnu.ac.in/",
+  "title": "Home | Official Website of Jawaharlal Nehru University, New Delhi, India",
+  "nameMatch": true
+ },
+ {
+  "id": "indian-institute-of-technology-kanpur",
+  "name": "Indian Institute of Technology Kanpur",
+  "website": "https://www.iitk.ac.in",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.iitk.ac.in/",
+  "title": "Indian Institute of Technology Kanpur | IIT Kanpur",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-bergen",
+  "name": "University of Bergen",
+  "website": "https://uib.no",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.uib.no/",
+  "title": "Universitetet i Bergen | UiB",
+  "nameMatch": true
+ },
+ {
+  "id": "singapore-management-university",
+  "name": "Singapore Management University",
+  "website": "https://www.smu.edu.sg",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.smu.edu.sg/",
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "norwegian-university-of-science-and-tech",
+  "name": "Norwegian University of Science and Technology",
+  "website": "https://ntnu.no",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ntnu.no/",
+  "title": "NTNU: Norges teknisk-naturvitenskapelige universitet - NTNU",
+  "nameMatch": false
+ },
+ {
+  "id": "university-of-vienna",
+  "name": "University of Vienna",
+  "website": "https://www.univie.ac.at",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.univie.ac.at/",
+  "title": "Universität Wien – Studieren, Forschen, Leben in Wien",
+  "nameMatch": false
+ },
+ {
+  "id": "ghent-university",
+  "name": "Ghent University",
+  "website": "https://www.ugent.be",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ugent.be/",
+  "title": "Universiteit Gent",
+  "nameMatch": false
+ },
+ {
+  "id": "university-of-barcelona",
+  "name": "University of Barcelona",
+  "website": "https://web.ub.edu/web/ub",
+  "status": 403,
+  "error": null,
+  "finalUrl": "https://web.ub.edu/web/ub",
+  "title": "Just a moment...",
+  "nameMatch": false
+ },
+ {
+  "id": "tu-wien",
+  "name": "TU Wien",
+  "website": "https://www.tuwien.at",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.tuwien.at/",
+  "title": "Technische Universität Wien | TU Wien",
+  "nameMatch": true
+ },
+ {
+  "id": "sapienza-university-of-rome",
+  "name": "Sapienza University of Rome",
+  "website": "https://www.uniroma1.it/it",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.uniroma1.it/it/",
+  "title": "Home | Sapienza Università di Roma",
+  "nameMatch": true
+ },
+ {
+  "id": "autonomous-university-of-madrid",
+  "name": "Autonomous University of Madrid",
+  "website": "https://www.uam.es",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.uam.es/uam/inicio",
+  "title": "Universidad Autónoma de Madrid | UAM",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-bologna",
+  "name": "University of Bologna",
+  "website": "https://www.unibo.it",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.unibo.it/it",
+  "title": "Università di Bologna",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-lisbon",
+  "name": "University of Lisbon",
+  "website": "https://www.ulisboa.pt",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ulisboa.pt/",
+  "title": "Universidade de Lisboa",
+  "nameMatch": false
+ },
+ {
+  "id": "jagiellonian-university",
+  "name": "Jagiellonian University",
+  "website": "https://www.uj.edu.pl",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.uj.edu.pl/",
+  "title": "Strona główna - Uniwersytet Jagielloński",
+  "nameMatch": false
+ },
+ {
+  "id": "university-of-warsaw",
+  "name": "University of Warsaw",
+  "website": "https://www.uw.edu.pl",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.uw.edu.pl/",
+  "title": "| Uniwersytet Warszawski",
+  "nameMatch": false
+ },
+ {
+  "id": "charles-university",
+  "name": "Charles University",
+  "website": "https://cuni.cz",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://cuni.cz/",
+  "title": "Univerzita Karlova",
+  "nameMatch": true
+ },
+ {
+  "id": "eotvos-lorand-university",
+  "name": "Eötvös Loránd University",
+  "website": "https://www.elte.hu",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.elte.hu/",
+  "title": "Eötvös Loránd Tudományegyetem",
+  "nameMatch": true
+ },
+ {
+  "id": "koc-university",
+  "name": "Koç University",
+  "website": "https://www.ku.edu.tr/en",
+  "status": 403,
+  "error": null,
+  "finalUrl": "https://www.ku.edu.tr/en",
+  "title": "ERROR: The request could not be satisfied",
+  "nameMatch": false
+ },
+ {
+  "id": "bogazici-university",
+  "name": "Boğaziçi University",
+  "website": "https://bogazici.edu.tr",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://bogazici.edu.tr/",
+  "title": "T.C. Boğaziçi Üniversitesi",
+  "nameMatch": true
+ },
+ {
+  "id": "national-and-kapodistrian-university-of-",
+  "name": "National and Kapodistrian University of Athens",
+  "website": "https://www.uoa.gr",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.uoa.gr/",
+  "title": "ΕΛΛΗΝΙΚΑ | Εθνικόν και Καποδιστριακόν Πανεπιστήμιον Αθηνών",
+  "nameMatch": false
+ },
+ {
+  "id": "indian-institute-of-technology-kharagpur",
+  "name": "Indian Institute of Technology Kharagpur",
+  "website": "https://www.iitkgp.ac.in",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.iitkgp.ac.in/",
+  "title": "Indian Institute of Technology Kharagpur | IIT KGP",
+  "nameMatch": true
+ },
+ {
+  "id": "hebrew-university-of-jerusalem",
+  "name": "Hebrew University of Jerusalem",
+  "website": "https://international.huji.ac.il/chinese",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://international.huji.ac.il/chinese",
+  "title": "耶路撒冷希伯来大学 | HUJI International",
+  "nameMatch": true
+ },
+ {
+  "id": "king-abdullah-university-of-science-and-",
+  "name": "King Abdullah University of Science and Technology",
+  "website": "https://www.kaust.edu.sa",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.kaust.edu.sa/en/",
+  "title": "KAUST | A top research university in the Middle East",
+  "nameMatch": true
+ },
+ {
+  "id": "king-saud-university",
+  "name": "King Saud University",
+  "website": "https://ksu.edu.sa",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://ksu.edu.sa/",
+  "title": "جامعة الملك سعود | King Saud University",
+  "nameMatch": true
+ },
+ {
+  "id": "technion-israel-institute-of-technology",
+  "name": "Technion – Israel Institute of Technology",
+  "website": "https://technion.ac.il",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.technion.ac.il/",
+  "title": "הטכניון - מכון טכנולוגי לישראל",
+  "nameMatch": true
+ },
+ {
+  "id": "united-arab-emirates-university",
+  "name": "United Arab Emirates University",
+  "website": "https://www.uaeu.ac.ae",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.uaeu.ac.ae/ar/",
+  "title": "جامعة الإمارات العربية المتحدة | الجامعة الوطنية الرائدة في دولة الإمارات",
+  "nameMatch": true
+ },
+ {
+  "id": "stellenbosch-university",
+  "name": "Stellenbosch University",
+  "website": "https://www.su.ac.za",
+  "status": 403,
+  "error": null,
+  "finalUrl": "https://www.su.ac.za/",
+  "title": "Just a moment...",
+  "nameMatch": false
+ },
+ {
+  "id": "qatar-university",
+  "name": "Qatar University",
+  "website": "http://www.qu.edu.qa",
+  "status": 503,
+  "error": null,
+  "finalUrl": "https://www.qu.edu.qa/",
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "tel-aviv-university",
+  "name": "Tel Aviv University",
+  "website": "https://www.tau.ac.il",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.tau.ac.il/",
+  "title": "האוניברסיטה הגדולה והמגוונת בישראל | אוניברסיטת תל אביב",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-the-witwatersrand",
+  "name": "University of the Witwatersrand",
+  "website": "https://www.wits.ac.za",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.wits.ac.za/",
+  "title": "Home - Wits University",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-ibadan",
+  "name": "University of Ibadan",
+  "website": "https://www.ui.edu.ng",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://ui.edu.ng/",
+  "title": "Home | UNIVERSITY OF IBADAN",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-ghana",
+  "name": "University of Ghana",
+  "website": "https://www.ug.edu.gh",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ug.edu.gh/",
+  "title": "Home | University of Ghana",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-campinas",
+  "name": "University of Campinas",
+  "website": "https://www.unicamp.br",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.unicamp.br/",
+  "title": "Portal Unicamp",
+  "nameMatch": false
+ },
+ {
+  "id": "addis-ababa-university",
+  "name": "Addis Ababa University",
+  "website": "http://aau.edu.et",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://aau.edu.et/",
+  "title": "AAU | Addis Ababa University",
+  "nameMatch": true
+ },
+ {
+  "id": "federal-university-of-rio-de-janeiro",
+  "name": "Federal University of Rio de Janeiro",
+  "website": "https://ufrj.br/en",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://ufrj.br/en/",
+  "title": "Universidade Federal do Rio de Janeiro &#8211; Universidade Federal do Rio de Janeiro",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-buenos-aires",
+  "name": "University of Buenos Aires",
+  "website": "https://uba.ar",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://uba.ar/",
+  "title": "Universidad de Buenos Aires",
+  "nameMatch": true
+ },
+ {
+  "id": "pontifical-catholic-university-of-chile",
+  "name": "Pontifical Catholic University of Chile",
+  "website": "https://www.uc.cl",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.uc.cl/",
+  "title": "Pontificia Universidad Católica de Chile",
+  "nameMatch": true
+ },
+ {
+  "id": "khalifa-university",
+  "name": "Khalifa University",
+  "website": "https://ku.ac.ae",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ku.ac.ae/",
+  "title": "Top Ranked, Research-Intensive University in UAE - Khalifa University",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-the-andes",
+  "name": "University of the Andes",
+  "website": "https://uniandes.edu.co",
+  "status": 503,
+  "error": null,
+  "finalUrl": "https://uniandes.edu.co/",
+  "title": "",
+  "nameMatch": true
+ },
+ {
+  "id": "national-autonomous-university-of-mexico",
+  "name": "National Autonomous University of Mexico",
+  "website": "http://www.unam.mx",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.unam.mx/",
+  "title": "UNAM | Portal UNAM",
+  "nameMatch": true
+ },
+ {
+  "id": "monterrey-institute-of-technology-and-hi",
+  "name": "Monterrey Institute of Technology and Higher Education",
+  "website": "https://tec.mx/es",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://tec.mx/es",
+  "title": "Inicio | Tecnológico de Monterrey",
+  "nameMatch": true
+ },
+ {
+  "id": "national-university-of-san-marcos",
+  "name": "National University of San Marcos",
+  "website": "https://www.unmsm.edu.pe",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.unmsm.edu.pe/",
+  "title": "Universidad Nacional Mayor de San Marcos",
+  "nameMatch": true
+ },
+ {
+  "id": "taras-shevchenko-national-university-of-",
+  "name": "Taras Shevchenko National University of Kyiv",
+  "website": "https://knu.ua",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://knu.ua/",
+  "title": "КНУ імені Тараса Шевченка",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-lagos",
+  "name": "University of Lagos",
+  "website": "http://www.unilag.edu.ng",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://unilag.edu.ng/",
+  "title": "home - University Of Lagos",
+  "nameMatch": true
+ },
+ {
+  "id": "chulalongkorn-university",
+  "name": "Chulalongkorn University",
+  "website": "https://www.chula.ac.th",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.chula.ac.th/",
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "saint-petersburg-state-university",
+  "name": "Saint Petersburg State University",
+  "website": "https://www.spbu.ru",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://spbu.ru/",
+  "title": "Главная | Санкт-Петербургский государственный университет",
+  "nameMatch": false
+ },
+ {
+  "id": "cairo-university",
+  "name": "Cairo University",
+  "website": "http://www.cu.edu.eg",
+  "status": 503,
+  "error": null,
+  "finalUrl": "http://www.cu.edu.eg/",
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "university-of-bucharest",
+  "name": "University of Bucharest",
+  "website": "https://unibuc.ro",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://unibuc.ro/",
+  "title": "UniBuc - Universitatea din București",
+  "nameMatch": false
+ },
+ {
+  "id": "university-of-indonesia",
+  "name": "University of Indonesia",
+  "website": "https://www.ui.ac.id",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ui.ac.id/",
+  "title": "Universitas Indonesia &#8211; Situs Website Resmi Universitas Indonesia &#8211; Penerimaan",
+  "nameMatch": true
+ },
+ {
+  "id": "mahidol-university",
+  "name": "Mahidol University",
+  "website": "https://mahidol.ac.th/th",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://mahidol.ac.th/th/",
+  "title": "Mahidol University",
+  "nameMatch": true
+ },
+ {
+  "id": "ateneo-de-manila-university",
+  "name": "Ateneo de Manila University",
+  "website": "https://www.ateneo.edu",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ateneo.edu/",
+  "title": "Ateneo de Manila University | Pamantasang Ateneo de Manila",
+  "nameMatch": true
+ },
+ {
+  "id": "bandung-institute-of-technology",
+  "name": "Bandung Institute of Technology",
+  "website": "https://www.itb.ac.id",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://itb.ac.id/",
+  "title": "Institut Teknologi Bandung",
+  "nameMatch": true
+ },
+ {
+  "id": "gadjah-mada-university",
+  "name": "Gadjah Mada University",
+  "website": "https://www.ugm.ac.id",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://ugm.ac.id/id/",
+  "title": "Berita - Universitas Gadjah Mada",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-the-philippines",
+  "name": "University of the Philippines",
+  "website": "https://up.edu.ph",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://up.edu.ph/",
+  "title": "University of the Philippines - University of the Philippines",
+  "nameMatch": true
+ },
+ {
+  "id": "lahore-university-of-management-sciences",
+  "name": "Lahore University of Management Sciences",
+  "website": "https://lums.edu.pk/index.php",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://lums.edu.pk/",
+  "title": "Welcome to LUMS | LUMS",
+  "nameMatch": false
+ },
+ {
+  "id": "national-university-of-sciences-and-tech",
+  "name": "National University of Sciences and Technology",
+  "website": "http://www.nust.edu.pk",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://nust.edu.pk/",
+  "title": "Welcome to National University of Sciences &amp; Technology | NUST",
+  "nameMatch": false
+ },
+ {
+  "id": "university-of-dhaka",
+  "name": "University of Dhaka",
+  "website": "https://www.du.ac.bd",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.du.ac.bd/",
+  "title": "Home :: Dhaka University",
+  "nameMatch": true
+ },
+ {
+  "id": "quaid-i-azam-university",
+  "name": "Quaid-i-Azam University",
+  "website": "http://www.qau.edu.pk",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://qau.edu.pk/",
+  "title": "QAU &#8211; Islamabad, Pakistan",
+  "nameMatch": false
+ },
+ {
+  "id": "mohammed-v-university",
+  "name": "Mohammed V University",
+  "website": "http://www.um5.ac.ma",
+  "status": 0,
+  "error": "AbortError",
+  "finalUrl": null,
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "bangladesh-university-of-engineering-and",
+  "name": "Bangladesh University of Engineering and Technology",
+  "website": "https://www.buet.ac.bd",
+  "status": 503,
+  "error": null,
+  "finalUrl": "https://www.buet.ac.bd/",
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "nazarbayev-university",
+  "name": "Nazarbayev University",
+  "website": "https://nu.edu.kz",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://nu.edu.kz/",
+  "title": "Nazarbayev University - Leading University in Central Asia &amp; Kazakhstan",
+  "nameMatch": true
+ },
+ {
+  "id": "national-tsing-hua-university",
+  "name": "National Tsing Hua University",
+  "website": "https://www.nthu.edu.tw",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.nthu.edu.tw/",
+  "title": "國立清華大學",
+  "nameMatch": true
+ },
+ {
+  "id": "national-taiwan-university",
+  "name": "National Taiwan University",
+  "website": "https://www.ntu.edu.tw/english/index.html",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ntu.edu.tw/english/index.html",
+  "title": "National Taiwan University",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-colombo",
+  "name": "University of Colombo",
+  "website": "http://www.cmb.ac.lk",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://cmb.ac.lk/",
+  "title": "University of Colombo, Sri Lanka | Buddhi Sarvathra Bhrajate",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-latvia",
+  "name": "University of Latvia",
+  "website": "https://www.lu.lv",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.lu.lv/",
+  "title": "Latvijas Universitāte",
+  "nameMatch": false
+ },
+ {
+  "id": "national-university-of-colombia",
+  "name": "National University of Colombia",
+  "website": "https://unal.edu.co/en.html",
+  "status": 0,
+  "error": "AbortError",
+  "finalUrl": null,
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "vilnius-university",
+  "name": "Vilnius University",
+  "website": "https://www.vu.lt",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.vu.lt/en",
+  "title": "Vilnius University",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-luxembourg",
+  "name": "University of Luxembourg",
+  "website": "https://www.uni.lu",
+  "status": 202,
+  "error": null,
+  "finalUrl": "https://www.uni.lu/",
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "university-of-ljubljana",
+  "name": "University of Ljubljana",
+  "website": "https://www.uni-lj.si",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.uni-lj.si/",
+  "title": "Univerza v Ljubljani",
+  "nameMatch": true
+ },
+ {
+  "id": "comenius-university",
+  "name": "Comenius University",
+  "website": "https://uniba.sk",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://uniba.sk/",
+  "title": "Univerzita Komenského",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-iceland",
+  "name": "University of Iceland",
+  "website": "https://www.hi.is",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://hi.is/",
+  "title": "Forsíða | Háskóli Íslands",
+  "nameMatch": false
+ },
+ {
+  "id": "university-of-belgrade",
+  "name": "University of Belgrade",
+  "website": "https://www.bg.ac.rs",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.bg.ac.rs/",
+  "title": "&#1059;&#1085;&#1080;&#1074;&#1077;&#1088;&#1079;&#1080;&#1090;&#1077;&#1090; &#1091; &#10",
+  "nameMatch": false
+ },
+ {
+  "id": "university-of-zagreb",
+  "name": "University of Zagreb",
+  "website": "https://www.unizg.hr/homepage",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.unizg.hr/homepage/",
+  "title": "Homepage",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-cyprus",
+  "name": "University of Cyprus",
+  "website": "http://www.ucy.ac.cy/el",
+  "status": 403,
+  "error": null,
+  "finalUrl": "http://www.ucy.ac.cy/el",
+  "title": "Just a moment...",
+  "nameMatch": false
+ },
+ {
+  "id": "tribhuvan-university",
+  "name": "Tribhuvan University",
+  "website": "http://www.tribhuvan-university.edu.np",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://tu.edu.np/",
+  "title": "Tribhuvan University",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-malta",
+  "name": "University of Malta",
+  "website": "https://www.um.edu.mt",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.um.edu.mt/",
+  "title": "L-Università ta' Malta",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-jordan",
+  "name": "University of Jordan",
+  "website": "https://www.ju.edu.jo",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ju.edu.jo/Home.aspx",
+  "title": "The University of Jordan ::",
+  "nameMatch": true
+ },
+ {
+  "id": "makerere-university",
+  "name": "Makerere University",
+  "website": "https://www.mak.ac.ug",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.mak.ac.ug/",
+  "title": "Welcome | Makerere University",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-dar-es-salaam",
+  "name": "University of Dar es Salaam",
+  "website": "https://www.udsm.ac.tz",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.udsm.ac.tz/",
+  "title": "Home | University of Dar es Salaam",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-costa-rica",
+  "name": "University of Costa Rica",
+  "website": "https://www.ucr.ac.cr",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ucr.ac.cr/",
+  "title": "Universidad de Costa Rica",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-rwanda",
+  "name": "University of Rwanda",
+  "website": "https://ur.ac.rw",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://ur.ac.rw/",
+  "title": "University of Rwanda",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-botswana",
+  "name": "University of Botswana",
+  "website": "https://www.ub.bw",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ub.bw/",
+  "title": "University of Botswana",
+  "nameMatch": true
+ },
+ {
+  "id": "yerevan-state-university",
+  "name": "Yerevan State University",
+  "website": "https://ysu.am",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.ysu.am/",
+  "title": "Գլխավոր | ԵՊՀ",
+  "nameMatch": false
+ },
+ {
+  "id": "baku-state-university",
+  "name": "Baku State University",
+  "website": "http://bsu.edu.az",
+  "status": 200,
+  "error": null,
+  "finalUrl": "http://bsu.edu.az/",
+  "title": "Bakı Dövlət Universiteti",
+  "nameMatch": true
+ },
+ {
+  "id": "tbilisi-state-university",
+  "name": "Tbilisi State University",
+  "website": "https://www.tsu.ge/en",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.tsu.ge/en",
+  "title": "TSU.ge",
+  "nameMatch": true
+ },
+ {
+  "id": "royal-university-of-phnom-penh",
+  "name": "Royal University of Phnom Penh",
+  "website": "https://www.rupp.edu.kh",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.rupp.edu.kh/",
+  "title": "Royal University of Phnom Penh (RUPP)",
+  "nameMatch": true
+ },
+ {
+  "id": "kuwait-university",
+  "name": "Kuwait University",
+  "website": "http://www.ku.edu.kw",
+  "status": 503,
+  "error": null,
+  "finalUrl": "https://www.ku.edu.kw/",
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "national-university-of-mongolia",
+  "name": "National University of Mongolia",
+  "website": "https://www.num.edu.mn",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.num.edu.mn/",
+  "title": "Монгол Улсын Их Сургууль &#8211; Албан ёсны веб сайт",
+  "nameMatch": false
+ },
+ {
+  "id": "sultan-qaboos-university",
+  "name": "Sultan Qaboos University",
+  "website": "https://www.squ.edu.om/squ-ar",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.squ.edu.om/squ-ar",
+  "title": "جامعة السلطان قابوس",
+  "nameMatch": true
+ },
+ {
+  "id": "american-university-in-cairo",
+  "name": "American University in Cairo",
+  "website": "https://www.aucegypt.edu/ar",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.aucegypt.edu/ar",
+  "title": "&#1575;&#1604;&#1580;&#1575;&#1605;&#1593;&#1577; &#1575;&#1604;&#1571;&#1605;&#1585;&#161",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-bahrain",
+  "name": "University of Bahrain",
+  "website": "https://www.uob.edu.bh/?lang=en",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.uob.edu.bh/",
+  "title": "Home - University of Bahrain",
+  "nameMatch": true
+ },
+ {
+  "id": "ecole-polytechnique-federale-de-lausanne",
+  "name": "École Polytechnique Fédérale de Lausanne",
+  "website": "https://www.epfl.ch",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.epfl.ch/en/",
+  "title": "EPFL",
+  "nameMatch": false
+ },
+ {
+  "id": "trinity-college-dublin",
+  "name": "Trinity College Dublin",
+  "website": "https://www.tcd.ie/gaeloifig/gaeilge/index.ga.php",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.tcd.ie/gaeloifig/gaeilge/index.ga.php",
+  "title": "An Ghaeilge sa Choláiste - Trinity College Dublin",
+  "nameMatch": true
+ },
+ {
+  "id": "ecole-polytechnique",
+  "name": "École Polytechnique",
+  "website": "https://www.polytechnique.edu",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.polytechnique.edu/",
+  "title": "École polytechnique, école d&#039;ingénieur",
+  "nameMatch": true
+ },
+ {
+  "id": "university-of-osaka",
+  "name": "University of Osaka",
+  "website": "https://www.osaka-u.ac.jp/ja",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.osaka-u.ac.jp/ja",
+  "title": "トップページ － 大阪大学",
+  "nameMatch": true
+ },
+ {
+  "id": "kth-royal-institute-of-technology",
+  "name": "KTH Royal Institute of Technology",
+  "website": "https://www.kth.se/en",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.kth.se/en",
+  "title": "KTH - Sweden’s largest technical university | KTH",
+  "nameMatch": true
+ },
+ {
+  "id": "indian-institute-of-science",
+  "name": "Indian Institute of Science",
+  "website": "https://www.iisc.ac.in",
+  "status": 200,
+  "error": null,
+  "finalUrl": "https://www.iisc.ac.in/",
+  "title": "Indian Institute of Science",
+  "nameMatch": true
+ },
+ {
+  "id": "sharif-university-of-technology",
+  "name": "Sharif University of Technology",
+  "website": "https://sharif.ir",
+  "status": 0,
+  "error": "AbortError",
+  "finalUrl": null,
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "university-of-tehran",
+  "name": "University of Tehran",
+  "website": "https://ut.ac.ir",
+  "status": 0,
+  "error": "AbortError",
+  "finalUrl": null,
+  "title": "",
+  "nameMatch": false
+ },
+ {
+  "id": "university-of-havana",
+  "name": "University of Havana",
+  "website": "https://www.uh.cu",
+  "status": 0,
+  "error": "AbortError",
+  "finalUrl": null,
+  "title": "",
+  "nameMatch": false
+ }
+]

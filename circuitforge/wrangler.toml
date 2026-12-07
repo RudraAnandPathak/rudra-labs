@@ -1,0 +1,12 @@
+name = "circuitforge"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-11-01"
+
+# Create once:  npx wrangler d1 create circuitforge   → paste the id below
+[[d1_databases]]
+binding = "DB"
+database_name = "circuitforge"
+database_id = "6fa75a6b-fb5b-4bc8-b949-069d05383c1f"
+
+# Secret (never commit):  npx wrangler pages secret put GEMINI_API_KEY --project-name circuitforge
+# Optional var:  GEMINI_MODEL (defaults to gemini-3.6-flash)

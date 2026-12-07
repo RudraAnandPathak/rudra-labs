@@ -1,0 +1,3614 @@
+{
+ "generatedOn": "2026-11-30T11:34:23.782Z",
+ "static": [],
+ "results": [
+  {
+   "kind": "university-website",
+   "id": "harvard",
+   "url": "https://www.harvard.edu",
+   "status": 200,
+   "finalUrl": "https://www.harvard.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "nyuad",
+   "url": "https://nyuad.nyu.edu",
+   "status": 200,
+   "finalUrl": "https://nyuad.nyu.edu/en/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "snu",
+   "url": "https://www.snu.ac.kr",
+   "status": 200,
+   "finalUrl": "https://www.snu.ac.kr/index.html",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "metu",
+   "url": "https://www.metu.edu.tr",
+   "status": 200,
+   "finalUrl": "https://www.metu.edu.tr/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "stanford",
+   "url": "https://stanford.edu",
+   "status": 200,
+   "finalUrl": "https://www.stanford.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "nus",
+   "url": "https://nus.edu.sg",
+   "status": 200,
+   "finalUrl": "https://nus.edu.sg/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "mit",
+   "url": "https://mit.edu",
+   "status": 200,
+   "finalUrl": "https://web.mit.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "edinburgh",
+   "url": "https://www.ed.ac.uk",
+   "status": 200,
+   "finalUrl": "https://www.ed.ac.uk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "aalto",
+   "url": "https://www.aalto.fi",
+   "status": 200,
+   "finalUrl": "https://www.aalto.fi/fi",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "aub",
+   "url": "https://www.aub.edu.lb",
+   "status": 503,
+   "finalUrl": "https://www.aub.edu.lb/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "anu",
+   "url": "https://www.anu.edu.au",
+   "status": 200,
+   "finalUrl": "https://www.anu.edu.au/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "lund",
+   "url": "https://www.lu.se",
+   "status": 200,
+   "finalUrl": "https://www.lu.se/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "delft",
+   "url": "https://www.tudelft.nl/en",
+   "status": 200,
+   "finalUrl": "https://www.tudelft.nl/en",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "auckland",
+   "url": "https://www.auckland.ac.nz",
+   "status": 200,
+   "finalUrl": "https://www.auckland.ac.nz/en.html",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "melbourne",
+   "url": "https://www.unimelb.edu.au",
+   "status": 403,
+   "finalUrl": "https://www.unimelb.edu.au/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "usp",
+   "url": "https://www5.usp.br/#english",
+   "status": 200,
+   "finalUrl": "https://www5.usp.br/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "uct",
+   "url": "https://www.uct.ac.za",
+   "status": 200,
+   "finalUrl": "https://www.uct.ac.za/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "tum",
+   "url": "https://www.tum.de",
+   "status": 200,
+   "finalUrl": "https://www.tum.de/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "eth",
+   "url": "https://www.ethz.ch",
+   "status": 200,
+   "finalUrl": "https://ethz.ch/de.html",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "oxford",
+   "url": "https://ox.ac.uk",
+   "status": 403,
+   "finalUrl": "https://www.ox.ac.uk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "toronto",
+   "url": "https://www.utoronto.ca",
+   "status": 200,
+   "finalUrl": "https://www.utoronto.ca/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "berkeley",
+   "url": "https://berkeley.edu",
+   "status": 200,
+   "finalUrl": "https://www.berkeley.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "tsinghua",
+   "url": "https://www.tsinghua.edu.cn/en",
+   "status": 200,
+   "finalUrl": "https://www.tsinghua.edu.cn/en/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "mcgill",
+   "url": "https://www.mcgill.ca",
+   "status": 200,
+   "finalUrl": "https://www.mcgill.ca/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "copenhagen",
+   "url": "https://www.ku.dk",
+   "status": 200,
+   "finalUrl": "https://www.ku.dk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "ubc",
+   "url": "https://www.ubc.ca",
+   "status": 200,
+   "finalUrl": "https://www.ubc.ca/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "imperial",
+   "url": "https://www.imperial.ac.uk",
+   "status": 200,
+   "finalUrl": "https://www.imperial.ac.uk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "ntu",
+   "url": "https://ntu.edu.sg",
+   "status": 200,
+   "finalUrl": "https://www.ntu.edu.sg/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "sydney",
+   "url": "https://www.sydney.edu.au",
+   "status": 200,
+   "finalUrl": "https://www.sydney.edu.au/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "amsterdam",
+   "url": "https://www.uva.nl",
+   "status": 200,
+   "finalUrl": "https://www.uva.nl/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "iitb",
+   "url": "https://www.iitb.ac.in",
+   "status": 200,
+   "finalUrl": "https://www.iitb.ac.in/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "cambridge",
+   "url": "https://www.cam.ac.uk",
+   "status": 200,
+   "finalUrl": "https://www.cam.ac.uk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "tokyo",
+   "url": "https://www.u-tokyo.ac.jp/en",
+   "status": 200,
+   "finalUrl": "https://www.u-tokyo.ac.jp/en/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "nairobi",
+   "url": "https://www.uonbi.ac.ke",
+   "status": 503,
+   "finalUrl": "https://www.uonbi.ac.ke/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "columbia-university",
+   "url": "https://columbia.edu",
+   "status": 403,
+   "finalUrl": "https://columbia.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "yale-university",
+   "url": "https://yale.edu",
+   "status": 200,
+   "finalUrl": "https://www.yale.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "hku",
+   "url": "https://hku.hk",
+   "status": 200,
+   "finalUrl": "https://www.hku.hk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "princeton-university",
+   "url": "https://princeton.edu",
+   "status": 403,
+   "finalUrl": "https://www.princeton.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "kaist",
+   "url": "https://kaist.ac.kr",
+   "status": 200,
+   "finalUrl": "https://kaist.ac.kr/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-chicago",
+   "url": "https://www.uchicago.edu",
+   "status": 200,
+   "finalUrl": "https://www.uchicago.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "pku",
+   "url": "https://pku.edu.cn",
+   "status": 503,
+   "finalUrl": "https://pku.edu.cn/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "california-institute-of-technology",
+   "url": "https://caltech.edu",
+   "status": 503,
+   "finalUrl": "https://caltech.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-pennsylvania",
+   "url": "https://upenn.edu",
+   "status": 200,
+   "finalUrl": "https://www.upenn.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "cornell-university",
+   "url": "https://cornell.edu",
+   "status": 200,
+   "finalUrl": "https://www.cornell.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-michigan",
+   "url": "https://umich.edu",
+   "status": 403,
+   "finalUrl": "https://umich.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "duke-university",
+   "url": "https://duke.edu",
+   "status": 200,
+   "finalUrl": "https://www.duke.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "carnegie-mellon-university",
+   "url": "https://cmu.edu",
+   "status": 200,
+   "finalUrl": "https://www.cmu.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-california-los-angeles",
+   "url": "https://ucla.edu",
+   "status": 200,
+   "finalUrl": "https://www.ucla.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "johns-hopkins-university",
+   "url": "https://jhu.edu",
+   "status": 403,
+   "finalUrl": "https://www.jhu.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "new-york-university",
+   "url": "https://nyu.edu",
+   "status": 503,
+   "finalUrl": "https://nyu.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-manchester",
+   "url": "https://manchester.ac.uk",
+   "status": 200,
+   "finalUrl": "https://www.manchester.ac.uk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-warwick",
+   "url": "https://warwick.ac.uk",
+   "status": 200,
+   "finalUrl": "https://warwick.ac.uk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-waterloo",
+   "url": "https://uwaterloo.ca",
+   "status": 200,
+   "finalUrl": "https://uwaterloo.ca/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-glasgow",
+   "url": "https://gla.ac.uk",
+   "status": 200,
+   "finalUrl": "https://www.gla.ac.uk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "mcmaster-university",
+   "url": "https://www.mcmaster.ca",
+   "status": 200,
+   "finalUrl": "https://www.mcmaster.ca/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "durham-university",
+   "url": "https://durham.ac.uk",
+   "status": 200,
+   "finalUrl": "https://www.durham.ac.uk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "london-school-of-economics-and-political",
+   "url": "https://lse.ac.uk",
+   "status": 200,
+   "finalUrl": "https://www.lse.ac.uk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-bristol",
+   "url": "https://bristol.ac.uk",
+   "status": 200,
+   "finalUrl": "https://www.bristol.ac.uk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "simon-fraser-university",
+   "url": "https://www.sfu.ca",
+   "status": 200,
+   "finalUrl": "https://www.sfu.ca/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "monash-university",
+   "url": "https://www.monash.edu",
+   "status": 403,
+   "finalUrl": "https://www.monash.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "king-s-college-london",
+   "url": "https://kcl.ac.uk",
+   "status": 200,
+   "finalUrl": "https://www.kcl.ac.uk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-new-south-wales",
+   "url": "https://www.unsw.edu.au",
+   "status": 200,
+   "finalUrl": "https://www.unsw.edu.au/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-alberta",
+   "url": "https://www.ualberta.ca",
+   "status": 200,
+   "finalUrl": "https://www.ualberta.ca/en/index.html",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "queen-s-university",
+   "url": "https://queensu.ca",
+   "status": 200,
+   "finalUrl": "https://www.queensu.ca/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "macquarie-university",
+   "url": "https://www.mq.edu.au",
+   "status": 403,
+   "finalUrl": "https://www.mq.edu.au/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-western-australia",
+   "url": "https://www.uwa.edu.au",
+   "status": 200,
+   "finalUrl": "https://www.uwa.edu.au/home",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-freiburg",
+   "url": "https://uni-freiburg.de",
+   "status": 200,
+   "finalUrl": "https://uni-freiburg.de/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "heidelberg-university",
+   "url": "https://www.uni-heidelberg.de",
+   "status": 200,
+   "finalUrl": "https://www.uni-heidelberg.de/en",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-zurich",
+   "url": "https://www.uzh.ch",
+   "status": 200,
+   "finalUrl": "https://www.uzh.ch/de.html",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "rwth-aachen-university",
+   "url": "https://www.rwth-aachen.de",
+   "status": 200,
+   "finalUrl": "https://www.rwth-aachen.de/go/id/a/?lidx=1",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "tokyo-institute-of-technology",
+   "url": "https://www.titech.ac.jp",
+   "status": 200,
+   "finalUrl": "https://www.titech.ac.jp/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-queensland",
+   "url": "https://www.uq.edu.au",
+   "status": 503,
+   "finalUrl": "https://www.uq.edu.au/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "nagoya-university",
+   "url": "https://www.nagoya-u.ac.jp",
+   "status": 200,
+   "finalUrl": "https://www.nagoya-u.ac.jp/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "tohoku-university",
+   "url": "https://www.tohoku.ac.jp",
+   "status": 200,
+   "finalUrl": "https://www.tohoku.ac.jp/en/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-geneva",
+   "url": "https://www.unige.ch",
+   "status": 200,
+   "finalUrl": "https://www.unige.ch/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "kyoto-university",
+   "url": "https://kyoto-u.ac.jp/en",
+   "status": 200,
+   "finalUrl": "https://www.kyoto-u.ac.jp/en",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "sorbonne-university",
+   "url": "https://www.sorbonne-universite.fr",
+   "status": 200,
+   "finalUrl": "https://www.sorbonne-universite.fr/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "yonsei-university",
+   "url": "https://www.yonsei.ac.kr",
+   "status": 200,
+   "finalUrl": "https://www.yonsei.ac.kr/error.html",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "korea-university",
+   "url": "https://www.korea.edu",
+   "status": 200,
+   "finalUrl": "https://www.korea.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "pohang-university-of-science-and-technol",
+   "url": "https://postech.ac.kr/eng/index.do",
+   "status": 200,
+   "finalUrl": "https://postech.ac.kr/eng/index.do",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "uppsala-university",
+   "url": "https://www.uu.se",
+   "status": 200,
+   "finalUrl": "https://www.uu.se/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "aix-marseille-university",
+   "url": "https://www.univ-amu.fr/en",
+   "status": 200,
+   "finalUrl": "https://www.univ-amu.fr/en",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "sungkyunkwan-university",
+   "url": "https://www.skku.edu",
+   "status": 503,
+   "finalUrl": "https://www.skku.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-turku",
+   "url": "https://www.utu.fi/en",
+   "status": 200,
+   "finalUrl": "https://www.utu.fi/en",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-strasbourg",
+   "url": "https://www.unistra.fr",
+   "status": 200,
+   "finalUrl": "https://www.unistra.fr/fr",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-helsinki",
+   "url": "https://www.helsinki.fi/sv",
+   "status": 200,
+   "finalUrl": "https://www.helsinki.fi/sv",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-galway",
+   "url": "https://www.universityofgalway.ie",
+   "status": 200,
+   "finalUrl": "https://www.universityofgalway.ie/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "chalmers-university-of-technology",
+   "url": "https://chalmers.se",
+   "status": 200,
+   "finalUrl": "https://www.chalmers.se/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-college-dublin",
+   "url": "https://www.ucd.ie",
+   "status": 200,
+   "finalUrl": "https://www.ucd.ie/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "stockholm-university",
+   "url": "https://su.se",
+   "status": 200,
+   "finalUrl": "https://www.su.se/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "tampere-university",
+   "url": "https://www.tuni.fi/en",
+   "status": 200,
+   "finalUrl": "https://www.tuni.fi/en",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-otago",
+   "url": "https://www.otago.ac.nz",
+   "status": 403,
+   "finalUrl": "https://www.otago.ac.nz/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "victoria-university-of-wellington",
+   "url": "https://www.wgtn.ac.nz",
+   "status": 403,
+   "finalUrl": "https://www.wgtn.ac.nz/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-canterbury",
+   "url": "https://www.canterbury.ac.nz",
+   "status": 200,
+   "finalUrl": "https://www.canterbury.ac.nz/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-college-cork",
+   "url": "https://www.ucc.ie",
+   "status": 200,
+   "finalUrl": "https://www.ucc.ie/en/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-science-and-technology-of-",
+   "url": "https://ustc.edu.cn",
+   "status": 200,
+   "finalUrl": "https://ustc.edu.cn/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "shanghai-jiao-tong-university",
+   "url": "https://www.sjtu.edu.cn",
+   "status": 200,
+   "finalUrl": "https://www.sjtu.edu.cn/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "indian-institute-of-technology-madras",
+   "url": "https://www.iitm.ac.in",
+   "status": 200,
+   "finalUrl": "https://www.iitm.ac.in/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "zhejiang-university",
+   "url": "https://www.zju.edu.cn",
+   "status": 200,
+   "finalUrl": "https://www.zju.edu.cn/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "indian-institute-of-technology-delhi",
+   "url": "https://www.iitd.ac.in",
+   "status": 200,
+   "finalUrl": "https://home.iitd.ac.in/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "fudan-university",
+   "url": "https://www.fudan.edu.cn",
+   "status": 200,
+   "finalUrl": "https://www.fudan.edu.cn/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "aarhus-university",
+   "url": "https://www.au.dk",
+   "status": 200,
+   "finalUrl": "https://www.au.dk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "technical-university-of-denmark",
+   "url": "https://www.dtu.dk",
+   "status": 200,
+   "finalUrl": "https://www.dtu.dk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-delhi",
+   "url": "https://www.du.ac.in",
+   "status": 200,
+   "finalUrl": "https://www.du.ac.in/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "nanjing-university",
+   "url": "https://www.nju.edu.cn/main.htm",
+   "status": 200,
+   "finalUrl": "https://www.nju.edu.cn/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "indian-institute-of-technology-kharagpur",
+   "url": "https://www.iitkgp.ac.in",
+   "status": 200,
+   "finalUrl": "https://www.iitkgp.ac.in/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-oslo",
+   "url": "https://www.uio.no",
+   "status": 200,
+   "finalUrl": "https://www.uio.no/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-bergen",
+   "url": "https://uib.no",
+   "status": 200,
+   "finalUrl": "https://www.uib.no/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-vienna",
+   "url": "https://www.univie.ac.at",
+   "status": 200,
+   "finalUrl": "https://www.univie.ac.at/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "indian-institute-of-technology-kanpur",
+   "url": "https://www.iitk.ac.in",
+   "status": 200,
+   "finalUrl": "https://www.iitk.ac.in/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "jawaharlal-nehru-university",
+   "url": "https://www.jnu.ac.in",
+   "status": 200,
+   "finalUrl": "https://www.jnu.ac.in/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "singapore-management-university",
+   "url": "https://www.smu.edu.sg",
+   "status": 200,
+   "finalUrl": "https://www.smu.edu.sg/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "norwegian-university-of-science-and-tech",
+   "url": "https://ntnu.no",
+   "status": 200,
+   "finalUrl": "https://www.ntnu.no/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "ghent-university",
+   "url": "https://www.ugent.be",
+   "status": 200,
+   "finalUrl": "https://www.ugent.be/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-barcelona",
+   "url": "https://web.ub.edu/web/ub",
+   "status": 403,
+   "finalUrl": "https://web.ub.edu/web/ub",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "tu-wien",
+   "url": "https://www.tuwien.at",
+   "status": 200,
+   "finalUrl": "https://www.tuwien.at/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "autonomous-university-of-madrid",
+   "url": "https://www.uam.es",
+   "status": 200,
+   "finalUrl": "https://www.uam.es/uam/inicio",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "sapienza-university-of-rome",
+   "url": "https://www.uniroma1.it/it",
+   "status": 200,
+   "finalUrl": "https://www.uniroma1.it/it/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-lisbon",
+   "url": "https://www.ulisboa.pt",
+   "status": 200,
+   "finalUrl": "https://www.ulisboa.pt/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-bologna",
+   "url": "https://www.unibo.it",
+   "status": 200,
+   "finalUrl": "https://www.unibo.it/it",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "jagiellonian-university",
+   "url": "https://www.uj.edu.pl",
+   "status": 200,
+   "finalUrl": "https://www.uj.edu.pl/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "charles-university",
+   "url": "https://cuni.cz",
+   "status": 200,
+   "finalUrl": "https://cuni.cz/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-warsaw",
+   "url": "https://www.uw.edu.pl",
+   "status": 200,
+   "finalUrl": "https://www.uw.edu.pl/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "eotvos-lorand-university",
+   "url": "https://www.elte.hu",
+   "status": 200,
+   "finalUrl": "https://www.elte.hu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "bogazici-university",
+   "url": "https://bogazici.edu.tr",
+   "status": 200,
+   "finalUrl": "https://bogazici.edu.tr/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "hebrew-university-of-jerusalem",
+   "url": "https://international.huji.ac.il/chinese",
+   "status": 200,
+   "finalUrl": "https://international.huji.ac.il/chinese",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "koc-university",
+   "url": "https://www.ku.edu.tr/en",
+   "status": 403,
+   "finalUrl": "https://www.ku.edu.tr/en",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "tel-aviv-university",
+   "url": "https://www.tau.ac.il",
+   "status": 200,
+   "finalUrl": "https://www.tau.ac.il/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "king-abdullah-university-of-science-and-",
+   "url": "https://www.kaust.edu.sa",
+   "status": 200,
+   "finalUrl": "https://www.kaust.edu.sa/en/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "national-and-kapodistrian-university-of-",
+   "url": "https://www.uoa.gr",
+   "status": 200,
+   "finalUrl": "https://www.uoa.gr/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "technion-israel-institute-of-technology",
+   "url": "https://technion.ac.il",
+   "status": 200,
+   "finalUrl": "https://www.technion.ac.il/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "king-saud-university",
+   "url": "https://ksu.edu.sa",
+   "status": 200,
+   "finalUrl": "https://ksu.edu.sa/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "stellenbosch-university",
+   "url": "https://www.su.ac.za",
+   "status": 403,
+   "finalUrl": "https://www.su.ac.za/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "united-arab-emirates-university",
+   "url": "https://www.uaeu.ac.ae",
+   "status": 200,
+   "finalUrl": "https://www.uaeu.ac.ae/ar/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-the-witwatersrand",
+   "url": "https://www.wits.ac.za",
+   "status": 200,
+   "finalUrl": "https://www.wits.ac.za/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-ibadan",
+   "url": "https://www.ui.edu.ng",
+   "status": 200,
+   "finalUrl": "https://ui.edu.ng/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "khalifa-university",
+   "url": "https://ku.ac.ae",
+   "status": 200,
+   "finalUrl": "https://www.ku.ac.ae/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-ghana",
+   "url": "https://www.ug.edu.gh",
+   "status": 200,
+   "finalUrl": "https://www.ug.edu.gh/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "qatar-university",
+   "url": "https://www.qu.edu.qa",
+   "status": 503,
+   "finalUrl": "https://www.qu.edu.qa/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "addis-ababa-university",
+   "url": "https://aau.edu.et",
+   "status": 200,
+   "finalUrl": "https://aau.edu.et/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-campinas",
+   "url": "https://www.unicamp.br",
+   "status": 200,
+   "finalUrl": "https://www.unicamp.br/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "federal-university-of-rio-de-janeiro",
+   "url": "https://ufrj.br/en",
+   "status": 200,
+   "finalUrl": "https://ufrj.br/en/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-buenos-aires",
+   "url": "https://uba.ar",
+   "status": 200,
+   "finalUrl": "https://uba.ar/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "pontifical-catholic-university-of-chile",
+   "url": "https://www.uc.cl",
+   "status": 200,
+   "finalUrl": "https://www.uc.cl/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "national-autonomous-university-of-mexico",
+   "url": "https://www.unam.mx",
+   "status": 200,
+   "finalUrl": "https://www.unam.mx/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-the-andes",
+   "url": "https://uniandes.edu.co",
+   "status": 503,
+   "finalUrl": "https://uniandes.edu.co/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "monterrey-institute-of-technology-and-hi",
+   "url": "https://tec.mx/es",
+   "status": 200,
+   "finalUrl": "https://tec.mx/es",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "national-university-of-san-marcos",
+   "url": "https://www.unmsm.edu.pe",
+   "status": 200,
+   "finalUrl": "https://www.unmsm.edu.pe/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "saint-petersburg-state-university",
+   "url": "https://www.spbu.ru",
+   "status": 200,
+   "finalUrl": "https://spbu.ru/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "national-university-of-colombia",
+   "url": "https://unal.edu.co",
+   "status": 200,
+   "finalUrl": "https://unal.edu.co/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "taras-shevchenko-national-university-of-",
+   "url": "https://knu.ua",
+   "status": 200,
+   "finalUrl": "https://knu.ua/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "chulalongkorn-university",
+   "url": "https://www.chula.ac.th",
+   "status": 200,
+   "finalUrl": "https://www.chula.ac.th/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-bucharest",
+   "url": "https://unibuc.ro",
+   "status": 200,
+   "finalUrl": "https://unibuc.ro/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-indonesia",
+   "url": "https://www.ui.ac.id",
+   "status": 200,
+   "finalUrl": "https://www.ui.ac.id/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "mahidol-university",
+   "url": "https://mahidol.ac.th/th",
+   "status": 200,
+   "finalUrl": "https://mahidol.ac.th/th/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "bandung-institute-of-technology",
+   "url": "https://www.itb.ac.id",
+   "status": 200,
+   "finalUrl": "https://itb.ac.id/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "gadjah-mada-university",
+   "url": "https://www.ugm.ac.id",
+   "status": 200,
+   "finalUrl": "https://ugm.ac.id/id/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "ateneo-de-manila-university",
+   "url": "https://www.ateneo.edu",
+   "status": 200,
+   "finalUrl": "https://www.ateneo.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-lagos",
+   "url": "http://www.unilag.edu.ng",
+   "status": 0,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "national-university-of-sciences-and-tech",
+   "url": "https://nust.edu.pk",
+   "status": 200,
+   "finalUrl": "https://nust.edu.pk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-the-philippines",
+   "url": "https://up.edu.ph",
+   "status": 200,
+   "finalUrl": "https://up.edu.ph/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "lahore-university-of-management-sciences",
+   "url": "https://lums.edu.pk/index.php",
+   "status": 200,
+   "finalUrl": "https://lums.edu.pk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-dhaka",
+   "url": "https://www.du.ac.bd",
+   "status": 200,
+   "finalUrl": "https://www.du.ac.bd/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-colombo",
+   "url": "https://cmb.ac.lk",
+   "status": 200,
+   "finalUrl": "https://cmb.ac.lk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "quaid-i-azam-university",
+   "url": "https://qau.edu.pk",
+   "status": 200,
+   "finalUrl": "https://qau.edu.pk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "nazarbayev-university",
+   "url": "https://nu.edu.kz",
+   "status": 200,
+   "finalUrl": "https://nu.edu.kz/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "cairo-university",
+   "url": "http://www.cu.edu.eg",
+   "status": 0,
+   "error": "timeout",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "national-taiwan-university",
+   "url": "https://www.ntu.edu.tw/english/index.html",
+   "status": 200,
+   "finalUrl": "https://www.ntu.edu.tw/english/index.html",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "vilnius-university",
+   "url": "https://www.vu.lt",
+   "status": 200,
+   "finalUrl": "https://www.vu.lt/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "national-tsing-hua-university",
+   "url": "https://www.nthu.edu.tw",
+   "status": 200,
+   "finalUrl": "https://www.nthu.edu.tw/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-luxembourg",
+   "url": "https://www.uni.lu",
+   "status": 202,
+   "finalUrl": "https://www.uni.lu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-latvia",
+   "url": "https://www.lu.lv",
+   "status": 200,
+   "finalUrl": "https://www.lu.lv/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "bangladesh-university-of-engineering-and",
+   "url": "https://www.buet.ac.bd",
+   "status": 503,
+   "finalUrl": "https://www.buet.ac.bd/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "mohammed-v-university",
+   "url": "http://www.um5.ac.ma",
+   "status": 0,
+   "error": "timeout",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "comenius-university",
+   "url": "https://uniba.sk",
+   "status": 200,
+   "finalUrl": "https://uniba.sk/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-iceland",
+   "url": "https://www.hi.is",
+   "status": 200,
+   "finalUrl": "https://hi.is/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-belgrade",
+   "url": "https://www.bg.ac.rs",
+   "status": 200,
+   "finalUrl": "https://www.bg.ac.rs/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-zagreb",
+   "url": "https://www.unizg.hr/homepage",
+   "status": 200,
+   "finalUrl": "https://www.unizg.hr/homepage/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-cyprus",
+   "url": "http://www.ucy.ac.cy/el",
+   "status": 403,
+   "finalUrl": "http://www.ucy.ac.cy/el",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-ljubljana",
+   "url": "https://www.uni-lj.si",
+   "status": 200,
+   "finalUrl": "https://www.uni-lj.si/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-malta",
+   "url": "https://www.um.edu.mt",
+   "status": 200,
+   "finalUrl": "https://www.um.edu.mt/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-jordan",
+   "url": "https://www.ju.edu.jo",
+   "status": 200,
+   "finalUrl": "https://www.ju.edu.jo/Home.aspx",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "makerere-university",
+   "url": "https://www.mak.ac.ug",
+   "status": 200,
+   "finalUrl": "https://www.mak.ac.ug/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-dar-es-salaam",
+   "url": "https://www.udsm.ac.tz",
+   "status": 200,
+   "finalUrl": "https://www.udsm.ac.tz/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-rwanda",
+   "url": "https://ur.ac.rw",
+   "status": 200,
+   "finalUrl": "https://ur.ac.rw/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-costa-rica",
+   "url": "https://www.ucr.ac.cr",
+   "status": 200,
+   "finalUrl": "https://www.ucr.ac.cr/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "tribhuvan-university",
+   "url": "http://www.tribhuvan-university.edu.np",
+   "status": 200,
+   "finalUrl": "https://tu.edu.np/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-botswana",
+   "url": "https://www.ub.bw",
+   "status": 200,
+   "finalUrl": "https://www.ub.bw/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "yerevan-state-university",
+   "url": "https://ysu.am",
+   "status": 200,
+   "finalUrl": "https://www.ysu.am/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "baku-state-university",
+   "url": "http://bsu.edu.az",
+   "status": 200,
+   "finalUrl": "http://bsu.edu.az/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "tbilisi-state-university",
+   "url": "https://www.tsu.ge/en",
+   "status": 200,
+   "finalUrl": "https://www.tsu.ge/en",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "royal-university-of-phnom-penh",
+   "url": "https://www.rupp.edu.kh",
+   "status": 200,
+   "finalUrl": "https://www.rupp.edu.kh/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "kuwait-university",
+   "url": "https://www.ku.edu.kw",
+   "status": 503,
+   "finalUrl": "https://www.ku.edu.kw/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "national-university-of-mongolia",
+   "url": "https://www.num.edu.mn",
+   "status": 200,
+   "finalUrl": "https://www.num.edu.mn/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "sultan-qaboos-university",
+   "url": "https://www.squ.edu.om/squ-ar",
+   "status": 200,
+   "finalUrl": "https://www.squ.edu.om/squ-ar",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "ecole-polytechnique-federale-de-lausanne",
+   "url": "https://www.epfl.ch",
+   "status": 200,
+   "finalUrl": "https://www.epfl.ch/fr/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-bahrain",
+   "url": "https://www.uob.edu.bh/?lang=en",
+   "status": 200,
+   "finalUrl": "https://www.uob.edu.bh/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "american-university-in-cairo",
+   "url": "https://www.aucegypt.edu/ar",
+   "status": 200,
+   "finalUrl": "https://www.aucegypt.edu/ar",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "ecole-polytechnique",
+   "url": "https://www.polytechnique.edu",
+   "status": 200,
+   "finalUrl": "https://www.polytechnique.edu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-osaka",
+   "url": "https://www.osaka-u.ac.jp/ja",
+   "status": 200,
+   "finalUrl": "https://www.osaka-u.ac.jp/ja",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "trinity-college-dublin",
+   "url": "https://www.tcd.ie/gaeloifig/gaeilge/index.ga.php",
+   "status": 200,
+   "finalUrl": "https://www.tcd.ie/gaeloifig/gaeilge/index.ga.php",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q469482",
+   "url": "https://www.wikidata.org/wiki/Q469482",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q469482",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q566189",
+   "url": "https://www.wikidata.org/wiki/Q566189",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q566189",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q738236",
+   "url": "https://www.wikidata.org/wiki/Q738236",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q738236",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q756126",
+   "url": "https://www.wikidata.org/wiki/Q756126",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q756126",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q13371",
+   "url": "https://www.wikidata.org/wiki/Q13371",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q13371",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q39913",
+   "url": "https://www.wikidata.org/wiki/Q39913",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q39913",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "kth-royal-institute-of-technology",
+   "url": "https://www.kth.se/en",
+   "status": 200,
+   "finalUrl": "https://www.kth.se/en",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "indian-institute-of-science",
+   "url": "https://www.iisc.ac.in",
+   "status": 200,
+   "finalUrl": "https://www.iisc.ac.in/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q41506",
+   "url": "https://www.wikidata.org/wiki/Q41506",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q41506",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q127990",
+   "url": "https://www.wikidata.org/wiki/Q127990",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q127990",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q160302",
+   "url": "https://www.wikidata.org/wiki/Q160302",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q160302",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q218506",
+   "url": "https://www.wikidata.org/wiki/Q218506",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q218506",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q49108",
+   "url": "https://www.wikidata.org/wiki/Q49108",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q49108",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q319078",
+   "url": "https://www.wikidata.org/wiki/Q319078",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q319078",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q492467",
+   "url": "https://www.wikidata.org/wiki/Q492467",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q492467",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q300980",
+   "url": "https://www.wikidata.org/wiki/Q300980",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q300980",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q649998",
+   "url": "https://www.wikidata.org/wiki/Q649998",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q649998",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q835960",
+   "url": "https://www.wikidata.org/wiki/Q835960",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q835960",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q951305",
+   "url": "https://www.wikidata.org/wiki/Q951305",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q951305",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q11942",
+   "url": "https://www.wikidata.org/wiki/Q11942",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q11942",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q16955",
+   "url": "https://www.wikidata.org/wiki/Q16955",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q16955",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q752663",
+   "url": "https://www.wikidata.org/wiki/Q752663",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q752663",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q16952",
+   "url": "https://www.wikidata.org/wiki/Q16952",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q16952",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q34433",
+   "url": "https://www.wikidata.org/wiki/Q34433",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q34433",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q157808",
+   "url": "https://www.wikidata.org/wiki/Q157808",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q157808",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q186285",
+   "url": "https://www.wikidata.org/wiki/Q186285",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q186285",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q168756",
+   "url": "https://www.wikidata.org/wiki/Q168756",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q168756",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q180865",
+   "url": "https://www.wikidata.org/wiki/Q180865",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q180865",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q189022",
+   "url": "https://www.wikidata.org/wiki/Q189022",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q189022",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q214341",
+   "url": "https://www.wikidata.org/wiki/Q214341",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q214341",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q201492",
+   "url": "https://www.wikidata.org/wiki/Q201492",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q201492",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q487556",
+   "url": "https://www.wikidata.org/wiki/Q487556",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q487556",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q391028",
+   "url": "https://www.wikidata.org/wiki/Q391028",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q391028",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q721064",
+   "url": "https://www.wikidata.org/wiki/Q721064",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q721064",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1661242",
+   "url": "https://www.wikidata.org/wiki/Q1661242",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1661242",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q15568",
+   "url": "https://www.wikidata.org/wiki/Q15568",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q15568",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q7842",
+   "url": "https://www.wikidata.org/wiki/Q7842",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q7842",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q35794",
+   "url": "https://www.wikidata.org/wiki/Q35794",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q35794",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q39949",
+   "url": "https://www.wikidata.org/wiki/Q39949",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q39949",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "uoft-english",
+   "url": "https://future.utoronto.ca/english-language-requirements",
+   "status": 200,
+   "finalUrl": "https://future.utoronto.ca/english-language-requirements",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "uoft-deadlines",
+   "url": "https://future.utoronto.ca/deadlines",
+   "status": 200,
+   "finalUrl": "https://future.utoronto.ca/deadlines",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "ubc-english",
+   "url": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/",
+   "status": 200,
+   "finalUrl": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "ubc-scholars",
+   "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+   "status": 200,
+   "finalUrl": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "ubc-deadlines",
+   "url": "https://you.ubc.ca/applying-ubc/dates-deadlines/",
+   "status": 200,
+   "finalUrl": "https://you.ubc.ca/applying-ubc/dates-deadlines/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "aalto-fees",
+   "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+   "status": 200,
+   "finalUrl": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "tum-fees",
+   "url": "https://www.tum.de/en/studies/fees/tuition",
+   "status": 200,
+   "finalUrl": "https://www.tum.de/en/studies/fees/tuition",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "tum-language",
+   "url": "https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
+   "status": 200,
+   "finalUrl": "https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "delft-fees",
+   "url": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/tuition-fee-finances",
+   "status": 200,
+   "finalUrl": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/tuition-fee-finances",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "delft-msc-admission",
+   "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements",
+   "status": 200,
+   "finalUrl": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "delft-msc-dates",
+   "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/dates-deadlines",
+   "status": 200,
+   "finalUrl": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/dates-deadlines",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "lund-english",
+   "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/entry-requirements/english-requirements",
+   "status": 200,
+   "finalUrl": "https://www.lunduniversity.lu.se/study/admission-degree-studies/entry-requirements/english-requirements",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "mit-afford",
+   "url": "https://mitadmissions.org/afford/cost-aid-basics/access-affordability/",
+   "status": 200,
+   "finalUrl": "https://mitadmissions.org/afford/cost-aid-basics/access-affordability/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "delft-programmes-msc",
+   "url": "https://www.tudelft.nl/en/education/programmes/masters",
+   "status": 200,
+   "finalUrl": "https://www.tudelft.nl/en/education/programmes/masters",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "mit-international",
+   "url": "https://mitadmissions.org/apply/firstyear/international/",
+   "status": 200,
+   "finalUrl": "https://mitadmissions.org/apply/firstyear/international/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "lund-fees",
+   "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/applying-studies-when-apply/tuition-fees",
+   "status": 200,
+   "finalUrl": "https://www.lunduniversity.lu.se/study/admission-degree-studies/applying-studies-when-apply/tuition-fees",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "harvard-afford",
+   "url": "https://college.harvard.edu/admissions/why-harvard/affordability",
+   "status": 200,
+   "finalUrl": "https://college.harvard.edu/admissions/why-harvard/affordability",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "harvard-requirements",
+   "url": "https://college.harvard.edu/admissions/apply/application-requirements",
+   "status": 200,
+   "finalUrl": "https://college.harvard.edu/admissions/apply/application-requirements",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "harvard-concentrations",
+   "url": "https://college.harvard.edu/academics/liberal-arts-sciences/concentrations",
+   "status": 200,
+   "finalUrl": "https://college.harvard.edu/academics/liberal-arts-sciences/concentrations",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "cambridge-pg-english",
+   "url": "https://www.postgraduate.study.cam.ac.uk/apply/before/english-language-requirements",
+   "status": 200,
+   "finalUrl": "https://www.postgraduate.study.cam.ac.uk/apply/before/english-language-requirements",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "cambridge-ug-courses",
+   "url": "https://www.undergraduate.study.cam.ac.uk/courses",
+   "status": 200,
+   "finalUrl": "https://www.undergraduate.study.cam.ac.uk/courses",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "ntu-dates",
+   "url": "https://www.ntu.edu.sg/admissions/undergraduate/important-links/important-dates",
+   "status": 200,
+   "finalUrl": "https://www.ntu.edu.sg/admissions/undergraduate/important-links/important-dates",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "sharif-university-of-technology",
+   "url": "https://sharif.ir",
+   "status": 0,
+   "error": "timeout",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-tehran",
+   "url": "https://ut.ac.ir",
+   "status": 0,
+   "error": "timeout",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "rhodes",
+   "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
+   "status": 200,
+   "finalUrl": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "csc-masters",
+   "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+   "status": 200,
+   "finalUrl": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "gates-scholarship",
+   "url": "https://www.gatescambridge.org/programme/the-scholarship/",
+   "status": 200,
+   "finalUrl": "https://www.gatescambridge.org/programme/the-scholarship/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "gates-eligibility",
+   "url": "https://www.gatescambridge.org/apply/eligibility/",
+   "status": 200,
+   "finalUrl": "https://www.gatescambridge.org/apply/eligibility/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "khs-deadlines",
+   "url": "https://knight-hennessy.stanford.edu/admission/preparing-your-applications/application-deadlines",
+   "status": 200,
+   "finalUrl": "https://knight-hennessy.stanford.edu/admission/preparing-your-applications/application-deadlines",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q21578",
+   "url": "https://www.wikidata.org/wiki/Q21578",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q21578",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "erasmus-mundus",
+   "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+   "status": 200,
+   "finalUrl": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "anu-english",
+   "url": "https://study.anu.edu.au/apply/english-language-requirements",
+   "status": 200,
+   "finalUrl": "https://study.anu.edu.au/apply/english-language-requirements",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q131252",
+   "url": "https://www.wikidata.org/wiki/Q131252",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q131252",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q49112",
+   "url": "https://www.wikidata.org/wiki/Q49112",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q49112",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q49115",
+   "url": "https://www.wikidata.org/wiki/Q49115",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q49115",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q49088",
+   "url": "https://www.wikidata.org/wiki/Q49088",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q49088",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q168751",
+   "url": "https://www.wikidata.org/wiki/Q168751",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q168751",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q161562",
+   "url": "https://www.wikidata.org/wiki/Q161562",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q161562",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q190080",
+   "url": "https://www.wikidata.org/wiki/Q190080",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q190080",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q193727",
+   "url": "https://www.wikidata.org/wiki/Q193727",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q193727",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q49117",
+   "url": "https://www.wikidata.org/wiki/Q49117",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q49117",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q49210",
+   "url": "https://www.wikidata.org/wiki/Q49210",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q49210",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q174710",
+   "url": "https://www.wikidata.org/wiki/Q174710",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q174710",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q230899",
+   "url": "https://www.wikidata.org/wiki/Q230899",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q230899",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q245247",
+   "url": "https://www.wikidata.org/wiki/Q245247",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q245247",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q230492",
+   "url": "https://www.wikidata.org/wiki/Q230492",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q230492",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q459506",
+   "url": "https://www.wikidata.org/wiki/Q459506",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q459506",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q865528",
+   "url": "https://www.wikidata.org/wiki/Q865528",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q865528",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q174570",
+   "url": "https://www.wikidata.org/wiki/Q174570",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q174570",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q192775",
+   "url": "https://www.wikidata.org/wiki/Q192775",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q192775",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q458393",
+   "url": "https://www.wikidata.org/wiki/Q458393",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q458393",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q632891",
+   "url": "https://www.wikidata.org/wiki/Q632891",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q632891",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q201603",
+   "url": "https://www.wikidata.org/wiki/Q201603",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q201603",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1420038",
+   "url": "https://www.wikidata.org/wiki/Q1420038",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1420038",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1049470",
+   "url": "https://www.wikidata.org/wiki/Q1049470",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1049470",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q640694",
+   "url": "https://www.wikidata.org/wiki/Q640694",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q640694",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q598841",
+   "url": "https://www.wikidata.org/wiki/Q598841",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q598841",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q866012",
+   "url": "https://www.wikidata.org/wiki/Q866012",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q866012",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q741082",
+   "url": "https://www.wikidata.org/wiki/Q741082",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q741082",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q273263",
+   "url": "https://www.wikidata.org/wiki/Q273263",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q273263",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q153987",
+   "url": "https://www.wikidata.org/wiki/Q153987",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q153987",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1517021",
+   "url": "https://www.wikidata.org/wiki/Q1517021",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1517021",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q734764",
+   "url": "https://www.wikidata.org/wiki/Q734764",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q734764",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q206702",
+   "url": "https://www.wikidata.org/wiki/Q206702",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q206702",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q336264",
+   "url": "https://www.wikidata.org/wiki/Q336264",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q336264",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q151510",
+   "url": "https://www.wikidata.org/wiki/Q151510",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q151510",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q503473",
+   "url": "https://www.wikidata.org/wiki/Q503473",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q503473",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q39988",
+   "url": "https://www.wikidata.org/wiki/Q39988",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q39988",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1062129",
+   "url": "https://www.wikidata.org/wiki/Q1062129",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1062129",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q587326",
+   "url": "https://www.wikidata.org/wiki/Q587326",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q587326",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q40018",
+   "url": "https://www.wikidata.org/wiki/Q40018",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q40018",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1191132",
+   "url": "https://www.wikidata.org/wiki/Q1191132",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1191132",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q39997",
+   "url": "https://www.wikidata.org/wiki/Q39997",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q39997",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q2302586",
+   "url": "https://www.wikidata.org/wiki/Q2302586",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q2302586",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q157575",
+   "url": "https://www.wikidata.org/wiki/Q157575",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q157575",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q41085",
+   "url": "https://www.wikidata.org/wiki/Q41085",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q41085",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q41497113",
+   "url": "https://www.wikidata.org/wiki/Q41497113",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q41497113",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q185246",
+   "url": "https://www.wikidata.org/wiki/Q185246",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q185246",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q221645",
+   "url": "https://www.wikidata.org/wiki/Q221645",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q221645",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q836805",
+   "url": "https://www.wikidata.org/wiki/Q836805",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q836805",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q28695",
+   "url": "https://www.wikidata.org/wiki/Q28695",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q28695",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q501841",
+   "url": "https://www.wikidata.org/wiki/Q501841",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q501841",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q56403399",
+   "url": "https://www.wikidata.org/wiki/Q56403399",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q56403399",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1068258",
+   "url": "https://www.wikidata.org/wiki/Q1068258",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1068258",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1150437",
+   "url": "https://www.wikidata.org/wiki/Q1150437",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1150437",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q644478",
+   "url": "https://www.wikidata.org/wiki/Q644478",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q644478",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1574185",
+   "url": "https://www.wikidata.org/wiki/Q1574185",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1574185",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1201513",
+   "url": "https://www.wikidata.org/wiki/Q1201513",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1201513",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q432475",
+   "url": "https://www.wikidata.org/wiki/Q432475",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q432475",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q495015",
+   "url": "https://www.wikidata.org/wiki/Q495015",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q495015",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1074103",
+   "url": "https://www.wikidata.org/wiki/Q1074103",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1074103",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q683580",
+   "url": "https://www.wikidata.org/wiki/Q683580",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q683580",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q197543",
+   "url": "https://www.wikidata.org/wiki/Q197543",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q197543",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q525169",
+   "url": "https://www.wikidata.org/wiki/Q525169",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q525169",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1661243",
+   "url": "https://www.wikidata.org/wiki/Q1661243",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1661243",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q782682",
+   "url": "https://www.wikidata.org/wiki/Q782682",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q782682",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1194650",
+   "url": "https://www.wikidata.org/wiki/Q1194650",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1194650",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "university-website",
+   "id": "university-of-havana",
+   "url": "https://www.uh.cu",
+   "status": 0,
+   "error": "timeout",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q665105",
+   "url": "https://www.wikidata.org/wiki/Q665105",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q665105",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1269766",
+   "url": "https://www.wikidata.org/wiki/Q1269766",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1269766",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q858662",
+   "url": "https://www.wikidata.org/wiki/Q858662",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q858662",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1147063",
+   "url": "https://www.wikidata.org/wiki/Q1147063",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1147063",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q204457",
+   "url": "https://www.wikidata.org/wiki/Q204457",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q204457",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q950609",
+   "url": "https://www.wikidata.org/wiki/Q950609",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q950609",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q924265",
+   "url": "https://www.wikidata.org/wiki/Q924265",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q924265",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q486156",
+   "url": "https://www.wikidata.org/wiki/Q486156",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q486156",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q165980",
+   "url": "https://www.wikidata.org/wiki/Q165980",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q165980",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q314536",
+   "url": "https://www.wikidata.org/wiki/Q314536",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q314536",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q689400",
+   "url": "https://www.wikidata.org/wiki/Q689400",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q689400",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q131262",
+   "url": "https://www.wikidata.org/wiki/Q131262",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q131262",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1137665",
+   "url": "https://www.wikidata.org/wiki/Q1137665",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1137665",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q219615",
+   "url": "https://www.wikidata.org/wiki/Q219615",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q219615",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q144488",
+   "url": "https://www.wikidata.org/wiki/Q144488",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q144488",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q31519",
+   "url": "https://www.wikidata.org/wiki/Q31519",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q31519",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q788091",
+   "url": "https://www.wikidata.org/wiki/Q788091",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q788091",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q189441",
+   "url": "https://www.wikidata.org/wiki/Q189441",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q189441",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q209344",
+   "url": "https://www.wikidata.org/wiki/Q209344",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q209344",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q547867",
+   "url": "https://www.wikidata.org/wiki/Q547867",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q547867",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1122926",
+   "url": "https://www.wikidata.org/wiki/Q1122926",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1122926",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q319239",
+   "url": "https://www.wikidata.org/wiki/Q319239",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q319239",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q390287",
+   "url": "https://www.wikidata.org/wiki/Q390287",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q390287",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q896267",
+   "url": "https://www.wikidata.org/wiki/Q896267",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q896267",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q333705",
+   "url": "https://www.wikidata.org/wiki/Q333705",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q333705",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q174158",
+   "url": "https://www.wikidata.org/wiki/Q174158",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q174158",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1193155",
+   "url": "https://www.wikidata.org/wiki/Q1193155",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1193155",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1752043",
+   "url": "https://www.wikidata.org/wiki/Q1752043",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1752043",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1544739",
+   "url": "https://www.wikidata.org/wiki/Q1544739",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1544739",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1463036",
+   "url": "https://www.wikidata.org/wiki/Q1463036",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1463036",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q194445",
+   "url": "https://www.wikidata.org/wiki/Q194445",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q194445",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q6399651",
+   "url": "https://www.wikidata.org/wiki/Q6399651",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q6399651",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q2303765",
+   "url": "https://www.wikidata.org/wiki/Q2303765",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q2303765",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1574578",
+   "url": "https://www.wikidata.org/wiki/Q1574578",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1574578",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1238770",
+   "url": "https://www.wikidata.org/wiki/Q1238770",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1238770",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1169487",
+   "url": "https://www.wikidata.org/wiki/Q1169487",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1169487",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q534643",
+   "url": "https://www.wikidata.org/wiki/Q534643",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q534643",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1360237",
+   "url": "https://www.wikidata.org/wiki/Q1360237",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1360237",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1066492",
+   "url": "https://www.wikidata.org/wiki/Q1066492",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1066492",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1782980",
+   "url": "https://www.wikidata.org/wiki/Q1782980",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1782980",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q2060678",
+   "url": "https://www.wikidata.org/wiki/Q2060678",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q2060678",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1569421",
+   "url": "https://www.wikidata.org/wiki/Q1569421",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1569421",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1150419",
+   "url": "https://www.wikidata.org/wiki/Q1150419",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1150419",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q194223",
+   "url": "https://www.wikidata.org/wiki/Q194223",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q194223",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q586904",
+   "url": "https://www.wikidata.org/wiki/Q586904",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q586904",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q222738",
+   "url": "https://www.wikidata.org/wiki/Q222738",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q222738",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q27621",
+   "url": "https://www.wikidata.org/wiki/Q27621",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q27621",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1129925",
+   "url": "https://www.wikidata.org/wiki/Q1129925",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1129925",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q84151",
+   "url": "https://www.wikidata.org/wiki/Q84151",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q84151",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q270145",
+   "url": "https://www.wikidata.org/wiki/Q270145",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q270145",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q608338",
+   "url": "https://www.wikidata.org/wiki/Q608338",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q608338",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1343885",
+   "url": "https://www.wikidata.org/wiki/Q1343885",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1343885",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q626804",
+   "url": "https://www.wikidata.org/wiki/Q626804",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q626804",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1579397",
+   "url": "https://www.wikidata.org/wiki/Q1579397",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1579397",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1145992",
+   "url": "https://www.wikidata.org/wiki/Q1145992",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1145992",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q3696003",
+   "url": "https://www.wikidata.org/wiki/Q3696003",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q3696003",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q13139758",
+   "url": "https://www.wikidata.org/wiki/Q13139758",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q13139758",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q855730",
+   "url": "https://www.wikidata.org/wiki/Q855730",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q855730",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q534515",
+   "url": "https://www.wikidata.org/wiki/Q534515",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q534515",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q746592",
+   "url": "https://www.wikidata.org/wiki/Q746592",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q746592",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q533235",
+   "url": "https://www.wikidata.org/wiki/Q533235",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q533235",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q506330",
+   "url": "https://www.wikidata.org/wiki/Q506330",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q506330",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q720953",
+   "url": "https://www.wikidata.org/wiki/Q720953",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q720953",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1480421",
+   "url": "https://www.wikidata.org/wiki/Q1480421",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1480421",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q2047109",
+   "url": "https://www.wikidata.org/wiki/Q2047109",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q2047109",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q658192",
+   "url": "https://www.wikidata.org/wiki/Q658192",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q658192",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q498407",
+   "url": "https://www.wikidata.org/wiki/Q498407",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q498407",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q2783344",
+   "url": "https://www.wikidata.org/wiki/Q2783344",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q2783344",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q32746",
+   "url": "https://www.wikidata.org/wiki/Q32746",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q32746",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q588239",
+   "url": "https://www.wikidata.org/wiki/Q588239",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q588239",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q196559",
+   "url": "https://www.wikidata.org/wiki/Q196559",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q196559",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q675848",
+   "url": "https://www.wikidata.org/wiki/Q675848",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q675848",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q43406",
+   "url": "https://www.wikidata.org/wiki/Q43406",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q43406",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q59668",
+   "url": "https://www.wikidata.org/wiki/Q59668",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q59668",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q240631",
+   "url": "https://www.wikidata.org/wiki/Q240631",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q240631",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q31392",
+   "url": "https://www.wikidata.org/wiki/Q31392",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q31392",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1377",
+   "url": "https://www.wikidata.org/wiki/Q1377",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1377",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q426045",
+   "url": "https://www.wikidata.org/wiki/Q426045",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q426045",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1520608",
+   "url": "https://www.wikidata.org/wiki/Q1520608",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1520608",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q2096604",
+   "url": "https://www.wikidata.org/wiki/Q2096604",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q2096604",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q610253",
+   "url": "https://www.wikidata.org/wiki/Q610253",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q610253",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q557597",
+   "url": "https://www.wikidata.org/wiki/Q557597",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q557597",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q737835",
+   "url": "https://www.wikidata.org/wiki/Q737835",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q737835",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q493141",
+   "url": "https://www.wikidata.org/wiki/Q493141",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q493141",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q837320",
+   "url": "https://www.wikidata.org/wiki/Q837320",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q837320",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q19888178",
+   "url": "https://www.wikidata.org/wiki/Q19888178",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q19888178",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q261506",
+   "url": "https://www.wikidata.org/wiki/Q261506",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q261506",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q37008",
+   "url": "https://www.wikidata.org/wiki/Q37008",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q37008",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1305486",
+   "url": "https://www.wikidata.org/wiki/Q1305486",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1305486",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1474624",
+   "url": "https://www.wikidata.org/wiki/Q1474624",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1474624",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1633799",
+   "url": "https://www.wikidata.org/wiki/Q1633799",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1633799",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1349150",
+   "url": "https://www.wikidata.org/wiki/Q1349150",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1349150",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1709572",
+   "url": "https://www.wikidata.org/wiki/Q1709572",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1709572",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1808326",
+   "url": "https://www.wikidata.org/wiki/Q1808326",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1808326",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q3273657",
+   "url": "https://www.wikidata.org/wiki/Q3273657",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q3273657",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q1707779",
+   "url": "https://www.wikidata.org/wiki/Q1707779",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q1707779",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q469476",
+   "url": "https://www.wikidata.org/wiki/Q469476",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q469476",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q948720",
+   "url": "https://www.wikidata.org/wiki/Q948720",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q948720",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q262760",
+   "url": "https://www.wikidata.org/wiki/Q262760",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q262760",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q273626",
+   "url": "https://www.wikidata.org/wiki/Q273626",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q273626",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q258464",
+   "url": "https://www.wikidata.org/wiki/Q258464",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q258464",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q854280",
+   "url": "https://www.wikidata.org/wiki/Q854280",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q854280",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:reference",
+   "id": "wd-Q651233",
+   "url": "https://www.wikidata.org/wiki/Q651233",
+   "status": 200,
+   "finalUrl": "https://www.wikidata.org/wiki/Q651233",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "sch-nl",
+   "url": "https://www.studyinnl.org/finances/nl-scholarship",
+   "status": 200,
+   "finalUrl": "https://www.studyinnl.org/finances/nl-scholarship",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "sch-sh",
+   "url": "https://stipendiumhungaricum.hu/",
+   "status": 200,
+   "finalUrl": "https://stipendiumhungaricum.hu/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "sch-turkiye",
+   "url": "https://www.turkiyeburslari.gov.tr/en",
+   "status": 200,
+   "finalUrl": "https://www.turkiyeburslari.gov.tr/en",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "sch-schwarzman",
+   "url": "https://www.schwarzmanscholars.org/admissions/",
+   "status": 200,
+   "finalUrl": "https://www.schwarzmanscholars.org/admissions/",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "sch-eiffel",
+   "url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+   "status": 200,
+   "finalUrl": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "sch-rotary",
+   "url": "https://www.rotary.org/en/our-programs/peace-fellowships",
+   "status": 429,
+   "finalUrl": "https://www.rotary.org/en/our-programs/peace-fellowships",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "sch-swiss",
+   "url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+   "status": 200,
+   "finalUrl": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "sch-pearson",
+   "url": "https://future.utoronto.ca/pearson/about/",
+   "status": 200,
+   "finalUrl": "https://future.utoronto.ca/pearson-scholarships",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "sch-vanier",
+   "url": "https://www.vanier.gc.ca/en/home-accueil.html",
+   "status": 200,
+   "finalUrl": "https://vanier.gc.ca/en/home-accueil.html",
+   "checkedOn": "2026-11-30"
+  },
+  {
+   "kind": "source:official",
+   "id": "sch-chevening",
+   "url": "https://www.chevening.org/scholarships/",
+   "status": 200,
+   "finalUrl": "https://www.chevening.org/scholarships/",
+   "checkedOn": "2026-11-30"
+  }
+ ]
+}

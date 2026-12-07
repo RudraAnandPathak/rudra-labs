@@ -1,0 +1,12 @@
+[
+  {
+    "id": "ntu-pl-main",
+    "universityId": "ntu",
+    "name": "NTU main campus (reference point)",
+    "category": "campus",
+    "lat": 1.344722222,
+    "lng": 103.681388888,
+    "description": "Single reference coordinate from Wikidata. Individual buildings, halls and facilities are not mapped yet.",
+    "sourceId": "wd-Q721064"
+  }
+]

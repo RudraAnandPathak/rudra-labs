@@ -1,0 +1,4 @@
+# Copy to .dev.vars for local `wrangler pages dev`. Never commit .dev.vars.
+GEMINI_API_KEY=
+# Local end-to-end tests point this at a stand-in service (see tests/e2e/gemini-stub.ts)
+# GEMINI_BASE_URL=http://localhost:8790/v1beta

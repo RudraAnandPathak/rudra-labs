@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universe Atlas · Rudra Labs</title>
+  <meta name="theme-color" content="#02030a" />
+  <meta name="description" content="Universe Atlas: explore beyond what you know. A 3D atlas, guided journeys, exoplanet lab, computed sky and live NASA feeds. Developed by Rudra Labs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <div id="app"></div>
+  <div id="fade"></div>
+
+  <header class="brand" role="button" tabindex="0" aria-label="Open the Explore menu">
+    <div class="logo" aria-hidden="true"><span></span></div>
+    <div>
+      <h1>Universe Atlas</h1>
+      <p>a Rudra Labs project</p>
+    </div>
+  </header>
+
+  <nav id="topnav" aria-label="Explore and search">
+    <button id="menu-btn" class="ghost-btn" type="button">☰ Explore</button>
+    <div class="search-box">
+      <input id="search" type="search" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list" placeholder="Search the universe   ( / )" aria-label="Search objects, missions, journeys and tools" autocomplete="off" />
+      <ul id="search-results" role="listbox" hidden></ul>
+    </div>
+    <button id="back-pos" class="ghost-btn" type="button" hidden>↩ Previous position</button>
+  </nav>
+
+  <main id="view" class="view" tabindex="-1" hidden></main>
+  <div id="jplayer" hidden></div>
+  <div id="coach" hidden></div>
+  <p id="gl-note" class="gl-note" role="status" hidden>3D graphics are not available on this device. All other features work.</p>
+
+  <button id="help-btn" class="icon-btn round" type="button" aria-label="How to navigate">?</button>
+  <button id="list-toggle" class="ghost-btn" type="button">☰ Objects</button>
+
+  <aside id="sidebar" aria-label="Objects in view">
+    <p class="side-title">In this view</p>
+    <nav id="object-list"></nav>
+  </aside>
+
+  <section id="info" aria-live="polite"></section>
+
+  <div id="time" class="glass" hidden>
+    <div class="time-row">
+      <button id="play" class="icon-btn" type="button">❚❚</button>
+      <div>
+        <p class="time-label">Simulated date</p>
+        <p id="sim-date">—</p>
+      </div>
+      <button id="today" class="ghost-btn small" type="button">Today</button>
+    </div>
+    <div id="speeds"></div>
+  </div>
+
+  <footer class="scale-bar">
+    <div id="scale-tabs" role="tablist" aria-label="Zoom level"></div>
+    <p id="scale-caption"></p>
+  </footer>
+
+  <div id="help" role="dialog" aria-label="How to navigate">
+    <div class="help-card glass">
+      <div class="info-head"><h2>Navigate</h2><button class="icon-btn" type="button" data-close aria-label="Close">✕</button></div>
+      <ul class="keys">
+        <li><kbd>Drag</kbd> rotate the view</li>
+        <li><kbd>Scroll</kbd> / <kbd>Pinch</kbd> zoom</li>
+        <li><kbd>Right-drag</kbd> / <kbd>Two fingers</kbd> pan</li>
+        <li><kbd>Click</kbd> a label or object to fly to it</li>
+        <li><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> switch zoom level</li>
+        <li><kbd>Space</kbd> pause / play time</li>
+        <li><kbd>Esc</kbd> back to overview</li>
+        <li><kbd>/</kbd> search everything</li>
+      </ul>
+      <p class="hint">Real figures come from NASA and ESA reference data. The 3D views are compressed models: real distances are far too vast to show to scale.</p>
+    </div>
+  </div>
+
+  <div id="intro">
+    <div class="intro-inner">
+      <p class="eyebrow">Developed by Rudra Labs · Project 01</p>
+      <h2>Universe<br />Atlas</h2>
+      <p class="tagline">Explore Beyond What You Know.</p>
+      <p class="lede">Fly from the Sun through the Milky Way to the Local Group, then go deeper: guided journeys, an exoplanet lab, a live sky, NASA feeds and a cosmic time machine. Every figure is sourced.</p>
+      <button id="begin" class="primary-btn" type="button">Begin exploring</button>
+      <div class="journey" aria-hidden="true">
+        <span>Solar System</span><i></i><span>Milky Way</span><i></i><span>Local Group</span><i></i><span>Beyond</span>
+      </div>
+    </div>
+  </div>
+
+  <noscript><p style="position:fixed;inset:auto 16px 16px;padding:12px;background:#0a0d1a;color:#e9eefc;border-radius:12px;z-index:20">Universe Atlas needs JavaScript to run.</p></noscript>
+  <script type="module" src="/src/app.js"></script>
+</body>
+</html>

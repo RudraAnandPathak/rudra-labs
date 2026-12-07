@@ -1,0 +1,18 @@
+name = "samvidhaan-setu"
+compatibility_date = "2025-09-01"
+pages_build_output_dir = "dist"
+
+# Workers AI binding used by functions/api/ask.ts. Without it the site still works and
+# Samvidhaan Says returns source passages only.
+[ai]
+binding = "AI"
+
+[vars]
+# Optional override. Pick a model listed for your plan in the Cloudflare Workers AI docs.
+AI_MODEL = "@cf/google/gemma-4-26b-a4b-it"
+# Gemini (primary provider). The key is a SECRET, never put it in this file:
+#   npx wrangler pages secret put GEMINI_API_KEY --project-name samvidhaan-setu
+# Model is configurable; check Google's models page for current codes before deploying.
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+# Order tried per request. Remove "gemini" to run on Workers AI only.
+AI_PROVIDER_ORDER = "gemini,workers-ai"

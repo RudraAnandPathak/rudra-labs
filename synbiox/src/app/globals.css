@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #080d1b;
+  --color-deep: #101a30;
+  --color-deep-2: #16223d;
+  --color-line: #22304f;
+  --color-cyan: #00d5ff;
+  --color-violet: #865dff;
+  --color-soft: #f4f7fc;
+  --color-muted: #8793a8;
+  --color-ok: #3ddc97;
+  --color-warn: #ffb547;
+  --color-danger: #ff6b81;
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-newsreader), Georgia, serif;
+  --font-mono: var(--font-mono-face), ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  background: var(--color-navy);
+  color: var(--color-soft);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.55;
+  min-height: 100vh;
+}
+
+/* Fine scientific grid used on large surfaces only */
+.sci-grid {
+  background-image:
+    linear-gradient(rgba(135, 147, 168, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(135, 147, 168, 0.07) 1px, transparent 1px),
+    linear-gradient(rgba(135, 147, 168, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(135, 147, 168, 0.035) 1px, transparent 1px);
+  background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+}
+
+.atmosphere {
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgba(134, 93, 255, 0.16), transparent 60%),
+    radial-gradient(900px 500px at -10% 30%, rgba(0, 213, 255, 0.09), transparent 60%),
+    var(--color-navy);
+}
+
+.glass {
+  background: rgba(16, 26, 48, 0.62);
+  backdrop-filter: blur(14px) saturate(1.2);
+  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  border: 1px solid rgba(135, 147, 168, 0.16);
+}
+
+/* AI-generated content is always violet-edged; live data is cyan-edged. */
+.ai-surface {
+  border-left: 2px solid var(--color-violet);
+  background: linear-gradient(90deg, rgba(134, 93, 255, 0.09), rgba(134, 93, 255, 0.02) 60%, transparent);
+}
+
+.reading {
+  font-family: var(--font-serif);
+  font-size: 1.06rem;
+  line-height: 1.7;
+  max-width: 72ch;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-cyan);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+::selection {
+  background: rgba(0, 213, 255, 0.3);
+}
+
+.scrollbar-thin::-webkit-scrollbar { width: 8px; height: 8px; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: #22304f; border-radius: 8px; }
+
+@keyframes shimmer {
+  from { background-position: -400px 0; }
+  to { background-position: 400px 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, #131f39 0%, #1b2a4a 50%, #131f39 100%);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s linear infinite;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

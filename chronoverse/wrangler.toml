@@ -1,0 +1,5 @@
+name = "chronoverse"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-11-01"
+# Secret (never commit): npx wrangler pages secret put GEMINI_API_KEY --project-name chronoverse
+# Optional variable: GEMINI_MODEL (default gemini-3.6-flash)

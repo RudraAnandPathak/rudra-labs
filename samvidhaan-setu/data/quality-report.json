@@ -1,0 +1,334 @@
+{
+  "generatedAt": "2026-11-27T10:35:50.392Z",
+  "articlesParsed": 486,
+  "inForce": 467,
+  "omittedOrRepealed": 19,
+  "emptyText": [],
+  "noHeading": [],
+  "fusedSplitWords": 353,
+  "stillSuspiciousBreaks": [
+    {
+      "before": "ut of State funds or dedicated",
+      "fragment": "to the use of the ge"
+    },
+    {
+      "before": "t being a military or academic",
+      "fragment": "distinction, shall b"
+    },
+    {
+      "before": "l be compelled to be a witness",
+      "fragment": "against himself."
+    },
+    {
+      "before": "sons professing the Sikh, Jain",
+      "fragment": "a"
+    },
+    {
+      "before": "institution or in any premises",
+      "fragment": "attached thereto unl"
+    },
+    {
+      "before": " part thereof having a distinc",
+      "fragment": "t"
+    },
+    {
+      "before": "exploitation and against moral",
+      "fragment": "and material abandon"
+    },
+    {
+      "before": "nemployment, old age, sickness",
+      "fragment": "and disablement, and"
+    },
+    {
+      "before": "eps for preserving and improvi",
+      "fragment": "ng"
+    },
+    {
+      "before": "ows and calves and other milch",
+      "fragment": "and draught cattle."
+    },
+    {
+      "before": "tate to protect every monument",
+      "fragment": "or place or object o"
+    },
+    {
+      "before": "f one thousand in the quotient",
+      "fragment": "obtained by dividing"
+    },
+    {
+      "before": " amendments which are admissib",
+      "fragment": "le"
+    },
+    {
+      "before": " district judge after he becam",
+      "fragment": "e an"
+    },
+    {
+      "before": "xpedient so to do for the ends",
+      "fragment": "of justice, transfer"
+    },
+    {
+      "before": "time within which applications",
+      "fragment": "to the Court for suc"
+    },
+    {
+      "before": "he Governor shall be allocated",
+      "fragment": "among the States in "
+    },
+    {
+      "before": "uivalent to that of a graduate",
+      "fragment": "of any such universi"
+    },
+    {
+      "before": "ections under the said subclau",
+      "fragment": "ses and under sub-cl"
+    },
+    {
+      "before": "thstanding that it is discover",
+      "fragment": "ed"
+    },
+    {
+      "before": "horising the High Court to dea",
+      "fragment": "l"
+    },
+    {
+      "before": ", in his opinion, is so urgent",
+      "fragment": "that it is necessary"
+    },
+    {
+      "before": "may, having regard to the size",
+      "fragment": "of the area and the "
+    },
+    {
+      "before": " of employment in nonagricultu",
+      "fragment": "ral activities, the "
+    },
+    {
+      "before": "nciples of levy, apportionment",
+      "fragment": "of Goods and Service"
+    },
+    {
+      "before": "lish a mechanism to adjudicate",
+      "fragment": "any dispute —"
+    },
+    {
+      "before": "y inter-State river or riverva",
+      "fragment": "lley."
+    },
+    {
+      "before": "of the Union or of an allIndia",
+      "fragment": "service or holds any"
+    },
+    {
+      "before": "or some reason, to be recorded",
+      "fragment": "by that authority in"
+    },
+    {
+      "before": " office, be ineligible for rea",
+      "fragment": "ppointment to that o"
+    },
+    {
+      "before": " reasons for such nonacceptanc",
+      "fragment": "e to be laid before "
+    },
+    {
+      "before": "tion, welfare and socioeconomi",
+      "fragment": "c development of the"
+    },
+    {
+      "before": "rsons belonging to the nonHind",
+      "fragment": "i speaking areas in "
+    },
+    {
+      "before": "expressions used in Hindustani",
+      "fragment": "and in the other lan"
+    },
+    {
+      "before": " canons of financial propriety",
+      "fragment": "as may be specified "
+    },
+    {
+      "before": "in the second proviso to subcl",
+      "fragment": "ause (d) of that cla"
+    },
+    {
+      "before": "t parts of the State and allot",
+      "fragment": "in accordance with s"
+    },
+    {
+      "before": "ileges to which the GovernorGe",
+      "fragment": "neral and the Govern"
+    },
+    {
+      "before": "region)”, shall have perpetual",
+      "fragment": "succession and a com"
+    },
+    {
+      "before": "es, paddy fields, markets, tow",
+      "fragment": "ns, etc. (not of"
+    }
+  ],
+  "schedules": 12,
+  "parts": [
+    {
+      "id": "I",
+      "title": "THE UNION AND ITS TERRITORY",
+      "n": 5
+    },
+    {
+      "id": "II",
+      "title": "CITIZENSHIP",
+      "n": 7
+    },
+    {
+      "id": "III",
+      "title": "FUNDAMENTAL RIGHTS",
+      "n": 30
+    },
+    {
+      "id": "IV",
+      "title": "DIRECTIVE PRINCIPLES OF STATE POLICY",
+      "n": 20
+    },
+    {
+      "id": "IVA",
+      "title": "FUNDAMENTAL DUTIES",
+      "n": 1
+    },
+    {
+      "id": "V",
+      "title": "THE UNION",
+      "n": 107
+    },
+    {
+      "id": "VI",
+      "title": "THE STATES",
+      "n": 89
+    },
+    {
+      "id": "VII",
+      "title": "by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch.",
+      "n": 0
+    },
+    {
+      "id": "VIII",
+      "title": "THE UNION TERRITORIES",
+      "n": 8
+    },
+    {
+      "id": "IX",
+      "title": "THE PANCHAYATS",
+      "n": 16
+    },
+    {
+      "id": "IXA",
+      "title": "THE MUNICIPALITIES",
+      "n": 18
+    },
+    {
+      "id": "IXB",
+      "title": "",
+      "n": 12
+    },
+    {
+      "id": "X",
+      "title": "THE SCHEDULED AND TRIBAL AREAS",
+      "n": 2
+    },
+    {
+      "id": "XI",
+      "title": "RELATIONS BETWEEN THE UNION AND THE STATES",
+      "n": 22
+    },
+    {
+      "id": "XII",
+      "title": "FINANCE, PROPERTY, CONTRACTS AND SUITS",
+      "n": 41
+    },
+    {
+      "id": "XIII",
+      "title": "TRADE, COMMERCE AND INTERCOURSE WITHIN THE TERRITORY OF INDIA",
+      "n": 7
+    },
+    {
+      "id": "XIV",
+      "title": "SERVICES UNDER THE UNION AND THE STATES",
+      "n": 17
+    },
+    {
+      "id": "XIVA",
+      "title": "TRIBUNALS",
+      "n": 2
+    },
+    {
+      "id": "XV",
+      "title": "ELECTIONS",
+      "n": 7
+    },
+    {
+      "id": "XVI",
+      "title": "SPECIAL PROVISIONS RELATING TO CERTAIN CLASSES",
+      "n": 16
+    },
+    {
+      "id": "XVII",
+      "title": "OFFICIAL LANGUAGE",
+      "n": 11
+    },
+    {
+      "id": "XVIII",
+      "title": "EMERGENCY PROVISIONS",
+      "n": 10
+    },
+    {
+      "id": "XIX",
+      "title": "MISCELLANEOUS",
+      "n": 10
+    },
+    {
+      "id": "XX",
+      "title": "AMENDMENT OF THE CONSTITUTION",
+      "n": 1
+    },
+    {
+      "id": "XXI",
+      "title": "TEMPORARY, TRANSITIONAL AND SPECIAL PROVISIONS",
+      "n": 23
+    },
+    {
+      "id": "XXII",
+      "title": "SHORT TITLE, COMMENCEMENT, AUTHORITATIVE TEXT IN HINDI AND REPEALS",
+      "n": 4
+    }
+  ],
+  "crossCheck": {
+    "compared": 42,
+    "below95": [
+      {
+        "art": "2A",
+        "similarity": 0
+      },
+      {
+        "art": "3",
+        "similarity": 0.827
+      },
+      {
+        "art": "31",
+        "similarity": 0
+      },
+      {
+        "art": "31A",
+        "similarity": 0.792
+      },
+      {
+        "art": "31D",
+        "similarity": 0
+      },
+      {
+        "art": "32A",
+        "similarity": 0
+      }
+    ],
+    "minSimilarity": 0
+  }
+}

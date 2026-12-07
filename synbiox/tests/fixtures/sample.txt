@@ -1,0 +1,3 @@
+Neurons communicate through synapses.
+
+Action potentials propagate along axons via voltage-gated sodium channels.

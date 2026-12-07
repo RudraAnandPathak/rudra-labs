@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@import "@fontsource-variable/newsreader";
+@import "@fontsource-variable/inter-tight";
+@import "@fontsource-variable/jetbrains-mono";
+
+@theme {
+  --color-void: #050712;
+  --color-ink: #080b1c;
+  --color-panel: #0d1128;
+  --color-panel2: #121735;
+  --color-line: #1f2650;
+  --color-line2: #2d366b;
+  --color-silver: #c8d0e6;
+  --color-bright: #f0f3ff;
+  --color-mute: #8189ad;
+  --color-dim: #5a6290;
+  --color-violet: #8b5cf6;
+  --color-violet2: #a78bfa;
+  --color-cyan: #22d3ee;
+  --color-cyan2: #67e8f9;
+  --color-amber: #fbbf24;
+  --color-rose: #fb7185;
+  --font-serif: "Newsreader Variable", Georgia, serif;
+  --font-sans: "Inter Tight Variable", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+}
+
+html { background: var(--color-void); color: var(--color-silver); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; scroll-behavior: smooth; }
+body { margin: 0; min-height: 100vh; background:
+  radial-gradient(1200px 600px at 78% -10%, rgba(139,92,246,.14), transparent 60%),
+  radial-gradient(900px 500px at 5% 8%, rgba(34,211,238,.07), transparent 60%), var(--color-void); }
+::selection { background: rgba(139,92,246,.45); color: #fff; }
+h1, h2, h3 { font-family: var(--font-serif); color: var(--color-bright); letter-spacing: -0.01em; font-weight: 500; }
+a { color: var(--color-cyan2); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--color-cyan); outline-offset: 2px; border-radius: 4px; }
+.mono { font-family: var(--font-mono); }
+@layer components {
+.eyebrow { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--color-violet2); }
+.panel { background: linear-gradient(180deg, rgba(18,23,53,.85), rgba(13,17,40,.9)); border: 1px solid var(--color-line); border-radius: 14px; }
+.btn { white-space: nowrap; display: inline-flex; align-items: center; gap: .5rem; padding: .5rem .95rem; border-radius: 10px; font-size: 14px; font-weight: 500; border: 1px solid var(--color-line2); background: var(--color-panel2); color: var(--color-bright); cursor: pointer; transition: border-color .15s, background .15s; }
+.btn:hover { border-color: var(--color-violet2); background: #181e47; text-decoration: none; }
+.btn-primary { background: linear-gradient(135deg, #7c4dff, #5b3ee6); border-color: #8b6cff; }
+.btn-primary:hover { background: linear-gradient(135deg, #8b5cf6, #6d4cff); }
+.btn[disabled] { opacity: .5; cursor: not-allowed; }
+.input { width: 100%; background: #0a0e24; border: 1px solid var(--color-line2); color: var(--color-bright); border-radius: 10px; padding: .55rem .8rem; font-size: 14px; }
+.input::placeholder { color: var(--color-dim); }
+.input:focus { outline: none; border-color: var(--color-violet2); box-shadow: 0 0 0 3px rgba(139,92,246,.2); }
+.chip { display: inline-flex; align-items: center; gap: .35rem; padding: .15rem .55rem; border-radius: 999px; border: 1px solid var(--color-line2); font-size: 12px; color: var(--color-silver); background: rgba(18,23,53,.7); }
+.chip-on { border-color: var(--color-violet2); background: rgba(139,92,246,.2); color: #fff; }
+}
+table.data { width: 100%; border-collapse: collapse; font-size: 13px; }
+table.data th { text-align: left; font-weight: 500; color: var(--color-mute); font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; padding: .5rem .6rem; border-bottom: 1px solid var(--color-line2); }
+table.data td { padding: .55rem .6rem; border-bottom: 1px solid var(--color-line); vertical-align: top; }
+mark.hit { background: rgba(34,211,238,.18); color: var(--color-cyan2); border-radius: 3px; padding: 0 2px; }
+.scroll-thin::-webkit-scrollbar { width: 8px; height: 8px } .scroll-thin::-webkit-scrollbar-thumb { background: var(--color-line2); border-radius: 8px }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+@keyframes pulse-dot { 0%,100% { opacity: .35 } 50% { opacity: 1 } }
+.pulse { animation: pulse-dot 1.4s infinite; }

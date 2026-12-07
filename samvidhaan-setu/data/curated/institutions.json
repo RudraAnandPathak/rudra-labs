@@ -1,0 +1,15 @@
+[
+{"id":"supreme-court","name":"Supreme Court of India","what":"Highest court; guardian of Fundamental Rights; final interpreter of the Constitution.","articles":["124","131","132","136","141","142"],"url":"https://www.sci.gov.in"},
+{"id":"high-courts","name":"High Courts","what":"Highest court in each State or group of States; can issue writs under Article 226.","articles":["214","226","227"],"url":null},
+{"id":"parliament","name":"Parliament of India","what":"President, Lok Sabha and Rajya Sabha; makes Union laws and can amend the Constitution.","articles":["79","80","81","245"],"url":"https://sansad.in"},
+{"id":"eci","name":"Election Commission of India","what":"Conducts elections to Parliament, State legislatures and the offices of President and Vice-President.","articles":["324","325","326"],"url":"https://eci.gov.in"},
+{"id":"cag","name":"Comptroller and Auditor General","what":"Audits the accounts of the Union and States.","articles":["148","149","150"],"url":"https://cag.gov.in"},
+{"id":"upsc","name":"Union Public Service Commission","what":"Conducts recruitment examinations for Union services.","articles":["315","320"],"url":"https://upsc.gov.in"},
+{"id":"finance-commission","name":"Finance Commission","what":"Recommends how tax revenue is shared between Union and States.","articles":["280"],"url":null},
+{"id":"nhrc","name":"National Human Rights Commission","what":"Statutory body under the Protection of Human Rights Act, 1993.","articles":["21"],"url":"https://nhrc.nic.in"},
+{"id":"nalsa","name":"National Legal Services Authority","what":"Provides free legal aid under the Legal Services Authorities Act, 1987.","articles":["39A"],"url":"https://nalsa.gov.in"},
+{"id":"cic","name":"Central Information Commission","what":"Hears second appeals and complaints under the Right to Information Act, 2005.","articles":["19"],"url":"https://cic.gov.in"},
+{"id":"panchayats","name":"Panchayats and Municipalities","what":"Local self-government bodies under Parts IX and IX-A.","articles":["243","243Q"],"url":null},
+{"id":"governor","name":"Governor","what":"Constitutional head of a State, appointed by the President.","articles":["153","154","163","164"],"url":null},
+{"id":"nclt-tribunals","name":"Tribunals","what":"Specialised bodies for specific disputes; Part XIV-A permits tribunals.","articles":["323A","323B"],"url":null}
+]

@@ -1,0 +1,4 @@
+# Copy to .dev.vars for local development (never commit .dev.vars)
+GEMINI_API_KEY=your-key-from-aistudio.google.com
+# Optional: point at the offline mock (node scripts/mock-celestrak.mjs) instead of celestrak.org
+# CELESTRAK_BASE=http://127.0.0.1:8790

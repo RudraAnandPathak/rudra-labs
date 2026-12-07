@@ -1,0 +1,502 @@
+{
+ "schema": 2,
+ "build": {
+  "id": "r3",
+  "label": "Release 3 — 2026-11-25",
+  "generatedAt": "2026-11-25T09:37:13Z",
+  "generator": "scripts/data/build_data.py",
+  "python": "3.13.18"
+ },
+ "counts": {
+  "cities": 460,
+  "fromWikipediaList": 339,
+  "coverageAdditions": 41,
+  "onboardedFromCensus": 80,
+  "statesAndUts": 36,
+  "observations": 4965,
+  "byIndicator": {
+   "area_km2": 775,
+   "elevation_m": 796,
+   "location": 1152,
+   "pop_2001": 798,
+   "pop_2011": 1444
+  },
+  "bySource": {
+   "census-a04-2011": 1363,
+   "wikidata": 1331,
+   "geonames": 1301,
+   "wp-cities-list": 970
+  },
+  "withWikidata": 378,
+  "withGeonames": 435,
+  "withoutGeonames": 25
+ },
+ "keys": {
+  "c": "city id",
+  "i": "indicator",
+  "v": "value",
+  "y": "reference year (null = not stated by the source)",
+  "s": "source id",
+  "l": "locator inside the source",
+  "r": "raw text as read",
+  "u": "upstream reference stated by the source",
+  "n": "note"
+ },
+ "rejected": [
+  {
+   "city": "leh",
+   "ind": "area_km2",
+   "src": "wikidata",
+   "value": 45110.0,
+   "reason": "outside plausible range 0.05..15000"
+  }
+ ],
+ "warnings": [
+  "maunath-bhanjan: linked GeoNames record 1263309 (Mau) lies in a different state; link ignored",
+  "mahbubnagar: state changed andhra-pradesh -> telangana (GeoNames + Wikidata agree)",
+  "Census A-04 I: 1 source rows break the one-row-per-census-year layout and were left out (worksheet rows [13139])",
+  "Census A-04 II: 1 source rows break the one-row-per-census-year layout and were left out (worksheet rows [7469])"
+ ],
+ "raw": {
+  "wikipedia/list.wikitext": {
+   "url": "https://en.wikipedia.org/w/index.php?title=List_of_cities_in_India_by_population&action=raw",
+   "retrievedAt": "2026-11-24T17:51:53Z",
+   "bytes": 88837,
+   "sha256": "0627954b4f375d2f2f08621ce83fffeedb1baa2270d440cfa2e1ac60149db608",
+   "lastModified": "Thu, 12 Nov 2026 17:34:58 GMT",
+   "revisionId": 1385294039
+  },
+  "wikipedia/list.html": {
+   "url": "https://en.wikipedia.org/wiki/List_of_cities_in_India_by_population",
+   "retrievedAt": "2026-11-24T00:16:17Z",
+   "bytes": 1085566,
+   "sha256": "9898be2234b4b1c37ee0abbb5a014d7ce2b9696f4f4b2a48e6489cdcbcd98799",
+   "lastModified": "Tue, 17 Nov 2026 19:30:02 GMT"
+  },
+  "geonames/IN.zip": {
+   "url": "https://download.geonames.org/export/dump/IN.zip",
+   "retrievedAt": "2026-11-24T17:51:53Z",
+   "bytes": 15755141,
+   "sha256": "baceff0ced45f6b0e7898d1dc7ec4b5e5b3e5848399531aaf05e1fab778ae34d",
+   "lastModified": "Tue, 24 Nov 2026 02:51:10 GMT"
+  },
+  "geonames/admin1CodesASCII.txt": {
+   "url": "https://download.geonames.org/export/dump/admin1CodesASCII.txt",
+   "retrievedAt": "2026-11-24T17:51:55Z",
+   "bytes": 151571,
+   "sha256": "2e4867f5397acb056ea26377601b57af37cb4c81399770225018e9e439e91ad3",
+   "lastModified": "Tue, 24 Nov 2026 02:55:25 GMT"
+  },
+  "geonames/readme.txt": {
+   "url": "https://download.geonames.org/export/dump/readme.txt",
+   "retrievedAt": "2026-11-24T17:51:56Z",
+   "bytes": 8843,
+   "sha256": "b1957379b6c1242c700c98ac9a8aa0a09f56c3c0a50ee72175527005f48ef2c5",
+   "lastModified": "Tue, 24 Nov 2026 02:45:54 GMT"
+  },
+  "who/aqg2021.pdf": {
+   "url": "https://iris.who.int/server/api/core/bitstreams/551b515e-2a32-4e1a-a58c-cdaecd395b19/content",
+   "retrievedAt": "2026-11-24T17:54:47Z",
+   "bytes": 7321751,
+   "sha256": "32f3bf1470e20803decb63ab1ee5babf289b4182bc8af94d62b7a5b998642353",
+   "lastModified": "Thu, 18 Sep 2025 12:53:52 GMT"
+  },
+  "naaqs/leap.html": {
+   "url": "https://leap.unep.org/en/akn/in/act/2009/b-29016-20-90-pci-l/eng%402009-11-18",
+   "retrievedAt": "2026-11-24T17:58:44Z",
+   "bytes": 75907,
+   "sha256": "525b79b101139bc6e08ac365d3a42d164a23b296f6f239ec2f70acd4dc4c855c",
+   "lastModified": "Tue, 24 Nov 2026 17:56:07 GMT"
+  },
+  "census/CLASS_I.xlsx": {
+   "url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "retrievedAt": "2026-11-25T09:10:06Z",
+   "bytes": 1815173,
+   "sha256": "8ab1bafd6e49aec4a6b2709398dbdeaab2b53bc369a53e62eacac601647a58dd",
+   "lastModified": null
+  },
+  "census/CLASS_II.xlsx": {
+   "url": "https://censusindia.gov.in/nada/index.php/catalog/42877/download/46545/CLASS_II.xlsx",
+   "retrievedAt": "2026-11-25T09:10:13Z",
+   "bytes": 675317,
+   "sha256": "88a4cede8d3697e44f1f8df0df7a01d4ed1e6612d5c85ac85999a94802723a98",
+   "lastModified": null
+  },
+  "census/CLASS_III.xlsx": {
+   "url": "https://censusindia.gov.in/nada/index.php/catalog/42878/download/46546/CLASS_III.xlsx",
+   "retrievedAt": "2026-11-25T09:10:16Z",
+   "bytes": 1267508,
+   "sha256": "e39cba325861f06ba9f343dba8da7c6a04da93afc62c6acfd934066f01aaf188",
+   "lastModified": null
+  },
+  "census/CLASS_IV.xlsx": {
+   "url": "https://censusindia.gov.in/nada/index.php/catalog/42879/download/46547/CLASS_IV.xlsx",
+   "retrievedAt": "2026-11-25T09:10:22Z",
+   "bytes": 817794,
+   "sha256": "8a34043e9fb6f18cb8facd75884fce67f9a96fc1e79c1bf8b65c1ddcce5e9556",
+   "lastModified": null
+  },
+  "census/CLASS_V.xlsx": {
+   "url": "https://censusindia.gov.in/nada/index.php/catalog/42880/download/46548/CLASS_V.xlsx",
+   "retrievedAt": "2026-11-25T09:10:25Z",
+   "bytes": 498788,
+   "sha256": "3414a6decf18709277e159c5e3a95f8ab75ed0dc65f09e0a27731bfda280ce81",
+   "lastModified": null
+  },
+  "census/CLASS_VI.xlsx": {
+   "url": "https://censusindia.gov.in/nada/index.php/catalog/42881/download/46549/CLASS_VI.xlsx",
+   "retrievedAt": "2026-11-25T09:10:28Z",
+   "bytes": 135403,
+   "sha256": "a35f7041eff8665ff226fb63bf5638b2f1c2b1be23b8e481eabb33d3eccfbc98",
+   "lastModified": null
+  },
+  "geonames/admin2Codes.txt": {
+   "url": "https://download.geonames.org/export/dump/admin2Codes.txt",
+   "retrievedAt": "2026-11-25T09:18:24Z",
+   "bytes": 2371539,
+   "sha256": "d06471ff728a59dd494cb84d7c6512719f53f84e5694d1e6275590745a35e42d",
+   "lastModified": null
+  }
+ },
+ "overrides": {
+  "rows": 0,
+  "files": {
+   "sources.json": "7cf4e9cabfbc6d9a5703d48e6eae13fa3aed1831d258a01fbd08b7a93b453992",
+   "observations.csv": "4979226c7797d907b5cb072e3910a9188e2f2a531d2032646eaa19693a3dbbc8"
+  }
+ },
+ "census": {
+  "enabled": true,
+  "linked": 377,
+  "districtNameConflicts": [
+   {
+    "city": "vasai-virar",
+    "census": "Thane",
+    "geonames": "Palghar"
+   },
+   {
+    "city": "prayagraj",
+    "census": "Allahabad",
+    "geonames": "Prayagraj"
+   },
+   {
+    "city": "vijayawada",
+    "census": "Krishna",
+    "geonames": "NTR"
+   },
+   {
+    "city": "gurgaon",
+    "census": "Gurgaon",
+    "geonames": "Gurugram district"
+   },
+   {
+    "city": "warangal",
+    "census": "Warangal",
+    "geonames": "Hanamkonda"
+   },
+   {
+    "city": "durgapur",
+    "census": "Barddhaman",
+    "geonames": "Paschim Bardhaman"
+   },
+   {
+    "city": "asansol",
+    "census": "Barddhaman",
+    "geonames": "Paschim Bardhaman"
+   },
+   {
+    "city": "maheshtala",
+    "census": "South Twenty Four Parganas",
+    "geonames": "South 24 Parganas"
+   },
+   {
+    "city": "rajpur-sonarpur",
+    "census": "South Twenty Four Parganas",
+    "geonames": "South 24 Parganas"
+   },
+   {
+    "city": "bellary",
+    "census": "Bellary",
+    "geonames": "Ballari"
+   },
+   {
+    "city": "bhatpara",
+    "census": "North Twenty Four Parganas",
+    "geonames": "North 24 Parganas"
+   },
+   {
+    "city": "panihati",
+    "census": "North Twenty Four Parganas",
+    "geonames": "North 24 Parganas"
+   },
+   {
+    "city": "kamarhati",
+    "census": "North Twenty Four Parganas",
+    "geonames": "North 24 Parganas"
+   },
+   {
+    "city": "kulti",
+    "census": "Barddhaman",
+    "geonames": "Paschim Bardhaman"
+   },
+   {
+    "city": "kakinada",
+    "census": "East Godavari",
+    "geonames": "Kakinada"
+   },
+   {
+    "city": "tirupati",
+    "census": "Chittoor",
+    "geonames": "Tirupati"
+   },
+   {
+    "city": "barasat",
+    "census": "North Twenty Four Parganas",
+    "geonames": "North 24 Parganas"
+   },
+   {
+    "city": "hapur",
+    "census": "Ghaziabad",
+    "geonames": "Hapur"
+   },
+   {
+    "city": "tiruvottiyur",
+    "census": "Thiruvallur",
+    "geonames": "Chennai"
+   },
+   {
+    "city": "gandhidham",
+    "census": "Kachchh",
+    "geonames": "Kutch"
+   },
+   {
+    "city": "baranagar",
+    "census": "North Twenty Four Parganas",
+    "geonames": "North 24 Parganas"
+   },
+   {
+    "city": "ramagundam",
+    "census": "Karimnagar",
+    "geonames": "Peddapalli"
+   },
+   {
+    "city": "sambhal",
+    "census": "Moradabad",
+    "geonames": "Sambhal"
+   },
+   {
+    "city": "secunderabad",
+    "census": "Hyderabad",
+    "geonames": "Medchal Malkajgiri"
+   },
+   {
+    "city": "naihati",
+    "census": "North Twenty Four Parganas",
+    "geonames": "North 24 Parganas"
+   },
+   {
+    "city": "bidhan-nagar",
+    "census": "North Twenty Four Parganas",
+    "geonames": "North 24 Parganas"
+   },
+   {
+    "city": "pallavaram",
+    "census": "Kancheepuram",
+    "geonames": "Chengalpattu district"
+   },
+   {
+    "city": "hospet",
+    "census": "Bellary",
+    "geonames": "Vijayanagar"
+   },
+   {
+    "city": "eluru",
+    "census": "West Godavari",
+    "geonames": "Eluru"
+   },
+   {
+    "city": "nandyal",
+    "census": "Kurnool",
+    "geonames": "Nandyal"
+   },
+   {
+    "city": "amroha",
+    "census": "Jyotiba Phule Nagar",
+    "geonames": "Amroha"
+   },
+   {
+    "city": "madhyamgram",
+    "census": "North Twenty Four Parganas",
+    "geonames": "North 24 Parganas"
+   },
+   {
+    "city": "morvi",
+    "census": "Rajkot",
+    "geonames": "Morbi"
+   },
+   {
+    "city": "veraval",
+    "census": "Junagadh",
+    "geonames": "Gir Somnath"
+   },
+   {
+    "city": "tambaram",
+    "census": "Kancheepuram",
+    "geonames": "Chengalpattu district"
+   },
+   {
+    "city": "faizabad",
+    "census": "Faizabad",
+    "geonames": "Ayodhya"
+   },
+   {
+    "city": "alandur",
+    "census": "Kancheepuram",
+    "geonames": "Chengalpattu district"
+   },
+   {
+    "city": "hindupur",
+    "census": "Anantapur",
+    "geonames": "Sri Sathya Sai"
+   },
+   {
+    "city": "madanapalle",
+    "census": "Chittoor",
+    "geonames": "Annamayya"
+   },
+   {
+    "city": "dharmavaram",
+    "census": "Anantapur",
+    "geonames": "Sri Sathya Sai"
+   },
+   {
+    "city": "narasaraopet",
+    "census": "Guntur",
+    "geonames": "Palnadu"
+   },
+   {
+    "city": "kishanganj",
+    "census": "Kishanganj",
+    "geonames": "Madhepura"
+   },
+   {
+    "city": "suryapet",
+    "census": "Nalgonda",
+    "geonames": "Suryapet"
+   },
+   {
+    "city": "gangtok",
+    "census": "East",
+    "geonames": "Gangtok"
+   },
+   {
+    "city": "namchi",
+    "census": "South",
+    "geonames": "Namchi"
+   },
+   {
+    "city": "rangpo",
+    "census": "East",
+    "geonames": "Pakyong"
+   },
+   {
+    "city": "udaipur-tripura",
+    "census": "South Tripura",
+    "geonames": "Gomati"
+   }
+  ],
+  "byMethod": {
+   "reviewed": 34,
+   "name+population": 336,
+   "name+district": 7
+  },
+  "withheld": [],
+  "unmatched": [
+   "bengaluru",
+   "amaravati",
+   "vasco-da-gama"
+  ],
+  "parsed": {
+   "I": {
+    "rows": 21487,
+    "unreadable_population_cells": 149,
+    "integrity_errors": 1,
+    "integrity_rows": [
+     13139
+    ]
+   },
+   "II": {
+    "rows": 7756,
+    "unreadable_population_cells": 37,
+    "integrity_errors": 1,
+    "integrity_rows": [
+     7469
+    ]
+   },
+   "III": {
+    "rows": 14008,
+    "unreadable_population_cells": 684,
+    "integrity_rows": []
+   },
+   "IV": {
+    "rows": 9668,
+    "unreadable_population_cells": 56,
+    "integrity_rows": []
+   },
+   "V": {
+    "rows": 5821,
+    "unreadable_population_cells": 361,
+    "integrity_rows": []
+   },
+   "VI": {
+    "rows": 1652,
+    "unreadable_population_cells": 15,
+    "integrity_rows": []
+   }
+  },
+  "townBlocks": 9114,
+  "agglomerationBlocks": 469
+ },
+ "onboarding": {
+  "enabled": true,
+  "candidates": 884,
+  "byConfidence": {
+   "low": 409,
+   "high": 467,
+   "medium": 8
+  },
+  "byReview": {
+   "pending": 804,
+   "approved": 80
+  },
+  "onboarded": 80,
+  "minPopulation": 50000,
+  "autoRule": "rule:class-I-municipal-high-confidence"
+ },
+ "files": {
+  "states.json": {
+   "sha256": "60a5fe39923029e59e10fc89e7049033e0cde3edbedc4c98e71af0c31391f846",
+   "bytes": 4333
+  },
+  "cities.json": {
+   "sha256": "dd52554741272f1fb603d00d4e1e49d225a4ccbfc338c6d171ebcd99c53dd42e",
+   "bytes": 162010
+  },
+  "observations.json": {
+   "sha256": "76075ecd6fdb14da0c0616e3ac28d4cb58ee80c199d38b23555bbdaf9a47568a",
+   "bytes": 853344
+  },
+  "sources.json": {
+   "sha256": "b2f5a1989f12483b32eba41b1eb906f431747fd3a6acc4b834bb1d53017d8823",
+   "bytes": 41385
+  },
+  "history.json": {
+   "sha256": "0ef8b54973ca1f3b34d4a19084945ff93c8012aafd9bb937eca79876ff0b6e9e",
+   "bytes": 10997
+  },
+  "candidates.json": {
+   "sha256": "03223e72099b641dd5d9fabe09e8f10e740d475cd5c867f24df8258cc4f564cd",
+   "bytes": 544617
+  }
+ }
+}

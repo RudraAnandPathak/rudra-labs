@@ -1,0 +1,15 @@
+name = "billsage"
+compatibility_date = "2026-11-16"
+pages_build_output_dir = "out"
+
+[vars]
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+MAX_UPLOAD_BYTES = "6291456"
+AI_DAILY_LIMIT = "300"
+
+# Rate-limit counters only. No bill data is ever stored in D1.
+[[d1_databases]]
+binding = "DB"
+database_name = "billsage"
+database_id = "88b759a7-a384-42ac-88ee-a04218dd638f"
+migrations_dir = "migrations"

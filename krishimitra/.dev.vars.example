@@ -1,0 +1,11 @@
+# Copy to .dev.vars for local `wrangler pages dev`. Never commit .dev.vars.
+GEMINI_API_KEY=
+# Local end-to-end tests point this at a stand-in service (see tests/e2e/gemini-stub.ts)
+# GEMINI_BASE_URL=http://localhost:8790/v1beta
+
+# Optional live mandi prices. URL must be an https data.gov.in resource address.
+# MANDI_API_URL=https://api.data.gov.in/resource/REPLACE_WITH_RESOURCE_ID
+# MANDI_API_KEY=
+# Optional test overrides
+# WEATHER_BASE_URL=
+# GEOCODE_BASE_URL=

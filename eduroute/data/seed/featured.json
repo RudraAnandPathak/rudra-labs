@@ -1,0 +1,122 @@
+[
+  {
+    "universityId": "ntu",
+    "region": "Singapore",
+    "position": 0,
+    "level": "flagship",
+    "note": null,
+    "summary": "Nanyang Technological University, Singapore: the first flagship profile."
+  },
+  {
+    "universityId": "nus",
+    "region": "Singapore",
+    "position": 1,
+    "level": "featured",
+    "note": null,
+    "summary": null
+  },
+  {
+    "universityId": "mit",
+    "region": "United States",
+    "position": 2,
+    "level": "featured",
+    "note": null,
+    "summary": null
+  },
+  {
+    "universityId": "stanford",
+    "region": "United States",
+    "position": 3,
+    "level": "featured",
+    "note": null,
+    "summary": null
+  },
+  {
+    "universityId": "harvard",
+    "region": "United States",
+    "position": 4,
+    "level": "featured",
+    "note": null,
+    "summary": null
+  },
+  {
+    "universityId": "cambridge",
+    "region": "United Kingdom",
+    "position": 5,
+    "level": "featured",
+    "note": null,
+    "summary": null
+  },
+  {
+    "universityId": "oxford",
+    "region": "United Kingdom",
+    "position": 6,
+    "level": "featured",
+    "note": null,
+    "summary": null
+  },
+  {
+    "universityId": "imperial",
+    "region": "United Kingdom",
+    "position": 7,
+    "level": "featured",
+    "note": null,
+    "summary": null
+  },
+  {
+    "universityId": "toronto",
+    "region": "Canada",
+    "position": 8,
+    "level": "featured",
+    "note": null,
+    "summary": null
+  },
+  {
+    "universityId": "berkeley",
+    "region": "United States",
+    "position": 9,
+    "level": "featured",
+    "note": null,
+    "summary": null
+  },
+  {
+    "universityId": "johns-hopkins-university",
+    "region": "United States",
+    "position": 10,
+    "level": "featured",
+    "note": null,
+    "summary": null
+  },
+  {
+    "universityId": "ucl",
+    "region": "United Kingdom",
+    "position": 11,
+    "level": "featured",
+    "note": null,
+    "summary": null
+  },
+  {
+    "universityId": "melbourne",
+    "region": "Australia",
+    "position": 12,
+    "level": "featured",
+    "note": null,
+    "summary": null
+  },
+  {
+    "universityId": "delft",
+    "region": "Netherlands",
+    "position": 13,
+    "level": "featured",
+    "note": null,
+    "summary": null
+  },
+  {
+    "universityId": "minnesota",
+    "region": "United States",
+    "position": 14,
+    "level": "featured",
+    "note": null,
+    "summary": null
+  }
+]

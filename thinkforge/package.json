@@ -1,0 +1,18 @@
+{
+  "name": "thinkforge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "THINKFORGE: an open intellectual challenge platform on Cloudflare (Pages, Workers, D1, R2).",
+  "scripts": {
+    "install:all": "npm --prefix api install && npm --prefix web install",
+    "dev:api": "npm --prefix api run db:migrate:local && npm --prefix api run dev",
+    "dev:web": "npm --prefix web run dev",
+    "typecheck": "npm --prefix api run typecheck && npm --prefix web run typecheck",
+    "test": "npm --prefix api test",
+    "test:e2e": "node scripts/e2e-api.mjs",
+    "build": "npm --prefix web run build",
+    "hash-password": "node scripts/hash-password.mjs",
+    "seed:sample": "node scripts/seed-sample.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

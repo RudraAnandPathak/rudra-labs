@@ -1,0 +1,300 @@
+{
+ "tokenize": [
+  [
+   "Deep learning for protein structure prediction",
+   [
+    "deep",
+    "learn",
+    "protein",
+    "structure",
+    "prediction"
+   ]
+  ],
+  [
+   "CRISPR-Cas9 off-target effects in human cells",
+   [
+    "crispr",
+    "cas9",
+    "target",
+    "effect",
+    "human",
+    "cell"
+   ]
+  ],
+  [
+   "The Müller–Lyth effect: naïve résumé of Schrödinger's cat",
+   [
+    "muller",
+    "lyth",
+    "effect",
+    "naive",
+    "resume",
+    "schrodinger",
+    "cat"
+   ]
+  ],
+  [
+   "Gravitational waves from binary black hole mergers (GW150914)",
+   [
+    "gravitational",
+    "wave",
+    "binary",
+    "black",
+    "hole",
+    "merger",
+    "gw150914"
+   ]
+  ],
+  [
+   "Studies of 1,200 patients; p < 0.05 & n=34",
+   [
+    "study",
+    "200",
+    "patient",
+    "05",
+    "34"
+   ]
+  ],
+  [
+   "Quantum computing algorithms and cryptography",
+   [
+    "quantum",
+    "comput",
+    "algorithm",
+    "cryptography"
+   ]
+  ],
+  [
+   "Running, runs, ran; studies, studied; analyses analysis",
+   [
+    "run",
+    "run",
+    "ran",
+    "study",
+    "studi",
+    "analyse",
+    "analysis"
+   ]
+  ],
+  [
+   "",
+   []
+  ],
+  [
+   "a the of and",
+   []
+  ],
+  [
+   "Résumé café Zürich ÅNGSTRÖM",
+   [
+    "resume",
+    "cafe",
+    "zurich",
+    "angstrom"
+   ]
+  ],
+  [
+   "COVID-19 vaccines' effectiveness",
+   [
+    "covid",
+    "19",
+    "vaccine",
+    "effectiveness"
+   ]
+  ],
+  [
+   "Neural networks, networking, networked",
+   [
+    "neural",
+    "network",
+    "network",
+    "network"
+   ]
+  ],
+  [
+   "Superconductivity at 77K in YBa2Cu3O7",
+   [
+    "superconductivity",
+    "77k",
+    "yba2cu3o7"
+   ]
+  ],
+  [
+   "ice-sheet melting accelerates sea-level rise",
+   [
+    "ice",
+    "sheet",
+    "melt",
+    "accelerate",
+    "sea",
+    "level",
+    "rise"
+   ]
+  ],
+  [
+   "Hypotheses, hypothesis; theories; boxes; ponies; classes",
+   [
+    "hypothese",
+    "hypothesis",
+    "theory",
+    "boxe",
+    "pony",
+    "class"
+   ]
+  ],
+  [
+   "Bayesian inference with MCMC sampling",
+   [
+    "bayesian",
+    "inference",
+    "mcmc",
+    "sampl"
+   ]
+  ]
+ ],
+ "stem": [
+  [
+   "running",
+   "run"
+  ],
+  [
+   "studies",
+   "study"
+  ],
+  [
+   "classes",
+   "class"
+  ],
+  [
+   "boxes",
+   "boxe"
+  ],
+  [
+   "analysis",
+   "analysis"
+  ],
+  [
+   "analyses",
+   "analyse"
+  ],
+  [
+   "happiness",
+   "happiness"
+  ],
+  [
+   "relational",
+   "relational"
+  ],
+  [
+   "hopefully",
+   "hopeful"
+  ],
+  [
+   "networks",
+   "network"
+  ],
+  [
+   "generalization",
+   "generalization"
+  ],
+  [
+   "ponies",
+   "pony"
+  ],
+  [
+   "glass",
+   "glass"
+  ],
+  [
+   "this",
+   "this"
+  ],
+  [
+   "bias",
+   "bia"
+  ],
+  [
+   "physics",
+   "physic"
+  ]
+ ],
+ "normName": [
+  [
+   "José García-Márquez",
+   "jose garcia marquez"
+  ],
+  [
+   "Anne-Marie O'Neil",
+   "anne marie o neil"
+  ],
+  [
+   "Li Wei",
+   "li wei"
+  ],
+  [
+   "Müller, K.",
+   "muller k"
+  ]
+ ],
+ "nameTokens": [
+  [
+   "José García-Márquez",
+   [
+    "jose",
+    "garcia",
+    "marquez"
+   ]
+  ],
+  [
+   "Anne-Marie O'Neil",
+   [
+    "anne",
+    "marie",
+    "neil"
+   ]
+  ],
+  [
+   "Li Wei",
+   [
+    "li",
+    "wei"
+   ]
+  ],
+  [
+   "Müller, K.",
+   [
+    "muller"
+   ]
+  ]
+ ],
+ "fnv1a": [
+  [
+   "openalex",
+   729591577
+  ],
+  [
+   "arxiv",
+   124133937
+  ],
+  [
+   "europepmc",
+   2884548817
+  ],
+  [
+   "10.1038/nature14539",
+   2750118422
+  ],
+  [
+   "a",
+   3826002220
+  ],
+  [
+   "",
+   2166136261
+  ],
+  [
+   "Σ",
+   346727670
+  ]
+ ]
+}

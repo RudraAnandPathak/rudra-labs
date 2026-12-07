@@ -1,0 +1,1106 @@
+[
+  {
+    "id": "pg-001",
+    "universityId": "delft",
+    "name": "Aerospace Engineering",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-002",
+    "universityId": "delft",
+    "name": "Applied Geophysics",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-003",
+    "universityId": "delft",
+    "name": "Applied Mathematics",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-004",
+    "universityId": "delft",
+    "name": "Applied Physics",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-005",
+    "universityId": "delft",
+    "name": "Architecture, Urbanism and Building Sciences",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-006",
+    "universityId": "delft",
+    "name": "BioMedical Engineering",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-007",
+    "universityId": "delft",
+    "name": "Chemical Engineering",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-008",
+    "universityId": "delft",
+    "name": "Civil Engineering",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-009",
+    "universityId": "delft",
+    "name": "Complex Systems Engineering and Management",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-010",
+    "universityId": "delft",
+    "name": "Computer & Embedded Systems Engineering",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-011",
+    "universityId": "delft",
+    "name": "Computer Science",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-012",
+    "universityId": "delft",
+    "name": "Construction Management and Engineering",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-013",
+    "universityId": "delft",
+    "name": "Data Science and Artificial Intelligence Technology",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-014",
+    "universityId": "delft",
+    "name": "Earth, Climate and Technology",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-015",
+    "universityId": "delft",
+    "name": "Electrical Engineering",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-016",
+    "universityId": "delft",
+    "name": "Engineering and Policy Analysis",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-017",
+    "universityId": "delft",
+    "name": "Environmental Engineering",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-018",
+    "universityId": "delft",
+    "name": "Geographical Information Management and Applications",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-019",
+    "universityId": "delft",
+    "name": "Geomatics for the Built Environment",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-020",
+    "universityId": "delft",
+    "name": "Industrial Ecology",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-021",
+    "universityId": "delft",
+    "name": "Integrated Product Design",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-022",
+    "universityId": "delft",
+    "name": "Life Science and Technology",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-023",
+    "universityId": "delft",
+    "name": "Management of Technology",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-024",
+    "universityId": "delft",
+    "name": "Marine Technology",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-025",
+    "universityId": "delft",
+    "name": "Materials Science & Engineering",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-026",
+    "universityId": "delft",
+    "name": "Mechanical Engineering",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-027",
+    "universityId": "delft",
+    "name": "Metropolitan Analysis, Design and Engineering",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-028",
+    "universityId": "delft",
+    "name": "Nanobiology",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-029",
+    "universityId": "delft",
+    "name": "Offshore & Dredging Engineering",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-030",
+    "universityId": "delft",
+    "name": "Quantum Information Science & Technology",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-031",
+    "universityId": "delft",
+    "name": "Robotics",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-032",
+    "universityId": "delft",
+    "name": "Science Education",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-033",
+    "universityId": "delft",
+    "name": "Strategic Product Design",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-034",
+    "universityId": "delft",
+    "name": "Sustainable Energy Technology",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-035",
+    "universityId": "delft",
+    "name": "Systems & Control",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-036",
+    "universityId": "delft",
+    "name": "Technical Medicine",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-037",
+    "universityId": "delft",
+    "name": "Transport, Infrastructure and Logistics",
+    "level": "masters",
+    "degree": "MSc",
+    "sourceId": "delft-programmes-msc"
+  },
+  {
+    "id": "pg-038",
+    "universityId": "harvard",
+    "name": "African and African American Studies",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-039",
+    "universityId": "harvard",
+    "name": "Anthropology",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-040",
+    "universityId": "harvard",
+    "name": "Applied Math",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-041",
+    "universityId": "harvard",
+    "name": "Art, Film, and Visual Studies",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-042",
+    "universityId": "harvard",
+    "name": "Astrophysics",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-043",
+    "universityId": "harvard",
+    "name": "Biomedical Engineering",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-044",
+    "universityId": "harvard",
+    "name": "Chemical and Physical Biology",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-045",
+    "universityId": "harvard",
+    "name": "Chemistry",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-046",
+    "universityId": "harvard",
+    "name": "Chemistry and Physics",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-047",
+    "universityId": "harvard",
+    "name": "Classics",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-048",
+    "universityId": "harvard",
+    "name": "Comparative Literature",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-049",
+    "universityId": "harvard",
+    "name": "Comparative Study of Religion",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-050",
+    "universityId": "harvard",
+    "name": "Computer Science",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-051",
+    "universityId": "harvard",
+    "name": "Earth and Planetary Sciences",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-052",
+    "universityId": "harvard",
+    "name": "East Asian Studies",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-053",
+    "universityId": "harvard",
+    "name": "Economics",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-054",
+    "universityId": "harvard",
+    "name": "Electrical Engineering",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-055",
+    "universityId": "harvard",
+    "name": "Energy, Climate, and the Environment",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-056",
+    "universityId": "harvard",
+    "name": "Engineering Sciences",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-057",
+    "universityId": "harvard",
+    "name": "English",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-058",
+    "universityId": "harvard",
+    "name": "Environmental Science and Engineering",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-059",
+    "universityId": "harvard",
+    "name": "Environmental Science and Public Policy",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-060",
+    "universityId": "harvard",
+    "name": "Folklore and Mythology",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-061",
+    "universityId": "harvard",
+    "name": "Germanic Languages and Literature",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-062",
+    "universityId": "harvard",
+    "name": "Government",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-063",
+    "universityId": "harvard",
+    "name": "History",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-064",
+    "universityId": "harvard",
+    "name": "History and Literature",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-065",
+    "universityId": "harvard",
+    "name": "History and Science",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-066",
+    "universityId": "harvard",
+    "name": "History of Art and Architecture",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-067",
+    "universityId": "harvard",
+    "name": "Human Developmental and Regenerative Biology",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-068",
+    "universityId": "harvard",
+    "name": "Human Evolutionary Biology",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-069",
+    "universityId": "harvard",
+    "name": "Integrative Biology",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-070",
+    "universityId": "harvard",
+    "name": "Linguistics",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-071",
+    "universityId": "harvard",
+    "name": "Mathematics",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-072",
+    "universityId": "harvard",
+    "name": "Mechanical Engineering",
+    "level": "bachelors",
+    "degree": "BS",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-073",
+    "universityId": "harvard",
+    "name": "Molecular and Cellular Biology",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-074",
+    "universityId": "harvard",
+    "name": "Music",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-075",
+    "universityId": "harvard",
+    "name": "Near Eastern Languages and Civilizations",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-076",
+    "universityId": "harvard",
+    "name": "Neuroscience",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-077",
+    "universityId": "harvard",
+    "name": "Philosophy",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-078",
+    "universityId": "harvard",
+    "name": "Physics",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-079",
+    "universityId": "harvard",
+    "name": "Psychology",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-080",
+    "universityId": "harvard",
+    "name": "Romance Languages and Literature",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-081",
+    "universityId": "harvard",
+    "name": "Slavic Literatures and Cultures",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-082",
+    "universityId": "harvard",
+    "name": "Social Studies",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-083",
+    "universityId": "harvard",
+    "name": "Sociology",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-084",
+    "universityId": "harvard",
+    "name": "South Asian Studies",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-085",
+    "universityId": "harvard",
+    "name": "Statistics",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-086",
+    "universityId": "harvard",
+    "name": "Studies of Women, Gender, and Sexuality",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-087",
+    "universityId": "harvard",
+    "name": "Theater, Dance & Media",
+    "level": "bachelors",
+    "degree": "BA",
+    "sourceId": "harvard-concentrations"
+  },
+  {
+    "id": "pg-088",
+    "universityId": "cambridge",
+    "name": "Anglo-Saxon, Norse, and Celtic",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-089",
+    "universityId": "cambridge",
+    "name": "Archaeology",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-090",
+    "universityId": "cambridge",
+    "name": "Architecture",
+    "level": "bachelors",
+    "degree": "BA (Hons) and MArch",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-091",
+    "universityId": "cambridge",
+    "name": "Asian and Middle Eastern Studies",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-092",
+    "universityId": "cambridge",
+    "name": "Chemical Engineering and Biotechnology",
+    "level": "bachelors",
+    "degree": "BA (Hons) and MEng",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-093",
+    "universityId": "cambridge",
+    "name": "Classics",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-094",
+    "universityId": "cambridge",
+    "name": "Computer Science",
+    "level": "bachelors",
+    "degree": "BA (Hons) and MEng",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-095",
+    "universityId": "cambridge",
+    "name": "Design",
+    "level": "bachelors",
+    "degree": "BA (Hons) and MDes",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-096",
+    "universityId": "cambridge",
+    "name": "Economics",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-097",
+    "universityId": "cambridge",
+    "name": "Education",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-098",
+    "universityId": "cambridge",
+    "name": "Engineering",
+    "level": "bachelors",
+    "degree": "BA (Hons) and MEng",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-099",
+    "universityId": "cambridge",
+    "name": "English",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-100",
+    "universityId": "cambridge",
+    "name": "Environment, Law, and Economics",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-101",
+    "universityId": "cambridge",
+    "name": "Geography",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-102",
+    "universityId": "cambridge",
+    "name": "History and Modern Languages",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-103",
+    "universityId": "cambridge",
+    "name": "History and Politics",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-104",
+    "universityId": "cambridge",
+    "name": "History of Art",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-105",
+    "universityId": "cambridge",
+    "name": "History",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-106",
+    "universityId": "cambridge",
+    "name": "Human, Social, and Political Sciences",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-107",
+    "universityId": "cambridge",
+    "name": "Law",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-108",
+    "universityId": "cambridge",
+    "name": "Linguistics and Modern Languages",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-109",
+    "universityId": "cambridge",
+    "name": "Linguistics",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-110",
+    "universityId": "cambridge",
+    "name": "Mathematics",
+    "level": "bachelors",
+    "degree": "BA (Hons) and MMath",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-111",
+    "universityId": "cambridge",
+    "name": "Medicine (Graduate course)",
+    "level": "bachelors",
+    "degree": "MB and BChir",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-112",
+    "universityId": "cambridge",
+    "name": "Medicine",
+    "level": "bachelors",
+    "degree": "MB and BChir",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-113",
+    "universityId": "cambridge",
+    "name": "Modern and Medieval Languages",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-114",
+    "universityId": "cambridge",
+    "name": "Music",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-115",
+    "universityId": "cambridge",
+    "name": "Natural Sciences",
+    "level": "bachelors",
+    "degree": "BA (Hons) and MSci",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-116",
+    "universityId": "cambridge",
+    "name": "Philosophy",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-117",
+    "universityId": "cambridge",
+    "name": "Psychological and Behavioural Sciences",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-118",
+    "universityId": "cambridge",
+    "name": "Theology, Religion, and Philosophy of Religion",
+    "level": "bachelors",
+    "degree": "BA (Hons)",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-119",
+    "universityId": "cambridge",
+    "name": "Veterinary Medicine",
+    "level": "bachelors",
+    "degree": "VetMB",
+    "sourceId": "cambridge-ug-courses"
+  },
+  {
+    "id": "pg-ntu-dsai",
+    "universityId": "ntu",
+    "name": "Data Science and Artificial Intelligence",
+    "level": "bachelors",
+    "degree": "Bachelor of Computing (Hons)",
+    "sourceId": "ntu-dsai"
+  },
+  {
+    "id": "pg-ntu-cs",
+    "universityId": "ntu",
+    "name": "Computer Science",
+    "level": "bachelors",
+    "degree": "Bachelor of Computing (Hons)",
+    "sourceId": "ntu-ccds-curriculum"
+  },
+  {
+    "id": "pg-ntu-ai-society",
+    "universityId": "ntu",
+    "name": "Artificial Intelligence and Society",
+    "level": "bachelors",
+    "degree": "Bachelor of Computing",
+    "sourceId": "ntu-ccds-curriculum"
+  },
+  {
+    "id": "pg-nus-cs",
+    "universityId": "nus",
+    "name": "Computer Science",
+    "level": "bachelors",
+    "degree": "Bachelor of Computing",
+    "sourceId": "nus-bulletin-soc"
+  },
+  {
+    "id": "pg-nus-ai",
+    "universityId": "nus",
+    "name": "Artificial Intelligence",
+    "level": "bachelors",
+    "degree": "Bachelor of Computing",
+    "sourceId": "nus-bulletin-soc"
+  },
+  {
+    "id": "pg-nus-ba",
+    "universityId": "nus",
+    "name": "Business Analytics",
+    "level": "bachelors",
+    "degree": "Bachelor of Science",
+    "sourceId": "nus-bulletin-soc"
+  },
+  {
+    "id": "pg-nus-dsa",
+    "universityId": "nus",
+    "name": "Data Science and Analytics",
+    "level": "bachelors",
+    "degree": null,
+    "sourceId": "nus-stat-dsa"
+  },
+  {
+    "id": "pg-nus-dsaai",
+    "universityId": "nus",
+    "name": "Data Science and Applied AI",
+    "level": "bachelors",
+    "degree": null,
+    "sourceId": "nus-stat-dsa"
+  },
+  {
+    "id": "pg-nus-ce",
+    "universityId": "nus",
+    "name": "Computer Engineering",
+    "level": "bachelors",
+    "degree": "Bachelor of Engineering",
+    "sourceId": "nus-bulletin-soc"
+  },
+  {
+    "id": "pg-mit-63",
+    "universityId": "mit",
+    "name": "Computer Science and Engineering (Course 6-3)",
+    "level": "bachelors",
+    "degree": "Bachelor of Science",
+    "sourceId": "mit-catalog-63"
+  },
+  {
+    "id": "pg-cam-cs",
+    "universityId": "cambridge",
+    "name": "Computer Science",
+    "level": "bachelors",
+    "degree": "BA (Hons) or MEng",
+    "sourceId": "cam-cs"
+  },
+  {
+    "id": "pg-oxf-cs",
+    "universityId": "oxford",
+    "name": "Computer Science",
+    "level": "bachelors",
+    "degree": "BA (3 years) or MCompSci (4 years)",
+    "sourceId": "oxf-cs"
+  },
+  {
+    "id": "pg-imp-comp",
+    "universityId": "imperial",
+    "name": "Computing (computer science, BEng)",
+    "level": "bachelors",
+    "degree": "BEng",
+    "sourceId": "imp-computing"
+  },
+  {
+    "id": "pg-ucl-cs",
+    "universityId": "ucl",
+    "name": "Computer Science",
+    "level": "bachelors",
+    "degree": "BSc (G400) or MEng (G402)",
+    "sourceId": "ucl-degrees"
+  },
+  {
+    "id": "pg-ucl-ds",
+    "universityId": "ucl",
+    "name": "Data Science",
+    "level": "bachelors",
+    "degree": "BSc (G303)",
+    "sourceId": "ucl-degrees"
+  },
+  {
+    "id": "pg-tor-cs",
+    "universityId": "toronto",
+    "name": "Computer Science",
+    "level": "bachelors",
+    "degree": "Bachelor (St. George, Mississauga, Scarborough)",
+    "sourceId": "tor-programs"
+  },
+  {
+    "id": "pg-tor-ds",
+    "universityId": "toronto",
+    "name": "Data Science",
+    "level": "bachelors",
+    "degree": "Bachelor (St. George)",
+    "sourceId": "tor-programs"
+  },
+  {
+    "id": "pg-mel-bsc",
+    "universityId": "melbourne",
+    "name": "Science (natural sciences and related majors)",
+    "level": "bachelors",
+    "degree": "Bachelor of Science",
+    "sourceId": "mel-bsc"
+  },
+  {
+    "id": "pg-del-cse",
+    "universityId": "delft",
+    "name": "Computer Science and Engineering",
+    "level": "bachelors",
+    "degree": "Bachelor of Science",
+    "sourceId": "del-cse-select"
+  }
+]

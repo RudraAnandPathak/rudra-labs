@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-11-25T10:20:46Z",
+ "note": "A contribution is a claim with evidence. It never replaces a stored reading; the value CivicLens showed when it was submitted is kept beside the proposed one. Contact details are never published.",
+ "counts": {
+  "total": 0,
+  "byStatus": {
+   "SUBMITTED": 0,
+   "UNDER REVIEW": 0,
+   "CORROBORATED": 0,
+   "VERIFIED": 0,
+   "NEEDS INFORMATION": 0,
+   "REJECTED": 0
+  },
+  "byType": {},
+  "byState": {},
+  "invalidPackages": 0
+ },
+ "contributors": [],
+ "entries": []
+}

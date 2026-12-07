@@ -1,0 +1,49 @@
+{
+  "name": "aegisgrid",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AegisGrid \u2013 Global Infrastructure & Critical Systems Intelligence (Rudra Labs Project 06)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b",
+    "test": "vitest run",
+    "preview": "vite preview",
+    "data": "cd pipeline && python3 -m aegis_pipeline.build",
+    "pages:dev": "wrangler pages dev dist",
+    "deploy": "wrangler pages deploy dist",
+    "test:data": "cd pipeline && python3 -m pytest -q",
+    "test:e2e": "python3 tests/e2e/browser_test.py http://127.0.0.1:8790 && python3 tests/e2e/independent_checks.py http://127.0.0.1:8790 && python3 tests/e2e/perf_check.py http://127.0.0.1:8790",
+    "verify": "bash scripts/verify_release.sh"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.0",
+    "@fontsource-variable/geist": "^5.3.0",
+    "@fontsource-variable/geist-mono": "^5.3.0",
+    "echarts": "^6.1.0",
+    "jspdf": "^4.2.1",
+    "maplibre-gl": "^6.19.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261125.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "jsdom": "^31.0.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.168.0"
+  },
+  "engines": {
+    "node": ">=22.22.2 <23"
+  }
+}

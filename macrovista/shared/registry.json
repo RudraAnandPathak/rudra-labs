@@ -1,0 +1,244 @@
+{
+  "source": {
+    "id": "worldbank-wdi",
+    "organisation": "World Bank",
+    "dataset": "World Development Indicators (WDI), Source ID 2",
+    "apiDocs": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation",
+    "indicatorUrl": "https://data.worldbank.org/indicator/",
+    "licence": "CC BY 4.0 (World Bank Open Data terms)",
+    "frequency": "Annual"
+  },
+  "indicators": [
+    {
+      "id": "gdp",
+      "code": "NY.GDP.MKTP.CD",
+      "label": "GDP",
+      "group": "Output",
+      "unit": "current US$",
+      "kind": "usd",
+      "decimals": 0,
+      "tip": "Size of the economy at market exchange rates. Not adjusted for prices, so it moves with exchange rates and inflation.",
+      "basis": "Nominal: current US$, not adjusted for prices"
+    },
+    {
+      "id": "gdppc",
+      "code": "NY.GDP.PCAP.CD",
+      "label": "GDP per capita",
+      "group": "Output",
+      "unit": "current US$",
+      "kind": "usd",
+      "decimals": 0,
+      "tip": "Average output per person. It says nothing about how income is distributed.",
+      "basis": "Nominal: current US$, not adjusted for prices"
+    },
+    {
+      "id": "growth",
+      "code": "NY.GDP.MKTP.KD.ZG",
+      "label": "GDP growth",
+      "group": "Output",
+      "unit": "annual %",
+      "kind": "pct",
+      "decimals": 1,
+      "tip": "Change in real (constant-price) GDP. Small economies can swing widely.",
+      "basis": "Real: growth in constant prices"
+    },
+    {
+      "id": "inflation",
+      "code": "FP.CPI.TOTL.ZG",
+      "label": "Inflation, consumer prices",
+      "group": "Prices",
+      "unit": "annual %",
+      "kind": "pct",
+      "decimals": 1,
+      "tip": "Year-on-year change in a consumer price index. Baskets differ between countries.",
+      "basis": "Price change, % per year"
+    },
+    {
+      "id": "cpi",
+      "code": "FP.CPI.TOTL",
+      "label": "Consumer price index",
+      "group": "Prices",
+      "unit": "index (2010 = 100)",
+      "kind": "index",
+      "decimals": 1,
+      "tip": "Price level relative to the base year. Only ratios between years are meaningful.",
+      "basis": "Price index (2010 = 100)"
+    },
+    {
+      "id": "deflator",
+      "code": "NY.GDP.DEFL.KD.ZG",
+      "label": "Inflation, GDP deflator",
+      "group": "Prices",
+      "unit": "annual %",
+      "kind": "pct",
+      "decimals": 1,
+      "tip": "Price change across everything an economy produces, not just what households buy.",
+      "basis": "Price change, % per year"
+    },
+    {
+      "id": "unemployment",
+      "code": "SL.UEM.TOTL.ZS",
+      "label": "Unemployment",
+      "group": "Labour",
+      "unit": "% of labour force",
+      "kind": "pct",
+      "decimals": 1,
+      "tip": "Modelled estimates make countries comparable, but national surveys can differ.",
+      "basis": "Share of labour force"
+    },
+    {
+      "id": "debt",
+      "code": "GC.DOD.TOTL.GD.ZS",
+      "label": "Central government debt",
+      "group": "Public finance",
+      "unit": "% of GDP",
+      "kind": "pct",
+      "decimals": 1,
+      "tip": "Central government only. It leaves out state, local and many public-sector debts.",
+      "basis": "Share of GDP (nominal ratio)"
+    },
+    {
+      "id": "cab",
+      "code": "BN.CAB.XOKA.GD.ZS",
+      "label": "Current account balance",
+      "group": "External",
+      "unit": "% of GDP",
+      "kind": "pct",
+      "decimals": 1,
+      "tip": "Negative means the country is borrowing from the rest of the world to pay for its spending.",
+      "basis": "Share of GDP (nominal ratio)"
+    },
+    {
+      "id": "fdi",
+      "code": "BX.KLT.DINV.WD.GD.ZS",
+      "label": "Foreign direct investment, net inflows",
+      "group": "External",
+      "unit": "% of GDP",
+      "kind": "pct",
+      "decimals": 1,
+      "tip": "Can be volatile and distorted by financial centres that route investment.",
+      "basis": "Share of GDP (nominal ratio)"
+    },
+    {
+      "id": "tradebal",
+      "code": "NE.RSB.GNFS.ZS",
+      "label": "External balance on goods and services",
+      "group": "External",
+      "unit": "% of GDP",
+      "kind": "pct",
+      "decimals": 1,
+      "tip": "Exports minus imports of goods and services, as a share of GDP.",
+      "basis": "Share of GDP (nominal ratio)"
+    },
+    {
+      "id": "exports",
+      "code": "NE.EXP.GNFS.ZS",
+      "label": "Exports of goods and services",
+      "group": "External",
+      "unit": "% of GDP",
+      "kind": "pct",
+      "decimals": 1,
+      "tip": "Openness measure. Small economies tend to have higher shares.",
+      "basis": "Share of GDP (nominal ratio)"
+    },
+    {
+      "id": "imports",
+      "code": "NE.IMP.GNFS.ZS",
+      "label": "Imports of goods and services",
+      "group": "External",
+      "unit": "% of GDP",
+      "kind": "pct",
+      "decimals": 1,
+      "tip": "Openness measure. Small economies tend to have higher shares.",
+      "basis": "Share of GDP (nominal ratio)"
+    },
+    {
+      "id": "pop",
+      "code": "SP.POP.TOTL",
+      "label": "Population",
+      "group": "Demography",
+      "unit": "people",
+      "kind": "count",
+      "decimals": 0,
+      "tip": "Total residents, mid-year estimates.",
+      "basis": "Count of people"
+    },
+    {
+      "id": "realrate",
+      "code": "FR.INR.RINR",
+      "label": "Real interest rate",
+      "group": "Finance",
+      "unit": "%",
+      "kind": "pct",
+      "decimals": 1,
+      "tip": "Lending rate adjusted for inflation. Coverage is thin; many countries have no data.",
+      "basis": "Real: adjusted for inflation"
+    },
+    {
+      "id": "agri",
+      "code": "NV.AGR.TOTL.ZS",
+      "label": "Agriculture, forestry and fishing, value added",
+      "group": "Structure",
+      "unit": "% of GDP",
+      "kind": "pct",
+      "decimals": 1,
+      "tip": "Share of output from primary production.",
+      "basis": "Share of GDP"
+    },
+    {
+      "id": "industry",
+      "code": "NV.IND.TOTL.ZS",
+      "label": "Industry (incl. construction), value added",
+      "group": "Structure",
+      "unit": "% of GDP",
+      "kind": "pct",
+      "decimals": 1,
+      "tip": "Mining, manufacturing, construction and utilities.",
+      "basis": "Share of GDP"
+    },
+    {
+      "id": "services",
+      "code": "NV.SRV.TOTL.ZS",
+      "label": "Services, value added",
+      "group": "Structure",
+      "unit": "% of GDP",
+      "kind": "pct",
+      "decimals": 1,
+      "tip": "Trade, transport, finance, public services and the rest.",
+      "basis": "Share of GDP"
+    },
+    {
+      "id": "extdebt",
+      "code": "DT.DOD.DECT.GN.ZS",
+      "label": "External debt stocks",
+      "group": "External",
+      "unit": "% of GNI",
+      "kind": "pct",
+      "decimals": 1,
+      "tip": "Debt owed to non-residents, repayable in foreign currency, goods or services. Reported for low- and middle-income economies only.",
+      "basis": "Share of GNI"
+    },
+    {
+      "id": "gcf",
+      "code": "NE.GDI.TOTL.ZS",
+      "label": "Gross capital formation",
+      "group": "Demand",
+      "unit": "% of GDP",
+      "kind": "pct",
+      "decimals": 1,
+      "tip": "Investment in fixed assets and inventories as a share of GDP.",
+      "basis": "Share of GDP"
+    },
+    {
+      "id": "consp",
+      "code": "NE.CON.PRVT.ZS",
+      "label": "Household consumption",
+      "group": "Demand",
+      "unit": "% of GDP",
+      "kind": "pct",
+      "decimals": 1,
+      "tip": "Household and non-profit spending as a share of GDP.",
+      "basis": "Share of GDP"
+    }
+  ]
+}

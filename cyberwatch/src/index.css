@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html { scroll-behavior: smooth; }
+body {
+  @apply bg-ink-950 font-sans text-soft antialiased;
+  background-image:
+    radial-gradient(1200px 520px at 80% -10%, rgba(34, 211, 238, 0.07), transparent 60%),
+    radial-gradient(900px 480px at -10% 0%, rgba(59, 130, 246, 0.08), transparent 55%),
+    linear-gradient(rgba(29, 42, 66, 0.28) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(29, 42, 66, 0.28) 1px, transparent 1px);
+  background-size: auto, auto, 44px 44px, 44px 44px;
+  background-attachment: fixed;
+}
+::selection { background: rgba(34, 211, 238, 0.28); }
+:focus-visible { outline: 2px solid #22d3ee; outline-offset: 2px; border-radius: 4px; }
+h1, h2, h3, h4 { @apply font-display text-white; }
+
+@layer components {
+  .panel { @apply rounded-xl border border-ink-line bg-ink-850/80 shadow-panel backdrop-blur-sm; }
+  .panel-pad { @apply p-4 sm:p-5; }
+  .label { @apply font-mono text-[11px] uppercase tracking-[0.14em] text-ink-mute; }
+  .btn { @apply inline-flex min-h-[40px] items-center justify-center gap-2 rounded-lg border border-ink-line bg-ink-800 px-3.5 text-sm font-medium text-white transition hover:border-cy/60 hover:bg-ink-700 disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply border-cy/50 bg-cy/15 text-cy-soft hover:bg-cy/25; }
+  .btn-danger { @apply border-rd/50 bg-rd/10 text-rd-soft hover:bg-rd/20; }
+  .btn-sm { @apply min-h-[36px] px-3 text-[13px]; }
+  .input { @apply min-h-[44px] w-full rounded-lg border border-ink-line bg-ink-900 px-3 text-sm text-white placeholder:text-ink-mute focus:border-cy/70; }
+  .chip { @apply inline-flex items-center gap-1 rounded-md border px-2 py-0.5 font-mono text-[11px] font-medium leading-5; }
+  .link { @apply text-cy-soft underline decoration-cy/30 underline-offset-2 hover:decoration-cy; }
+  .th { @apply px-3 py-2 text-left font-mono text-[11px] font-medium uppercase tracking-wider text-ink-mute; }
+  .td { @apply px-3 py-2.5 align-top text-sm; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+.scroll-thin::-webkit-scrollbar { height: 8px; width: 8px; }
+.scroll-thin::-webkit-scrollbar-thumb { background: #1d2a42; border-radius: 8px; }
+.recharts-text { fill: #8a97b1; font-size: 11px; }
+.recharts-tooltip-wrapper { outline: none; }
+.prose-cw p { @apply mb-3 leading-7 text-soft; }
+.prose-cw ul { @apply mb-3 list-disc space-y-1.5 pl-5 text-soft; }
+.prose-cw ol { @apply mb-3 list-decimal space-y-1.5 pl-5 text-soft; }
+.prose-cw h3 { @apply mb-2 mt-6 text-lg; }
+.prose-cw strong { @apply text-white; }
+.prose-cw a { @apply link; }
+
+@layer components {
+  .seg { @apply inline cursor-pointer rounded px-0.5 text-left underline decoration-ink-mute/60 decoration-dotted underline-offset-4 transition-colors hover:bg-cy/15 focus-visible:outline focus-visible:outline-2 focus-visible:outline-cy; }
+  .seg-on { @apply bg-amber/25 text-white decoration-amber; }
+  .seg-hit { @apply bg-grn/20 text-white decoration-grn no-underline; }
+  .seg-miss { @apply bg-amber/20 text-white decoration-amber; }
+  .seg-bad { @apply bg-rd/20 text-white decoration-rd line-through; }
+  .seg-static { @apply cursor-default hover:bg-transparent; }
+}

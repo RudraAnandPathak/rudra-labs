@@ -1,0 +1,354 @@
+{
+  "base": "http://127.0.0.1:8790",
+  "ran_at": "2026-11-26T17:27:01Z",
+  "seconds": 125,
+  "passed": 69,
+  "total": 69,
+  "results": [
+    {
+      "test": "[desktop] / renders",
+      "passed": true,
+      "detail": "1.8s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[desktop] /atlas renders",
+      "passed": true,
+      "detail": "1.2s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[desktop] /energy renders",
+      "passed": true,
+      "detail": "1.5s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[desktop] /transport renders",
+      "passed": true,
+      "detail": "1.5s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[desktop] /water renders",
+      "passed": true,
+      "detail": "1.8s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[desktop] /digital renders",
+      "passed": true,
+      "detail": "1.2s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[desktop] /projects renders",
+      "passed": true,
+      "detail": "1.5s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[desktop] /countries renders",
+      "passed": true,
+      "detail": "1.1s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[desktop] /countries/KEN renders",
+      "passed": true,
+      "detail": "1.5s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[desktop] /access renders",
+      "passed": true,
+      "detail": "1.4s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[desktop] /correlation renders",
+      "passed": true,
+      "detail": "0.9s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[desktop] /history renders",
+      "passed": true,
+      "detail": "0.9s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[desktop] /reports renders",
+      "passed": true,
+      "detail": "1.0s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[desktop] /assistant renders",
+      "passed": true,
+      "detail": "0.6s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[desktop] /data renders",
+      "passed": true,
+      "detail": "0.9s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[desktop] /methodology renders",
+      "passed": true,
+      "detail": "0.9s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[desktop] /no-such-page renders",
+      "passed": true,
+      "detail": "0.6s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[tablet] / renders",
+      "passed": true,
+      "detail": "1.6s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[tablet] /atlas renders",
+      "passed": true,
+      "detail": "1.2s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[tablet] /energy renders",
+      "passed": true,
+      "detail": "1.4s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[tablet] /transport renders",
+      "passed": true,
+      "detail": "1.5s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[tablet] /water renders",
+      "passed": true,
+      "detail": "1.6s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[tablet] /digital renders",
+      "passed": true,
+      "detail": "1.6s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[tablet] /projects renders",
+      "passed": true,
+      "detail": "1.4s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[tablet] /countries renders",
+      "passed": true,
+      "detail": "1.1s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[tablet] /countries/KEN renders",
+      "passed": true,
+      "detail": "1.6s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[tablet] /access renders",
+      "passed": true,
+      "detail": "1.4s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[tablet] /correlation renders",
+      "passed": true,
+      "detail": "1.0s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[tablet] /history renders",
+      "passed": true,
+      "detail": "1.0s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[tablet] /reports renders",
+      "passed": true,
+      "detail": "1.0s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[tablet] /assistant renders",
+      "passed": true,
+      "detail": "1.0s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[tablet] /data renders",
+      "passed": true,
+      "detail": "1.1s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[tablet] /methodology renders",
+      "passed": true,
+      "detail": "1.0s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[tablet] /no-such-page renders",
+      "passed": true,
+      "detail": "0.9s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[mobile] / renders",
+      "passed": true,
+      "detail": "1.8s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[mobile] /atlas renders",
+      "passed": true,
+      "detail": "1.1s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[mobile] /energy renders",
+      "passed": true,
+      "detail": "1.4s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[mobile] /transport renders",
+      "passed": true,
+      "detail": "1.4s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[mobile] /water renders",
+      "passed": true,
+      "detail": "1.4s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[mobile] /digital renders",
+      "passed": true,
+      "detail": "1.6s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[mobile] /projects renders",
+      "passed": true,
+      "detail": "1.4s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[mobile] /countries renders",
+      "passed": true,
+      "detail": "1.2s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[mobile] /countries/KEN renders",
+      "passed": true,
+      "detail": "1.3s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[mobile] /access renders",
+      "passed": true,
+      "detail": "1.3s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[mobile] /correlation renders",
+      "passed": true,
+      "detail": "1.0s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[mobile] /history renders",
+      "passed": true,
+      "detail": "0.9s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[mobile] /reports renders",
+      "passed": true,
+      "detail": "1.0s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[mobile] /assistant renders",
+      "passed": true,
+      "detail": "0.9s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[mobile] /data renders",
+      "passed": true,
+      "detail": "1.0s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[mobile] /methodology renders",
+      "passed": true,
+      "detail": "0.9s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "[mobile] /no-such-page renders",
+      "passed": true,
+      "detail": "0.9s; h1=True; errors=[]; alerts=[]; overflow=0px"
+    },
+    {
+      "test": "every module in the navigation opens a working page",
+      "passed": true,
+      "detail": "15 links; failures []"
+    },
+    {
+      "test": "dashboard: WebGL globe, indicator previews and night-lights layer",
+      "passed": true,
+      "detail": "globe ready; 33 night-light tile requests"
+    },
+    {
+      "test": "atlas: power-plant filter, layer toggle and choropleth",
+      "passed": true,
+      "detail": "21,338 plants match. \u2192 1,618 plants match.; airports layer requested=True"
+    },
+    {
+      "test": "atlas: zoom-to-country search with the keyboard",
+      "passed": true,
+      "detail": "selected=Kenya"
+    },
+    {
+      "test": "water: indicator switch, year slider and ranking CSV download",
+      "passed": true,
+      "detail": "150 countries shown: 150 with a 2015 value, 0 using the latest value from up to 5 years ea\u2026; aegisgrid_water_safely_2015.csv"
+    },
+    {
+      "test": "projects: filters, text search and cached live World Bank search",
+      "passed": true,
+      "detail": "Projects (570) \u2192 Projects (32); live World Bank search returned results"
+    },
+    {
+      "test": "countries: comparison table and profile navigation",
+      "passed": true,
+      "detail": "compare columns=4; profile=Brazil"
+    },
+    {
+      "test": "accessibility index: weights change ranks and the index is labelled experimental",
+      "passed": true,
+      "detail": "sensitivity column=True; experimental label=True"
+    },
+    {
+      "test": "correlation lab: presets, statistics, caveat and downloadable results",
+      "passed": true,
+      "detail": "r 0.735 \u2192 0.831; CSV 14406 bytes"
+    },
+    {
+      "test": "history: index mode, moving average, sourced annotations and statistics",
+      "passed": true,
+      "detail": "sourced annotation=True; stats table=True"
+    },
+    {
+      "test": "report studio: preview, PDF export (with charts) and CSV export",
+      "passed": true,
+      "detail": "PDF 349372 bytes; CSV 2909 bytes"
+    },
+    {
+      "test": "assistant: uses Report Studio context",
+      "passed": true,
+      "detail": "context bar=True"
+    },
+    {
+      "test": "assistant: answers with labelled sections and cited sources",
+      "passed": true,
+      "detail": "retrieval-first answer with sources"
+    },
+    {
+      "test": "assistant: works when the API is unreachable (browser fallback)",
+      "passed": true,
+      "detail": "browser-side retrieval fallback answered"
+    },
+    {
+      "test": "error handling: failed data load shows an error with retry",
+      "passed": true,
+      "detail": "DATA COULD NOT BE LOADED  Request failed (HTTP 503).  Retry"
+    },
+    {
+      "test": "data observatory: catalogue, expandable validation and live API comparison",
+      "passed": true,
+      "detail": "53 datasets; live comparison ran"
+    },
+    {
+      "test": "no uncaught page errors during interactions",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "test": "security headers served on HTML",
+      "passed": true,
+      "detail": "missing=[]"
+    }
+  ]
+}

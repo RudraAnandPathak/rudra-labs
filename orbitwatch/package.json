@@ -1,0 +1,26 @@
+{
+  "name": "orbitwatch",
+  "version": "1.0.0",
+  "description": "OrbitWatch — live satellite & space-debris tracker (Rudra Labs)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "vitest run",
+    "pages:dev": "npm run build && wrangler pages dev dist --kv ORBIT_KV",
+    "deploy": "npm run build && wrangler pages deploy dist --project-name orbitwatch"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@fontsource-variable/hanken-grotesk": "^5.3.0",
+    "@fontsource-variable/unbounded": "^5.3.0",
+    "satellite.js": "^7.2.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.171.0"
+  },
+  "private": true,
+  "type": "module"
+}

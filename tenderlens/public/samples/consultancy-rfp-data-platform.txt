@@ -1,0 +1,39 @@
+SAMPLE DOCUMENT. FICTIONAL, FOR SOFTWARE TESTING ONLY. NOT A REAL TENDER.
+REQUEST FOR PROPOSAL (RFP)
+Selection of a Consultant for Design of a District Data Analytics Platform
+Issued by: State Institute of Digital Governance (Fictional), Department of Electronics and IT
+
+RFP Reference No.: SIDG/RFP/2026/17
+Estimated Value: Not disclosed. Bidders must quote their own prices.
+Bid Security: Rs. 2,00,000/- by Demand Draft or Bank Guarantee.
+Contract Duration: 12 months, extendable by 6 months on mutual consent.
+
+Important dates
+Date of issue of RFP: 10/01/2027
+Last date for seeking clarifications: 20/01/2027 at 5:00 PM
+Pre-proposal conference: 22/01/2027 at 11:00 AM
+Proposal due date: 05/02/2027 at 2:00 PM
+Opening of technical proposals: 05/02/2027 at 3:00 PM
+
+SCOPE OF SERVICES
+The Consultant shall prepare a functional requirement study, design the platform architecture, prepare tender documents for system integration and supervise the implementation for twelve months.
+
+ELIGIBILITY CRITERIA
+The bidder should be a company registered under the Companies Act with at least 7 years of existence.
+The bidder must have an annual turnover of at least Rs. 10 Crore from consulting services during each of the last three financial years.
+The bidder must have completed at least 3 assignments of design of IT systems for Government clients, each of value not less than Rs. 50 lakh.
+The bidder must hold a valid CMMI Level 3 or higher certificate and ISO 27001 certification.
+Key experts: Project Manager (PMP certified, 12 years of experience), Data Architect (10 years), Domain Expert (8 years).
+
+EVALUATION
+The proposals will be evaluated using Quality and Cost Based Selection (QCBS). The technical score will carry a weightage of 70% and the financial score 30%. The minimum technical score required to qualify is 70 out of 100.
+
+PAYMENT
+Payment shall be milestone based: 20% on inception report, 30% on design approval, 40% on tender documents, 10% on completion. Invoices will be paid within 30 days of acceptance.
+
+PENALTIES
+Delay in any milestone will attract a penalty of 1% of the contract value per week, up to 10%.
+
+CONTACT
+Nodal Officer: Ms. R. Singh, Deputy Director
+Email: rfp@sidg.example.org

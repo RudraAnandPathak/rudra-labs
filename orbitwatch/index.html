@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>OrbitWatch — live satellites and space debris</title>
+  <meta name="description" content="See every active satellite and major debris field on a live 3D Earth, check when the ISS passes over your city, browse recent launches and ask an AI analyst. A Rudra Labs project.">
+  <meta name="theme-color" content="#060a1c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OrbitWatch · Rudra Labs">
+  <meta property="og:title" content="OrbitWatch — live satellites and space debris">
+  <meta property="og:description" content="Every active satellite on a live 3D Earth, with pass predictions for your city.">
+  <meta property="og:image" content="/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <a class="skip" href="#search">Skip to search</a>
+  <div id="globe" aria-label="3D globe showing tracked objects. Click a dot to select it." role="img"></div>
+
+  <header class="brand">
+    <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#mark"/></svg>
+    <div>
+      <h1>OrbitWatch</h1>
+      <p class="brand-sub">by Rudra Labs</p>
+    </div>
+    <p class="live" id="liveStatus" aria-live="polite">Loading orbit data…</p>
+  </header>
+
+  <aside class="rail" id="rail" aria-label="Find and filter">
+    <div class="search">
+      <label for="search" class="sr-only">Search satellites by name or NORAD number</label>
+      <input id="search" type="search" placeholder="Search ISS, Cartosat, 25544…" autocomplete="off" spellcheck="false">
+      <ul id="results" role="listbox" aria-label="Search results" hidden></ul>
+    </div>
+
+    <details class="block" open id="layersBlock">
+      <summary>Layers</summary>
+      <ul id="layers" class="layers"></ul>
+      <div class="seg" role="radiogroup" aria-label="Orbit type" id="orbitFilter">
+        <button role="radio" aria-checked="true" data-orbit="ALL">All</button>
+        <button role="radio" aria-checked="false" data-orbit="LEO" title="Low Earth orbit, below 2,000 km">LEO</button>
+        <button role="radio" aria-checked="false" data-orbit="MEO" title="Medium Earth orbit">MEO</button>
+        <button role="radio" aria-checked="false" data-orbit="GEO" title="Geostationary">GEO</button>
+        <button role="radio" aria-checked="false" data-orbit="HEO" title="Highly elliptical">HEO</button>
+      </div>
+    </details>
+
+    <div class="rail-actions">
+      <button class="btn" id="openTimeline">Recent launches</button>
+      <button class="btn ghost" id="openLocation">Set my location</button>
+    </div>
+    <p class="source">Orbits: <a href="https://celestrak.org" target="_blank" rel="noopener">CelesTrak</a> GP data, propagated with SGP4 in your browser.</p>
+  </aside>
+
+  <section class="panel detail" id="detail" hidden aria-labelledby="dName">
+    <div class="panel-head">
+      <div>
+        <h2 id="dName">—</h2>
+        <p class="ids" id="dIds"></p>
+      </div>
+      <button class="icon" id="closeDetail" aria-label="Close details">✕</button>
+    </div>
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" aria-controls="tabNow" id="tNow">Now</button>
+      <button role="tab" aria-selected="false" aria-controls="tabPasses" id="tPasses">Passes</button>
+      <button role="tab" aria-selected="false" aria-controls="tabAbout" id="tAbout">Orbit</button>
+    </div>
+    <div role="tabpanel" id="tabNow" aria-labelledby="tNow">
+      <dl class="readout" id="dNow"></dl>
+      <div class="row">
+        <button class="btn" id="followBtn" aria-pressed="false">Follow</button>
+        <button class="btn ghost" id="shareBtn">Copy share link</button>
+        <button class="btn ghost" id="askAbout">Ask Orbit about it</button>
+      </div>
+    </div>
+    <div role="tabpanel" id="tabPasses" aria-labelledby="tPasses" hidden>
+      <p class="hint" id="passHint"></p>
+      <ol class="passes" id="passList"></ol>
+    </div>
+    <div role="tabpanel" id="tabAbout" aria-labelledby="tAbout" hidden>
+      <dl class="readout" id="dOrbit"></dl>
+      <p class="hint" id="epochHint"></p>
+    </div>
+  </section>
+
+  <section class="panel timeline" id="timeline" hidden aria-labelledby="tlTitle">
+    <div class="panel-head">
+      <div>
+        <h2 id="tlTitle">Recent launches</h2>
+        <p class="ids">Everything catalogued in the last 30 days</p>
+      </div>
+      <button class="icon" id="closeTimeline" aria-label="Close launches">✕</button>
+    </div>
+    <ol class="tl" id="tlList"><li class="hint">Loading launches…</li></ol>
+  </section>
+
+  <section class="panel chat" id="chat" hidden aria-labelledby="chatTitle">
+    <div class="panel-head">
+      <div>
+        <h2 id="chatTitle">Ask Orbit</h2>
+        <p class="ids" id="chatCtx">AI analyst · uses what's on your globe</p>
+      </div>
+      <button class="icon" id="closeChat" aria-label="Close Ask Orbit">✕</button>
+    </div>
+    <div class="msgs" id="msgs" aria-live="polite">
+      <div class="msg model"><p>Ask me anything — how the ISS stays up, why Starlink trains glow at dusk, or what the selected satellite is doing right now.</p></div>
+    </div>
+    <div class="suggest" id="suggest">
+      <button>When can I see the ISS tonight?</button>
+      <button>How many Starlink satellites are up?</button>
+      <button>What is a geostationary orbit?</button>
+    </div>
+    <form class="compose" id="compose">
+      <label for="ask" class="sr-only">Your question</label>
+      <textarea id="ask" rows="1" maxlength="2000" placeholder="Ask Orbit anything"></textarea>
+      <button class="btn" type="submit" id="sendBtn">Send</button>
+    </form>
+    <p class="fine">Answers by Google Gemini. Don't share personal details.</p>
+  </section>
+
+  <dialog id="locDialog" aria-labelledby="locTitle">
+    <form method="dialog" class="loc">
+      <h2 id="locTitle">Where are you watching from?</h2>
+      <p class="hint">Used only in your browser to predict passes. Nothing is sent to our servers.</p>
+      <button class="btn" type="button" id="useGps">Use my current location</button>
+      <label for="city">Or pick a city</label>
+      <select id="city"></select>
+      <div class="row end">
+        <button class="btn ghost" value="cancel">Cancel</button>
+        <button class="btn" value="ok" id="saveCity">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <footer class="timebar" aria-label="Time controls">
+    <button class="icon play" id="playBtn" aria-label="Pause">❚❚</button>
+    <div class="speeds" role="radiogroup" aria-label="Playback speed" id="speeds">
+      <button role="radio" aria-checked="true" data-speed="1">1×</button>
+      <button role="radio" aria-checked="false" data-speed="60">1 min/s</button>
+      <button role="radio" aria-checked="false" data-speed="600">10 min/s</button>
+      <button role="radio" aria-checked="false" data-speed="3600">1 h/s</button>
+    </div>
+    <time id="simTime" class="simtime"></time>
+    <button class="btn ghost small" id="nowBtn" hidden>Back to now</button>
+  </footer>
+
+  <button class="ask-fab" id="askFab" aria-haspopup="dialog">Ask Orbit</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="13" fill="#1d3b8f"/>
+      <path d="M19 32a13 13 0 0 0 26 0" fill="#3f7bff"/>
+      <ellipse cx="32" cy="32" rx="27" ry="10" fill="none" stroke="#ffb547" stroke-width="3" transform="rotate(-24 32 32)"/>
+      <circle cx="54.5" cy="21.6" r="4.2" fill="#ffb547"/>
+    </symbol>
+  </svg>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

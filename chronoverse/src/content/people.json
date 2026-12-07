@@ -1,0 +1,2387 @@
+[
+  {
+    "id": "buddha",
+    "name": "Siddhartha Gautama (the Buddha)",
+    "roles": [
+      "Religious and intellectual figure",
+      "Philosopher"
+    ],
+    "region": "South Asia",
+    "born": {
+      "y": -563,
+      "approx": true,
+      "note": "Traditional dating c. 563–483 BCE; many scholars now prefer c. 480–400 BCE."
+    },
+    "died": {
+      "y": -483,
+      "approx": true
+    },
+    "origin": "Lumbini, in present-day Nepal (Shakya republic)",
+    "coords": [
+      83.28,
+      27.47
+    ],
+    "summary": "Founder of Buddhism, who taught the Four Noble Truths and the Eightfold Path in the Ganga plain during the age of the Mahajanapadas.",
+    "achievements": [
+      "Taught a path to liberation (nirvana) from suffering",
+      "Founded the monastic community (sangha)"
+    ],
+    "significance": "Buddhism spread across Asia and became one of the world's major religious and philosophical traditions.",
+    "civs": [
+      "mahajanapadas"
+    ],
+    "sources": [
+      "wp:Gautama_Buddha",
+      "brit:Buddha",
+      "unesco:666"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "chandragupta-maurya",
+    "name": "Chandragupta Maurya",
+    "roles": [
+      "Ruler",
+      "Emperor"
+    ],
+    "region": "South Asia",
+    "born": {
+      "y": -350,
+      "approx": true,
+      "note": "Birth date unknown; mid-4th century BCE."
+    },
+    "died": {
+      "y": -295,
+      "approx": true
+    },
+    "reign": {
+      "start": -322,
+      "end": -298,
+      "approx": true
+    },
+    "origin": "Magadha, India (origins debated)",
+    "coords": [
+      85.14,
+      25.61
+    ],
+    "summary": "Founder of the Mauryan Empire who overthrew the Nanda dynasty and fought and then concluded a treaty with Seleucus I Nicator (c. 305–303 BCE).",
+    "achievements": [
+      "Founded the Mauryan Empire",
+      "Gained territories in the north-west from the Seleucid Empire"
+    ],
+    "significance": "Created the first state to rule most of the Indian subcontinent.",
+    "civs": [
+      "maurya"
+    ],
+    "sources": [
+      "wp:Chandragupta_Maurya",
+      "brit:Chandragupta",
+      "src:megasthenes"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-04",
+    "interpretations": [
+      {
+        "topic": "Later life",
+        "views": [
+          "Jain tradition holds that he abdicated and became a Jain monk at Shravanabelagola.",
+          "Other sources are silent on his last years."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ashoka",
+    "name": "Ashoka",
+    "roles": [
+      "Ruler",
+      "Emperor"
+    ],
+    "region": "South Asia",
+    "featured": true,
+    "born": {
+      "y": -304,
+      "approx": true
+    },
+    "died": {
+      "y": -232,
+      "approx": true
+    },
+    "reign": {
+      "start": -268,
+      "end": -232,
+      "approx": true
+    },
+    "origin": "Pataliputra, India",
+    "coords": [
+      85.14,
+      25.61
+    ],
+    "summary": "Mauryan emperor whose remorse after the conquest of Kalinga is recorded in his own inscriptions; he promoted dhamma (ethical conduct), religious tolerance and welfare.",
+    "achievements": [
+      "Issued rock and pillar edicts across the empire",
+      "Supported Buddhist missions to Sri Lanka and beyond",
+      "Built stupas and the pillars whose Lion Capital became India's national emblem"
+    ],
+    "significance": "His edicts are among the earliest written records from India and a rare first-person voice of an ancient ruler.",
+    "civs": [
+      "maurya"
+    ],
+    "events": [
+      "kalinga-war"
+    ],
+    "sources": [
+      "wp:Ashoka",
+      "brit:Ashoka",
+      "src:ashoka-edicts",
+      "src:thapar-2002"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "kautilya",
+    "name": "Kautilya (Chanakya)",
+    "roles": [
+      "Philosopher",
+      "Political leader"
+    ],
+    "region": "South Asia",
+    "born": {
+      "y": -375,
+      "approx": true,
+      "note": "Dates unknown; traditionally the 4th century BCE."
+    },
+    "origin": "Traditionally Taxila or Magadha",
+    "coords": [
+      72.83,
+      33.74
+    ],
+    "summary": "Traditionally the minister of Chandragupta Maurya and author of the Arthashastra, a treatise on statecraft, economics and law.",
+    "achievements": [
+      "Arthashastra attributed to him"
+    ],
+    "significance": "The Arthashastra is a key text for the history of Indian political thought.",
+    "civs": [
+      "maurya"
+    ],
+    "sources": [
+      "wp:Chanakya",
+      "wp:Arthashastra",
+      "brit:Kautilya"
+    ],
+    "confidence": "debated",
+    "review": "editorial-draft",
+    "updated": "2026-12-04",
+    "interpretations": [
+      {
+        "topic": "Authorship and date of the Arthashastra",
+        "views": [
+          "Tradition attributes it to Chanakya in the 4th century BCE.",
+          "Many scholars (e.g. Thomas Trautmann, Patrick Olivelle) argue it was composed and revised by several authors between roughly the 2nd century BCE and 3rd century CE."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aryabhata",
+    "name": "Aryabhata",
+    "roles": [
+      "Mathematician",
+      "Scientist"
+    ],
+    "region": "South Asia",
+    "featured": true,
+    "born": {
+      "y": 476,
+      "note": "He states he was 23 years old in 3600 of the Kali Yuga (499 CE)."
+    },
+    "died": {
+      "y": 550,
+      "approx": true
+    },
+    "origin": "Probably Kusumapura (Pataliputra)",
+    "coords": [
+      85.14,
+      25.61
+    ],
+    "summary": "Mathematician-astronomer whose Aryabhatiya (499 CE) treats arithmetic, algebra, trigonometry and astronomy, including the Earth's rotation on its axis.",
+    "achievements": [
+      "Aryabhatiya (499 CE)",
+      "Approximation of π as 3.1416",
+      "Proposed that the Earth rotates daily on its axis"
+    ],
+    "significance": "Founded a major school of Indian mathematical astronomy; India's first satellite (1975) was named after him.",
+    "civs": [
+      "gupta"
+    ],
+    "sources": [
+      "wp:Aryabhata",
+      "brit:Aryabhata I"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "kalidasa",
+    "name": "Kalidasa",
+    "roles": [
+      "Writer"
+    ],
+    "region": "South Asia",
+    "born": {
+      "y": 375,
+      "approx": true,
+      "note": "Dates unknown; most scholars place him in the 4th–5th century CE."
+    },
+    "origin": "Probably Ujjain (uncertain)",
+    "coords": [
+      75.78,
+      23.18
+    ],
+    "summary": "Classical Sanskrit poet and dramatist, author of Abhijnanashakuntalam, Meghaduta and Raghuvamsha.",
+    "achievements": [
+      "Abhijnanashakuntalam (drama)",
+      "Meghaduta (lyric poem)",
+      "Raghuvamsha and Kumarasambhava (epic poems)"
+    ],
+    "significance": "Regarded as the greatest poet of classical Sanskrit literature.",
+    "civs": [
+      "gupta"
+    ],
+    "sources": [
+      "wp:Kālidāsa",
+      "brit:Kalidasa"
+    ],
+    "confidence": "debated",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "rajaraja-chola",
+    "name": "Rajaraja Chola I",
+    "roles": [
+      "Ruler",
+      "Emperor"
+    ],
+    "region": "South Asia",
+    "born": {
+      "y": 947,
+      "approx": true
+    },
+    "died": {
+      "y": 1014
+    },
+    "reign": {
+      "start": 985,
+      "end": 1014
+    },
+    "origin": "Thanjavur region, Tamil Nadu",
+    "coords": [
+      79.13,
+      10.79
+    ],
+    "summary": "Chola emperor who expanded the empire across South India and northern Sri Lanka, conducted land surveys and built the Brihadisvara temple at Thanjavur.",
+    "achievements": [
+      "Brihadisvara temple (completed c. 1010)",
+      "Conquest of the Pandyas, Cheras and northern Sri Lanka",
+      "Systematic land revenue survey"
+    ],
+    "significance": "Transformed the Cholas into a major Indian Ocean power.",
+    "civs": [
+      "chola"
+    ],
+    "sources": [
+      "wp:Rajaraja_I",
+      "brit:Rajaraja I",
+      "unesco:250"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "krishnadevaraya",
+    "name": "Krishnadevaraya",
+    "roles": [
+      "Ruler",
+      "Emperor",
+      "Writer"
+    ],
+    "region": "South Asia",
+    "born": {
+      "y": 1471
+    },
+    "died": {
+      "y": 1529
+    },
+    "reign": {
+      "start": 1509,
+      "end": 1529
+    },
+    "origin": "Vijayanagara (Hampi)",
+    "coords": [
+      76.47,
+      15.33
+    ],
+    "summary": "The most celebrated Vijayanagara emperor, a successful military leader and patron of literature who himself wrote the Telugu poem Amuktamalyada.",
+    "achievements": [
+      "Campaigns against the Deccan sultanates and the Gajapatis of Odisha",
+      "Patron of the Ashtadiggajas (eight poets)",
+      "Author of Amuktamalyada"
+    ],
+    "significance": "His reign is regarded as the high point of Vijayanagara power and culture.",
+    "civs": [
+      "vijayanagara"
+    ],
+    "sources": [
+      "wp:Krishnadevaraya",
+      "brit:Krishnadevaraya",
+      "src:paes-nunes"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "akbar",
+    "name": "Akbar",
+    "roles": [
+      "Ruler",
+      "Emperor",
+      "Reformer"
+    ],
+    "region": "South Asia",
+    "featured": true,
+    "born": {
+      "y": 1542,
+      "md": "10-15"
+    },
+    "died": {
+      "y": 1605,
+      "md": "10-27"
+    },
+    "reign": {
+      "start": 1556,
+      "end": 1605
+    },
+    "origin": "Umarkot, Sindh (present-day Pakistan)",
+    "coords": [
+      69.73,
+      25.36
+    ],
+    "summary": "Third Mughal emperor who consolidated the empire, created the mansabdari and revenue systems, and promoted religious dialogue at Fatehpur Sikri.",
+    "achievements": [
+      "Mansabdari system and Todar Mal's revenue reforms",
+      "Abolished the jizya tax on non-Muslims (1564)",
+      "Ibadat Khana debates and policy of sulh-i kul",
+      "Commissioned the Akbarnama and translations of Sanskrit texts into Persian"
+    ],
+    "significance": "Shaped Mughal administration for more than a century.",
+    "civs": [
+      "mughal"
+    ],
+    "sources": [
+      "wp:Akbar",
+      "brit:Akbar",
+      "src:akbarnama",
+      "src:richards-1993"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "shivaji",
+    "name": "Shivaji",
+    "roles": [
+      "Ruler",
+      "Emperor"
+    ],
+    "region": "South Asia",
+    "born": {
+      "y": 1630,
+      "md": "02-19",
+      "note": "The Government of Maharashtra uses 19 February 1630; another tradition gives 1627."
+    },
+    "died": {
+      "y": 1680,
+      "md": "04-03"
+    },
+    "reign": {
+      "start": 1674,
+      "end": 1680,
+      "md": "06-06"
+    },
+    "origin": "Shivneri Fort, near Junnar, Maharashtra",
+    "coords": [
+      73.86,
+      19.2
+    ],
+    "summary": "Founder of the Maratha kingdom, crowned Chhatrapati at Raigad in 1674, known for fort-based defence, a navy and administrative reforms.",
+    "achievements": [
+      "Founded the Maratha state",
+      "Built a network of hill and sea forts",
+      "Established the Ashta Pradhan council of ministers"
+    ],
+    "significance": "Laid the foundation for the Maratha power that dominated 18th-century India.",
+    "civs": [
+      "maratha"
+    ],
+    "sources": [
+      "wp:Shivaji",
+      "brit:Shivaji",
+      "src:gordon-1993"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "ranjit-singh",
+    "name": "Maharaja Ranjit Singh",
+    "roles": [
+      "Ruler",
+      "Emperor"
+    ],
+    "region": "South Asia",
+    "born": {
+      "y": 1780,
+      "md": "11-13"
+    },
+    "died": {
+      "y": 1839,
+      "md": "06-27"
+    },
+    "origin": "Gujranwala, Punjab (present-day Pakistan)",
+    "coords": [
+      74.19,
+      32.16
+    ],
+    "summary": "Founder of the Sikh Empire who took Lahore in 1799 and built a modernised army with European-trained officers.",
+    "achievements": [
+      "Unified the Sikh misls into a kingdom",
+      "Annexed Multan, Kashmir and Peshawar",
+      "Covered the Harmandir Sahib (Golden Temple) with gilded copper"
+    ],
+    "significance": "Created the last major independent state in north-west India before British annexation.",
+    "civs": [
+      "sikh-empire"
+    ],
+    "sources": [
+      "wp:Ranjit_Singh",
+      "brit:Ranjit Singh"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "lakshmibai",
+    "name": "Rani Lakshmibai of Jhansi",
+    "roles": [
+      "Ruler",
+      "Revolutionary"
+    ],
+    "region": "South Asia",
+    "born": {
+      "y": 1828,
+      "approx": true,
+      "note": "Birth year given as 1828 or 1835 in different sources."
+    },
+    "died": {
+      "y": 1858,
+      "md": "06-18",
+      "note": "Death date per most accounts; some give 17 June."
+    },
+    "origin": "Varanasi",
+    "coords": [
+      83.0,
+      25.32
+    ],
+    "summary": "Queen of Jhansi who became a leading figure of the Revolt of 1857 after the British annexed Jhansi under the doctrine of lapse; killed in battle near Gwalior.",
+    "achievements": [
+      "Defended Jhansi in 1858",
+      "Fought at Kalpi and Gwalior"
+    ],
+    "significance": "A lasting symbol of resistance to colonial rule in India.",
+    "civs": [
+      "british-india"
+    ],
+    "events": [
+      "revolt-1857"
+    ],
+    "sources": [
+      "wp:Rani_of_Jhansi",
+      "brit:Lakshmi Bai"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "gandhi",
+    "name": "Mohandas Karamchand Gandhi",
+    "roles": [
+      "Political leader",
+      "Reformer",
+      "Philosopher"
+    ],
+    "region": "South Asia",
+    "featured": true,
+    "born": {
+      "y": 1869,
+      "md": "10-02"
+    },
+    "died": {
+      "y": 1948,
+      "md": "01-30"
+    },
+    "origin": "Porbandar, Gujarat",
+    "coords": [
+      69.6,
+      21.64
+    ],
+    "summary": "Leader of the Indian independence movement who developed satyagraha (nonviolent resistance), first in South Africa and then in campaigns such as Non-Cooperation, the Salt March and Quit India.",
+    "achievements": [
+      "Satyagraha campaigns in South Africa (from 1906)",
+      "Led the Non-Cooperation Movement (1920–22)",
+      "Salt March (1930)",
+      "Quit India Movement (1942)",
+      "Campaigned against untouchability"
+    ],
+    "significance": "His methods influenced civil-rights movements worldwide; he was assassinated in Delhi on 30 January 1948.",
+    "civs": [
+      "british-india"
+    ],
+    "events": [
+      "non-cooperation",
+      "salt-march",
+      "quit-india"
+    ],
+    "sources": [
+      "wp:Mahatma_Gandhi",
+      "brit:Mahatma Gandhi",
+      "src:gandhi-cwmg"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "ambedkar",
+    "name": "B. R. Ambedkar",
+    "roles": [
+      "Political leader",
+      "Reformer",
+      "Writer"
+    ],
+    "region": "South Asia",
+    "featured": true,
+    "born": {
+      "y": 1891,
+      "md": "04-14"
+    },
+    "died": {
+      "y": 1956,
+      "md": "12-06"
+    },
+    "origin": "Mhow (now Dr. Ambedkar Nagar), Madhya Pradesh",
+    "coords": [
+      75.76,
+      22.55
+    ],
+    "summary": "Jurist, economist and social reformer who chaired the Drafting Committee of the Constitution of India and led the movement against caste discrimination.",
+    "achievements": [
+      "Chairman of the Constitution Drafting Committee (from 1947)",
+      "First Law Minister of independent India",
+      "Annihilation of Caste (1936)",
+      "Led a mass conversion to Buddhism in 1956"
+    ],
+    "significance": "Central figure in Indian constitutionalism and the struggle for Dalit rights.",
+    "civs": [
+      "republic-india"
+    ],
+    "events": [
+      "constitution-adopted"
+    ],
+    "sources": [
+      "wp:B._R._Ambedkar",
+      "brit:Bhimrao Ramji Ambedkar",
+      "src:cad"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "nehru",
+    "name": "Jawaharlal Nehru",
+    "roles": [
+      "Political leader",
+      "Writer"
+    ],
+    "region": "South Asia",
+    "born": {
+      "y": 1889,
+      "md": "11-14"
+    },
+    "died": {
+      "y": 1964,
+      "md": "05-27"
+    },
+    "origin": "Allahabad (Prayagraj)",
+    "coords": [
+      81.85,
+      25.44
+    ],
+    "summary": "Independence leader and India's first Prime Minister (1947–1964), associated with parliamentary democracy, planned development and non-alignment.",
+    "achievements": [
+      "Moved the Objectives Resolution in the Constituent Assembly (1946)",
+      "First Prime Minister of India",
+      "The Discovery of India (1946)"
+    ],
+    "significance": "Shaped the institutions and foreign policy of early independent India.",
+    "civs": [
+      "republic-india"
+    ],
+    "events": [
+      "independence-1947",
+      "constituent-assembly"
+    ],
+    "sources": [
+      "wp:Jawaharlal_Nehru",
+      "brit:Jawaharlal Nehru"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "patel",
+    "name": "Vallabhbhai Patel",
+    "roles": [
+      "Political leader"
+    ],
+    "region": "South Asia",
+    "born": {
+      "y": 1875,
+      "md": "10-31"
+    },
+    "died": {
+      "y": 1950,
+      "md": "12-15"
+    },
+    "origin": "Nadiad, Gujarat",
+    "coords": [
+      72.86,
+      22.69
+    ],
+    "summary": "Independence leader and India's first Deputy Prime Minister and Home Minister, who led the integration of the princely states into the Indian Union.",
+    "achievements": [
+      "Bardoli Satyagraha (1928)",
+      "Integration of more than 500 princely states",
+      "Chaired Constituent Assembly committees on fundamental rights and minorities"
+    ],
+    "significance": "Key architect of India's territorial and administrative consolidation.",
+    "civs": [
+      "republic-india"
+    ],
+    "events": [
+      "independence-1947"
+    ],
+    "sources": [
+      "wp:Vallabhbhai_Patel",
+      "brit:Vallabhbhai Jhaverbhai Patel"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "bose",
+    "name": "Subhas Chandra Bose",
+    "roles": [
+      "Political leader",
+      "Revolutionary"
+    ],
+    "region": "South Asia",
+    "born": {
+      "y": 1897,
+      "md": "01-23"
+    },
+    "died": {
+      "y": 1945,
+      "md": "08-18",
+      "note": "Died after a plane crash in Taiwan according to the Shah Nawaz (1956) and Khosla Commission (1970–74) inquiries; the Mukherjee Commission (2005) disputed this. The government did not accept the Mukherjee findings."
+    },
+    "origin": "Cuttack, Odisha",
+    "coords": [
+      85.88,
+      20.46
+    ],
+    "summary": "Congress president (1938–39) who later led the Indian National Army with Axis support during the Second World War.",
+    "achievements": [
+      "President of the Indian National Congress (1938, 1939)",
+      "Founded the Forward Bloc (1939)",
+      "Led the Indian National Army and the Provisional Government of Free India (1943)"
+    ],
+    "significance": "The INA trials of 1945–46 stirred nationalist sentiment in the final years of British rule.",
+    "civs": [
+      "british-india"
+    ],
+    "sources": [
+      "wp:Subhas_Chandra_Bose",
+      "brit:Subhas Chandra Bose"
+    ],
+    "confidence": "debated",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "bhagat-singh",
+    "name": "Bhagat Singh",
+    "roles": [
+      "Revolutionary",
+      "Writer"
+    ],
+    "region": "South Asia",
+    "born": {
+      "y": 1907,
+      "md": "09-28",
+      "note": "Some sources give 27 September."
+    },
+    "died": {
+      "y": 1931,
+      "md": "03-23"
+    },
+    "origin": "Banga, Lyallpur district, Punjab (present-day Pakistan)",
+    "coords": [
+      73.37,
+      31.25
+    ],
+    "summary": "Revolutionary socialist of the Hindustan Socialist Republican Association, executed by the British in Lahore at the age of 23.",
+    "achievements": [
+      "Assembly bomb protest (1929) with B. K. Dutt",
+      "Essay 'Why I am an Atheist' (1930)"
+    ],
+    "significance": "One of the most popular figures of the Indian freedom struggle.",
+    "civs": [
+      "british-india"
+    ],
+    "sources": [
+      "wp:Bhagat_Singh",
+      "brit:Bhagat Singh"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "hammurabi",
+    "name": "Hammurabi",
+    "roles": [
+      "Ruler"
+    ],
+    "region": "Middle East",
+    "reign": {
+      "start": -1792,
+      "end": -1750,
+      "approx": true,
+      "debated": "Middle chronology."
+    },
+    "born": {
+      "y": -1810,
+      "approx": true
+    },
+    "origin": "Babylon",
+    "coords": [
+      44.42,
+      32.54
+    ],
+    "summary": "Sixth king of the First Dynasty of Babylon, who united Mesopotamia and issued the law code inscribed on a basalt stele now in the Louvre.",
+    "achievements": [
+      "Unified southern and northern Mesopotamia",
+      "Code of Hammurabi"
+    ],
+    "significance": "His code is among the most complete ancient legal texts.",
+    "civs": [
+      "babylon"
+    ],
+    "events": [
+      "hammurabi-code"
+    ],
+    "sources": [
+      "wp:Hammurabi",
+      "brit:Hammurabi",
+      "src:louvre-hammurabi"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "cyrus",
+    "name": "Cyrus the Great",
+    "roles": [
+      "Ruler",
+      "Emperor"
+    ],
+    "region": "Middle East",
+    "born": {
+      "y": -600,
+      "approx": true
+    },
+    "died": {
+      "y": -530
+    },
+    "reign": {
+      "start": -559,
+      "end": -530,
+      "approx": "start"
+    },
+    "origin": "Anshan, Persis (Iran)",
+    "coords": [
+      52.4,
+      30.0
+    ],
+    "summary": "Founder of the Achaemenid Empire who conquered Media, Lydia and Babylon (539 BCE).",
+    "achievements": [
+      "Conquest of Babylon (539 BCE)",
+      "Cyrus Cylinder",
+      "Allowed deported peoples, including Judeans, to return"
+    ],
+    "significance": "Remembered in Persian, Greek and Hebrew traditions as a model ruler.",
+    "civs": [
+      "achaemenid"
+    ],
+    "sources": [
+      "wp:Cyrus_the_Great",
+      "brit:Cyrus II",
+      "src:british-museum"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "confucius",
+    "name": "Confucius (Kong Qiu)",
+    "roles": [
+      "Philosopher",
+      "Religious and intellectual figure"
+    ],
+    "region": "East Asia",
+    "featured": true,
+    "born": {
+      "y": -551,
+      "note": "Traditional dates 551–479 BCE."
+    },
+    "died": {
+      "y": -479
+    },
+    "origin": "Qufu, State of Lu (Shandong)",
+    "coords": [
+      116.99,
+      35.6
+    ],
+    "summary": "Teacher and philosopher whose ideas on ethics, ritual, family and government, recorded by his disciples in the Analects, became the foundation of Confucianism.",
+    "achievements": [
+      "Teachings recorded in the Analects (Lunyu)",
+      "Model of the scholar-teacher"
+    ],
+    "significance": "Confucianism shaped government, education and social values across East Asia for two millennia.",
+    "civs": [
+      "zhou"
+    ],
+    "sources": [
+      "wp:Confucius",
+      "brit:Confucius",
+      "unesco:704"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "socrates",
+    "name": "Socrates",
+    "roles": [
+      "Philosopher"
+    ],
+    "region": "Europe",
+    "born": {
+      "y": -470,
+      "approx": true
+    },
+    "died": {
+      "y": -399
+    },
+    "origin": "Athens",
+    "coords": [
+      23.73,
+      37.98
+    ],
+    "summary": "Athenian philosopher who wrote nothing himself; known through Plato and Xenophon for questioning dialogue and for his trial and execution in 399 BCE.",
+    "achievements": [
+      "Socratic method of questioning",
+      "Influence on Plato and later philosophy"
+    ],
+    "significance": "A foundational figure of Western philosophy.",
+    "civs": [
+      "ancient-greece"
+    ],
+    "sources": [
+      "wp:Socrates",
+      "brit:Socrates"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "aristotle",
+    "name": "Aristotle",
+    "roles": [
+      "Philosopher",
+      "Scientist"
+    ],
+    "region": "Europe",
+    "born": {
+      "y": -384
+    },
+    "died": {
+      "y": -322
+    },
+    "origin": "Stagira, Chalcidice",
+    "coords": [
+      23.79,
+      40.53
+    ],
+    "summary": "Philosopher and scientist, student of Plato and tutor of Alexander, who wrote on logic, ethics, politics, biology and physics and founded the Lyceum.",
+    "achievements": [
+      "Systematic logic (syllogism)",
+      "Nicomachean Ethics and Politics",
+      "Biological classification from observation"
+    ],
+    "significance": "His works dominated European and Islamic scholarship for centuries.",
+    "civs": [
+      "ancient-greece"
+    ],
+    "sources": [
+      "wp:Aristotle",
+      "brit:Aristotle"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "alexander",
+    "name": "Alexander the Great",
+    "roles": [
+      "Ruler",
+      "Emperor"
+    ],
+    "region": "Europe",
+    "born": {
+      "y": -356,
+      "note": "Traditionally July 356 BCE."
+    },
+    "died": {
+      "y": -323,
+      "note": "10 or 11 June 323 BCE, in Babylon."
+    },
+    "reign": {
+      "start": -336,
+      "end": -323
+    },
+    "origin": "Pella, Macedon",
+    "coords": [
+      22.52,
+      40.76
+    ],
+    "summary": "King of Macedon who conquered the Achaemenid Empire and reached the Indus valley, where he fought Porus at the Hydaspes (326 BCE).",
+    "achievements": [
+      "Conquest of the Persian Empire (334–330 BCE)",
+      "Founded cities including Alexandria in Egypt",
+      "Campaign in the Punjab"
+    ],
+    "significance": "His conquests began the Hellenistic period, spreading Greek culture across western Asia.",
+    "civs": [
+      "ancient-greece",
+      "achaemenid"
+    ],
+    "sources": [
+      "wp:Alexander_the_Great",
+      "brit:Alexander the Great"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "qin-shi-huang",
+    "name": "Qin Shi Huang",
+    "roles": [
+      "Ruler",
+      "Emperor"
+    ],
+    "region": "East Asia",
+    "born": {
+      "y": -259
+    },
+    "died": {
+      "y": -210
+    },
+    "reign": {
+      "start": -221,
+      "end": -210
+    },
+    "origin": "Handan, State of Zhao",
+    "coords": [
+      114.49,
+      36.6
+    ],
+    "summary": "King of Qin who conquered the other Warring States and proclaimed himself the first emperor of a unified China in 221 BCE.",
+    "achievements": [
+      "Unified China (221 BCE)",
+      "Standardised script, currency, weights and axle widths",
+      "Mausoleum with the Terracotta Army"
+    ],
+    "significance": "Founded the imperial system that lasted until 1912.",
+    "civs": [
+      "qin"
+    ],
+    "events": [
+      "qin-unification"
+    ],
+    "sources": [
+      "wp:Qin_Shi_Huang",
+      "brit:Shihuangdi",
+      "src:sima-qian",
+      "unesco:441"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "julius-caesar",
+    "name": "Julius Caesar",
+    "roles": [
+      "Political leader",
+      "Writer"
+    ],
+    "region": "Europe",
+    "born": {
+      "y": -100,
+      "note": "12 or 13 July 100 BCE."
+    },
+    "died": {
+      "y": -44,
+      "md": "03-15",
+      "note": "Julian/Roman calendar date (Ides of March)."
+    },
+    "origin": "Rome",
+    "coords": [
+      12.49,
+      41.89
+    ],
+    "summary": "Roman general and statesman who conquered Gaul, won a civil war against Pompey and was appointed dictator for life before his assassination.",
+    "achievements": [
+      "Conquest of Gaul (58–50 BCE)",
+      "Julian calendar reform (46 BCE)",
+      "Commentaries on the Gallic War"
+    ],
+    "significance": "His career marked the end of the Roman Republic.",
+    "civs": [
+      "roman-republic"
+    ],
+    "events": [
+      "caesar-assassination"
+    ],
+    "sources": [
+      "wp:Julius_Caesar",
+      "brit:Julius Caesar"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "augustus",
+    "name": "Augustus",
+    "roles": [
+      "Ruler",
+      "Emperor"
+    ],
+    "region": "Europe",
+    "born": {
+      "y": -63,
+      "md": "09-23"
+    },
+    "died": {
+      "y": 14,
+      "md": "08-19"
+    },
+    "reign": {
+      "start": -27,
+      "end": 14
+    },
+    "origin": "Rome",
+    "coords": [
+      12.49,
+      41.89
+    ],
+    "summary": "Caesar's heir, who defeated Antony and Cleopatra and became the first Roman emperor, establishing a long period of relative peace (the Pax Romana).",
+    "achievements": [
+      "Founded the principate",
+      "Reorganised provinces and the army",
+      "Res Gestae Divi Augusti (his own account of his deeds)"
+    ],
+    "significance": "Created the institutional framework of the Roman Empire.",
+    "civs": [
+      "roman-empire"
+    ],
+    "sources": [
+      "wp:Augustus",
+      "brit:Augustus",
+      "src:res-gestae"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "justinian",
+    "name": "Justinian I",
+    "roles": [
+      "Ruler",
+      "Emperor"
+    ],
+    "region": "Europe",
+    "born": {
+      "y": 482,
+      "approx": true
+    },
+    "died": {
+      "y": 565,
+      "md": "11-14"
+    },
+    "reign": {
+      "start": 527,
+      "end": 565
+    },
+    "origin": "Tauresium, near Skopje",
+    "coords": [
+      21.43,
+      42.0
+    ],
+    "summary": "Byzantine emperor who reconquered Italy and North Africa, codified Roman law and built the Hagia Sophia.",
+    "achievements": [
+      "Corpus Juris Civilis",
+      "Hagia Sophia (537)",
+      "Reconquest of North Africa and Italy"
+    ],
+    "significance": "His law code underpins many civil-law systems.",
+    "civs": [
+      "byzantine"
+    ],
+    "sources": [
+      "wp:Justinian_I",
+      "brit:Justinian I"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "al-khwarizmi",
+    "name": "Muhammad ibn Musa al-Khwarizmi",
+    "roles": [
+      "Mathematician",
+      "Scientist"
+    ],
+    "region": "Middle East",
+    "born": {
+      "y": 780,
+      "approx": true
+    },
+    "died": {
+      "y": 850,
+      "approx": true
+    },
+    "origin": "Probably Khwarazm (Central Asia)",
+    "coords": [
+      60.36,
+      41.38
+    ],
+    "summary": "Scholar at Baghdad's House of Wisdom whose book on al-jabr gave algebra its name and whose name is the origin of the word 'algorithm'.",
+    "achievements": [
+      "The Compendious Book on Calculation by Completion and Balancing",
+      "Spread of Hindu-Arabic numerals to the Islamic world and later Europe"
+    ],
+    "significance": "Foundational figure in the history of algebra.",
+    "civs": [
+      "abbasid"
+    ],
+    "sources": [
+      "wp:Muhammad_ibn_Musa_al-Khwarizmi",
+      "brit:al-Khwarizmi"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "genghis-khan",
+    "name": "Genghis Khan (Temüjin)",
+    "roles": [
+      "Ruler",
+      "Emperor"
+    ],
+    "region": "Central Asia",
+    "born": {
+      "y": 1162,
+      "approx": true
+    },
+    "died": {
+      "y": 1227,
+      "note": "August 1227."
+    },
+    "reign": {
+      "start": 1206,
+      "end": 1227
+    },
+    "origin": "Mongolian steppe (near the Onon river)",
+    "coords": [
+      110.0,
+      48.5
+    ],
+    "summary": "Unifier of the Mongol tribes, proclaimed Great Khan in 1206, who launched conquests that created the Mongol Empire.",
+    "achievements": [
+      "Unified the Mongol tribes",
+      "Decimal military organisation",
+      "Conquests of northern China and Khwarazm"
+    ],
+    "significance": "Founded the largest contiguous land empire in history.",
+    "civs": [
+      "mongol"
+    ],
+    "sources": [
+      "wp:Genghis_Khan",
+      "brit:Genghis Khan"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "mansa-musa",
+    "name": "Mansa Musa",
+    "roles": [
+      "Ruler",
+      "Emperor"
+    ],
+    "region": "Africa",
+    "featured": true,
+    "reign": {
+      "start": 1312,
+      "end": 1337,
+      "approx": true
+    },
+    "born": {
+      "y": 1280,
+      "approx": true
+    },
+    "died": {
+      "y": 1337,
+      "approx": true
+    },
+    "origin": "Mali Empire",
+    "coords": [
+      -8.5,
+      12.0
+    ],
+    "summary": "Emperor of Mali whose pilgrimage to Mecca in 1324, passing through Cairo with large quantities of gold, became legendary.",
+    "achievements": [
+      "Hajj of 1324",
+      "Patronage of mosques and scholars in Timbuktu and Gao"
+    ],
+    "significance": "Brought Mali to the attention of the Mediterranean world; depicted on the Catalan Atlas (1375).",
+    "civs": [
+      "mali"
+    ],
+    "sources": [
+      "wp:Musa_I_of_Mali",
+      "brit:Musa I of Mali",
+      "src:levtzion-1973"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "ibn-battuta",
+    "name": "Ibn Battuta",
+    "roles": [
+      "Explorer",
+      "Writer"
+    ],
+    "region": "Africa",
+    "born": {
+      "y": 1304,
+      "md": "02-24"
+    },
+    "died": {
+      "y": 1368,
+      "approx": true,
+      "note": "1368 or 1369."
+    },
+    "origin": "Tangier, Morocco",
+    "coords": [
+      -5.81,
+      35.77
+    ],
+    "summary": "Moroccan traveller who journeyed for nearly 30 years across Africa, the Middle East, Central Asia, India (serving Muhammad bin Tughlaq as a qadi) and China.",
+    "achievements": [
+      "The Rihla, an account of his travels dictated to Ibn Juzayy"
+    ],
+    "significance": "His Rihla is a key source on the 14th-century Islamic world, including the Delhi Sultanate and Mali.",
+    "civs": [
+      "mali",
+      "delhi-sultanate"
+    ],
+    "sources": [
+      "wp:Ibn_Battuta",
+      "brit:Ibn Battuta",
+      "src:ibn-battuta-rihla"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "pachacuti",
+    "name": "Pachacuti",
+    "roles": [
+      "Ruler",
+      "Emperor"
+    ],
+    "region": "Americas",
+    "reign": {
+      "start": 1438,
+      "end": 1471,
+      "approx": true
+    },
+    "born": {
+      "y": 1418,
+      "approx": true
+    },
+    "died": {
+      "y": 1471,
+      "approx": true
+    },
+    "origin": "Cusco",
+    "coords": [
+      -71.97,
+      -13.53
+    ],
+    "summary": "Inca ruler who transformed the kingdom of Cusco into an empire; Machu Picchu is believed to have been built as his royal estate.",
+    "achievements": [
+      "Expansion of the Inca state",
+      "Rebuilding of Cusco",
+      "Machu Picchu estate"
+    ],
+    "significance": "Founder of the Inca imperial state.",
+    "civs": [
+      "inca"
+    ],
+    "sources": [
+      "wp:Pachacuti",
+      "brit:Pachacuti Inca Yupanqui",
+      "unesco:274"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "suleiman",
+    "name": "Suleiman I (the Magnificent)",
+    "roles": [
+      "Ruler",
+      "Emperor"
+    ],
+    "region": "Middle East",
+    "born": {
+      "y": 1494,
+      "note": "November 1494 or April 1495."
+    },
+    "died": {
+      "y": 1566,
+      "md": "09-06"
+    },
+    "reign": {
+      "start": 1520,
+      "end": 1566
+    },
+    "origin": "Trabzon",
+    "coords": [
+      39.72,
+      41.0
+    ],
+    "summary": "Longest-reigning Ottoman sultan, known in Turkish as Kanuni ('the Lawgiver'), whose reign saw expansion into Hungary and patronage of the architect Sinan.",
+    "achievements": [
+      "Conquest of Belgrade (1521) and victory at Mohács (1526)",
+      "Codification of Ottoman law (kanun)",
+      "Süleymaniye Mosque"
+    ],
+    "significance": "Symbol of the Ottoman Empire at its height.",
+    "civs": [
+      "ottoman"
+    ],
+    "sources": [
+      "wp:Suleiman_the_Magnificent",
+      "brit:Suleiman the Magnificent"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "leonardo",
+    "name": "Leonardo da Vinci",
+    "roles": [
+      "Artist",
+      "Scientist"
+    ],
+    "region": "Europe",
+    "born": {
+      "y": 1452,
+      "md": "04-15"
+    },
+    "died": {
+      "y": 1519,
+      "md": "05-02"
+    },
+    "origin": "Vinci, Republic of Florence",
+    "coords": [
+      10.93,
+      43.79
+    ],
+    "summary": "Renaissance painter, engineer and anatomist whose notebooks combine art and scientific observation.",
+    "achievements": [
+      "The Last Supper",
+      "Mona Lisa",
+      "Anatomical and engineering studies in his notebooks"
+    ],
+    "significance": "Archetype of the Renaissance polymath.",
+    "sources": [
+      "wp:Leonardo_da_Vinci",
+      "brit:Leonardo da Vinci"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "galileo",
+    "name": "Galileo Galilei",
+    "roles": [
+      "Scientist",
+      "Mathematician"
+    ],
+    "region": "Europe",
+    "born": {
+      "y": 1564,
+      "md": "02-15"
+    },
+    "died": {
+      "y": 1642,
+      "md": "01-08"
+    },
+    "origin": "Pisa",
+    "coords": [
+      10.4,
+      43.72
+    ],
+    "summary": "Astronomer and physicist whose telescopic observations supported heliocentrism and who was tried by the Roman Inquisition in 1633.",
+    "achievements": [
+      "Telescopic discoveries: moons of Jupiter, phases of Venus (1609–1610)",
+      "Laws of falling bodies",
+      "Dialogue Concerning the Two Chief World Systems (1632)"
+    ],
+    "significance": "Central figure of the Scientific Revolution.",
+    "sources": [
+      "wp:Galileo_Galilei",
+      "brit:Galileo"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "newton",
+    "name": "Isaac Newton",
+    "roles": [
+      "Scientist",
+      "Mathematician"
+    ],
+    "region": "Europe",
+    "born": {
+      "y": 1643,
+      "md": "01-04",
+      "note": "25 December 1642 in the Julian calendar then used in England."
+    },
+    "died": {
+      "y": 1727,
+      "md": "03-31",
+      "note": "20 March 1726/27 in the Julian calendar."
+    },
+    "origin": "Woolsthorpe, Lincolnshire",
+    "coords": [
+      -0.63,
+      52.81
+    ],
+    "summary": "Mathematician and physicist who formulated the laws of motion and universal gravitation and developed calculus (independently of Leibniz).",
+    "achievements": [
+      "Philosophiæ Naturalis Principia Mathematica (1687)",
+      "Opticks (1704)",
+      "Calculus"
+    ],
+    "significance": "His work defined classical physics for two centuries.",
+    "sources": [
+      "wp:Isaac_Newton",
+      "brit:Isaac Newton"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "napoleon",
+    "name": "Napoleon Bonaparte",
+    "roles": [
+      "Ruler",
+      "Emperor",
+      "Political leader"
+    ],
+    "region": "Europe",
+    "born": {
+      "y": 1769,
+      "md": "08-15"
+    },
+    "died": {
+      "y": 1821,
+      "md": "05-05"
+    },
+    "origin": "Ajaccio, Corsica",
+    "coords": [
+      8.74,
+      41.92
+    ],
+    "summary": "French general who rose during the Revolution, became Emperor of the French (1804) and dominated Europe until his defeat at Waterloo (1815).",
+    "achievements": [
+      "Civil Code (1804)",
+      "Reorganisation of French administration",
+      "Campaigns that dissolved the Holy Roman Empire"
+    ],
+    "significance": "Spread revolutionary legal and administrative reforms across Europe.",
+    "civs": [
+      "hre"
+    ],
+    "sources": [
+      "wp:Napoleon",
+      "brit:Napoleon I"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "marie-curie",
+    "name": "Marie Skłodowska-Curie",
+    "roles": [
+      "Scientist"
+    ],
+    "region": "Europe",
+    "born": {
+      "y": 1867,
+      "md": "11-07"
+    },
+    "died": {
+      "y": 1934,
+      "md": "07-04"
+    },
+    "origin": "Warsaw",
+    "coords": [
+      21.01,
+      52.23
+    ],
+    "summary": "Physicist and chemist who pioneered research on radioactivity and discovered polonium and radium.",
+    "achievements": [
+      "Nobel Prize in Physics (1903, shared)",
+      "Nobel Prize in Chemistry (1911)"
+    ],
+    "significance": "First person to win Nobel Prizes in two sciences.",
+    "sources": [
+      "wp:Marie_Curie",
+      "brit:Marie Curie",
+      "src:nobel"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "mandela",
+    "name": "Nelson Mandela",
+    "roles": [
+      "Political leader",
+      "Revolutionary"
+    ],
+    "region": "Africa",
+    "born": {
+      "y": 1918,
+      "md": "07-18"
+    },
+    "died": {
+      "y": 2013,
+      "md": "12-05"
+    },
+    "origin": "Mvezo, South Africa",
+    "coords": [
+      28.5,
+      -31.9
+    ],
+    "summary": "Anti-apartheid leader imprisoned for 27 years who became South Africa's first democratically elected president (1994–1999).",
+    "achievements": [
+      "Leadership of the African National Congress",
+      "Negotiated the end of apartheid",
+      "Nobel Peace Prize (1993, shared)"
+    ],
+    "significance": "Global symbol of reconciliation and the struggle against racial oppression.",
+    "sources": [
+      "wp:Nelson_Mandela",
+      "brit:Nelson Mandela",
+      "src:nobel"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "samudragupta",
+    "name": "Samudragupta",
+    "roles": [
+      "Emperor"
+    ],
+    "region": "South Asia",
+    "reign": {
+      "start": 335,
+      "end": 375,
+      "approx": true
+    },
+    "origin": "Gupta realm, Ganga valley",
+    "coords": [
+      85.14,
+      25.61
+    ],
+    "summary": "Gupta emperor whose campaigns are recorded in the Allahabad pillar praise-poem composed by his court poet Harishena.",
+    "achievements": [
+      "Expanded Gupta power across north India",
+      "Received tribute from rulers in the south and on the frontiers",
+      "Coins show him playing the veena"
+    ],
+    "significance": "Established the Gupta Empire as the dominant power of north India.",
+    "civs": [
+      "gupta"
+    ],
+    "interpretations": [
+      {
+        "topic": "How far did his conquests reach?",
+        "views": [
+          "The prashasti lists kings conquered, made tributary or reinstated.",
+          "Historians read it as royal praise and distinguish direct rule from claimed submission."
+        ]
+      }
+    ],
+    "sources": [
+      "src:allahabad-pillar",
+      "wp:Samudragupta",
+      "src:thapar-2002"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "chandragupta-ii",
+    "name": "Chandragupta II (Vikramaditya)",
+    "roles": [
+      "Emperor"
+    ],
+    "region": "South Asia",
+    "reign": {
+      "start": 376,
+      "end": 415,
+      "approx": true
+    },
+    "origin": "Gupta realm",
+    "coords": [
+      75.78,
+      23.18
+    ],
+    "summary": "Gupta emperor who defeated the Western Kshatrapas and extended Gupta rule to western India.",
+    "achievements": [
+      "Conquest of Gujarat and Malwa",
+      "The Chinese pilgrim Faxian visited India during his reign"
+    ],
+    "significance": "The Gupta Empire reached its greatest extent; tradition links Kalidasa to his court, though this is not proven.",
+    "civs": [
+      "gupta"
+    ],
+    "sources": [
+      "wp:Chandragupta_II",
+      "brit:Chandragupta II",
+      "src:thapar-2002"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "harshavardhana",
+    "name": "Harshavardhana",
+    "roles": [
+      "Ruler",
+      "Writer"
+    ],
+    "region": "South Asia",
+    "born": {
+      "y": 590,
+      "approx": true
+    },
+    "died": {
+      "y": 647
+    },
+    "reign": {
+      "start": 606,
+      "end": 647
+    },
+    "origin": "Thanesar (Haryana)",
+    "coords": [
+      76.83,
+      29.97
+    ],
+    "summary": "King of Kannauj and patron of Buddhism, known through Banabhatta's Harshacharita and the account of Xuanzang.",
+    "achievements": [
+      "Hegemony over much of north India",
+      "Patron of Nalanda",
+      "Credited with the Sanskrit plays Ratnavali, Priyadarshika and Nagananda"
+    ],
+    "significance": "The last great north Indian king before the age of regional powers.",
+    "civs": [
+      "harsha"
+    ],
+    "sources": [
+      "src:xuanzang",
+      "wp:Harsha",
+      "brit:Harsha"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "rajendra-chola",
+    "name": "Rajendra I",
+    "roles": [
+      "Emperor"
+    ],
+    "region": "South Asia",
+    "died": {
+      "y": 1044
+    },
+    "reign": {
+      "start": 1014,
+      "end": 1044
+    },
+    "origin": "Thanjavur",
+    "coords": [
+      79.45,
+      11.21
+    ],
+    "summary": "Chola emperor who campaigned to the Ganga and sent a naval expedition against ports of Srivijaya.",
+    "achievements": [
+      "Expedition to the Ganga",
+      "Naval raid on Srivijaya c. 1025",
+      "New capital at Gangaikonda Cholapuram"
+    ],
+    "significance": "Chola power at its widest reach.",
+    "civs": [
+      "chola"
+    ],
+    "events": [
+      "chola-srivijaya"
+    ],
+    "sources": [
+      "src:sastri-cholas",
+      "wp:Rajendra_I",
+      "brit:Rajendra Chola I"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "alauddin-khalji",
+    "name": "Alauddin Khalji",
+    "roles": [
+      "Ruler"
+    ],
+    "region": "South Asia",
+    "died": {
+      "y": 1316
+    },
+    "reign": {
+      "start": 1296,
+      "end": 1316
+    },
+    "origin": "Khalji family of the Delhi Sultanate",
+    "coords": [
+      77.21,
+      28.61
+    ],
+    "summary": "Sultan of Delhi who repelled Mongol invasions, imposed market price controls and expanded into the Deccan.",
+    "achievements": [
+      "Defeated repeated Mongol invasions",
+      "Market and revenue reforms described by Barani",
+      "Alai Darwaza at the Qutb complex"
+    ],
+    "significance": "Strengthened the fiscal and military base of the Sultanate.",
+    "civs": [
+      "delhi-sultanate"
+    ],
+    "interpretations": [
+      {
+        "topic": "Sources",
+        "views": [
+          "Court chroniclers such as Barani wrote with strong moral and political agendas.",
+          "Later legends, such as the Padmavat story, are literary rather than historical sources."
+        ]
+      }
+    ],
+    "sources": [
+      "src:jackson-1999",
+      "wp:Alauddin_Khalji",
+      "brit:Ala al-Din Khalji"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "babur",
+    "name": "Babur",
+    "roles": [
+      "Emperor",
+      "Writer"
+    ],
+    "region": "Central Asia",
+    "born": {
+      "y": 1483,
+      "md": "02-14"
+    },
+    "died": {
+      "y": 1530,
+      "md": "12-26"
+    },
+    "origin": "Andijan, Fergana Valley (Uzbekistan)",
+    "coords": [
+      72.34,
+      40.78
+    ],
+    "summary": "Timurid prince from Central Asia who founded the Mughal Empire after defeating Ibrahim Lodi at Panipat in 1526.",
+    "achievements": [
+      "First battle of Panipat (1526)",
+      "Battle of Khanwa (1527)",
+      "The Baburnama, a memoir in Chagatai Turkic"
+    ],
+    "significance": "Founder of the Mughal dynasty; his memoir is one of the earliest autobiographies by a ruler.",
+    "civs": [
+      "mughal"
+    ],
+    "events": [
+      "panipat-1526"
+    ],
+    "sources": [
+      "src:baburnama",
+      "src:richards-1993",
+      "wp:Babur"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "shah-jahan",
+    "name": "Shah Jahan",
+    "roles": [
+      "Emperor"
+    ],
+    "region": "South Asia",
+    "born": {
+      "y": 1592,
+      "md": "01-05"
+    },
+    "died": {
+      "y": 1666,
+      "md": "01-22"
+    },
+    "reign": {
+      "start": 1628,
+      "end": 1658
+    },
+    "origin": "Lahore",
+    "coords": [
+      74.33,
+      31.55
+    ],
+    "summary": "Mughal emperor remembered for the Taj Mahal and the new capital Shahjahanabad (Old Delhi).",
+    "achievements": [
+      "Taj Mahal",
+      "Red Fort and Jama Masjid, Delhi",
+      "Peacock Throne"
+    ],
+    "significance": "His reign marks the high point of Mughal architecture; he was deposed and confined by his son Aurangzeb in 1658.",
+    "civs": [
+      "mughal"
+    ],
+    "sources": [
+      "src:richards-1993",
+      "unesco:252",
+      "wp:Shah_Jahan"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "rammohun-roy",
+    "name": "Raja Rammohun Roy",
+    "roles": [
+      "Reformer",
+      "Writer"
+    ],
+    "region": "South Asia",
+    "born": {
+      "y": 1772,
+      "md": "05-22"
+    },
+    "died": {
+      "y": 1833,
+      "md": "09-27"
+    },
+    "origin": "Radhanagar, Bengal",
+    "coords": [
+      87.85,
+      22.85
+    ],
+    "summary": "Bengali reformer who campaigned against sati, argued for women's rights and modern education, and founded the Brahmo Sabha in 1828.",
+    "achievements": [
+      "Campaign against sati",
+      "Founded the Brahmo Sabha (1828)",
+      "Pioneer of Indian journalism"
+    ],
+    "significance": "A pioneer of social reform in colonial India; he died in Bristol, England.",
+    "civs": [
+      "british-india"
+    ],
+    "events": [
+      "sati-regulation"
+    ],
+    "sources": [
+      "wp:Ram_Mohan_Roy",
+      "brit:Ram Mohun Roy",
+      "src:bose-jalal"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "tagore",
+    "name": "Rabindranath Tagore",
+    "roles": [
+      "Writer",
+      "Artist",
+      "Philosopher"
+    ],
+    "region": "South Asia",
+    "born": {
+      "y": 1861,
+      "md": "05-07"
+    },
+    "died": {
+      "y": 1941,
+      "md": "08-07"
+    },
+    "origin": "Calcutta (Kolkata)",
+    "coords": [
+      88.36,
+      22.57
+    ],
+    "summary": "Bengali poet, composer and educator; in 1913 the first non-European to win the Nobel Prize in Literature.",
+    "achievements": [
+      "Gitanjali",
+      "Nobel Prize in Literature (1913)",
+      "Founded Visva-Bharati at Santiniketan",
+      "Composed the national anthems of India and Bangladesh"
+    ],
+    "significance": "Transformed Bengali literature and engaged critically with nationalism; he renounced his knighthood after Jallianwala Bagh.",
+    "civs": [
+      "british-india"
+    ],
+    "events": [
+      "jallianwala"
+    ],
+    "sources": [
+      "src:nobel",
+      "wp:Rabindranath_Tagore",
+      "brit:Rabindranath Tagore"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "darius-i",
+    "name": "Darius I",
+    "roles": [
+      "Emperor"
+    ],
+    "region": "Middle East",
+    "born": {
+      "y": -550,
+      "approx": true
+    },
+    "died": {
+      "y": -486
+    },
+    "reign": {
+      "start": -522,
+      "end": -486
+    },
+    "origin": "Persia",
+    "coords": [
+      52.89,
+      29.93
+    ],
+    "summary": "Achaemenid king who reorganised the empire into satrapies, built Persepolis and recorded his accession in the Behistun inscription.",
+    "achievements": [
+      "Behistun inscription",
+      "Persepolis",
+      "Royal Road and standard coinage"
+    ],
+    "significance": "Model administrator of the Achaemenid state; his invasion of Greece was turned back at Marathon (490 BCE).",
+    "civs": [
+      "achaemenid"
+    ],
+    "events": [
+      "marathon"
+    ],
+    "sources": [
+      "src:herodotus",
+      "wp:Darius_the_Great",
+      "brit:Darius I"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "constantine",
+    "name": "Constantine I",
+    "roles": [
+      "Emperor",
+      "Religious and intellectual figure"
+    ],
+    "region": "Europe",
+    "born": {
+      "y": 272,
+      "approx": true
+    },
+    "died": {
+      "y": 337,
+      "md": "05-22"
+    },
+    "reign": {
+      "start": 306,
+      "end": 337
+    },
+    "origin": "Naissus (Niš, Serbia)",
+    "coords": [
+      21.9,
+      43.32
+    ],
+    "summary": "Roman emperor who favoured Christianity, convened the Council of Nicaea (325) and founded Constantinople.",
+    "achievements": [
+      "Edict of Milan with Licinius (313)",
+      "Council of Nicaea (325)",
+      "Dedication of Constantinople (330)"
+    ],
+    "significance": "Pivotal in the Christianisation of the Roman world.",
+    "civs": [
+      "roman-empire",
+      "byzantine"
+    ],
+    "events": [
+      "constantinople-founded"
+    ],
+    "sources": [
+      "wp:Constantine_the_Great",
+      "brit:Constantine I",
+      "src:beard-spqr"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "ibn-al-haytham",
+    "name": "Ibn al-Haytham (Alhazen)",
+    "roles": [
+      "Scientist",
+      "Mathematician"
+    ],
+    "region": "Middle East",
+    "born": {
+      "y": 965,
+      "approx": true
+    },
+    "died": {
+      "y": 1040,
+      "approx": true
+    },
+    "origin": "Basra",
+    "coords": [
+      47.78,
+      30.51
+    ],
+    "summary": "Scholar in Fatimid Cairo whose Book of Optics argued that vision results from light entering the eye.",
+    "achievements": [
+      "Kitab al-Manazir (Book of Optics)",
+      "Systematic use of experiment"
+    ],
+    "significance": "His work, translated into Latin, shaped later optics in Europe.",
+    "civs": [
+      "abbasid"
+    ],
+    "sources": [
+      "wp:Ibn_al-Haytham",
+      "brit:Ibn al-Haytham"
+    ],
+    "confidence": "probable",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "mehmed-ii",
+    "name": "Mehmed II",
+    "roles": [
+      "Emperor"
+    ],
+    "region": "Middle East",
+    "born": {
+      "y": 1432,
+      "md": "03-30"
+    },
+    "died": {
+      "y": 1481,
+      "md": "05-03"
+    },
+    "origin": "Edirne",
+    "coords": [
+      26.56,
+      41.68
+    ],
+    "summary": "Ottoman sultan who captured Constantinople in 1453 and made it his capital.",
+    "achievements": [
+      "Conquest of Constantinople",
+      "Rebuilt and repopulated the city"
+    ],
+    "significance": "Ended the Byzantine Empire and made the Ottomans a major world power.",
+    "civs": [
+      "ottoman",
+      "byzantine"
+    ],
+    "events": [
+      "fall-constantinople"
+    ],
+    "sources": [
+      "src:finkel-2005",
+      "wp:Mehmed_II",
+      "brit:Mehmed II"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "zheng-he",
+    "name": "Zheng He",
+    "roles": [
+      "Explorer"
+    ],
+    "region": "East Asia",
+    "born": {
+      "y": 1371,
+      "approx": true
+    },
+    "died": {
+      "y": 1433,
+      "approx": true
+    },
+    "origin": "Yunnan",
+    "coords": [
+      102.71,
+      25.04
+    ],
+    "summary": "Ming admiral who led seven maritime expeditions across the Indian Ocean between 1405 and 1433.",
+    "achievements": [
+      "Seven voyages reaching Calicut, Sri Lanka, Hormuz and the Swahili coast"
+    ],
+    "significance": "Displayed Ming power at sea; the voyages were not continued after his death.",
+    "civs": [
+      "ming"
+    ],
+    "sources": [
+      "wp:Zheng_He",
+      "brit:Zheng He"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "copernicus",
+    "name": "Nicolaus Copernicus",
+    "roles": [
+      "Scientist",
+      "Mathematician"
+    ],
+    "region": "Europe",
+    "born": {
+      "y": 1473,
+      "md": "02-19"
+    },
+    "died": {
+      "y": 1543,
+      "md": "05-24"
+    },
+    "origin": "Toruń, Royal Prussia (Poland)",
+    "coords": [
+      18.6,
+      53.01
+    ],
+    "summary": "Astronomer who proposed a Sun-centred model of the universe in De revolutionibus (1543).",
+    "achievements": [
+      "Heliocentric model"
+    ],
+    "significance": "His book is the conventional starting point of the Scientific Revolution.",
+    "events": [
+      "de-revolutionibus"
+    ],
+    "sources": [
+      "wp:Nicolaus_Copernicus",
+      "brit:Nicolaus Copernicus"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "george-washington",
+    "name": "George Washington",
+    "roles": [
+      "Political leader"
+    ],
+    "region": "Americas",
+    "born": {
+      "y": 1732,
+      "md": "02-22"
+    },
+    "died": {
+      "y": 1799,
+      "md": "12-14"
+    },
+    "origin": "Westmoreland County, Virginia",
+    "coords": [
+      -76.9,
+      38.19
+    ],
+    "summary": "Commander of the Continental Army and first President of the United States (1789–1797).",
+    "achievements": [
+      "Led American forces in the Revolutionary War",
+      "Presided over the Constitutional Convention (1787)",
+      "First US President"
+    ],
+    "significance": "Set precedents for the presidency, including stepping down after two terms. He was a slaveholder; his will provided for the freeing of people he enslaved.",
+    "events": [
+      "us-declaration"
+    ],
+    "sources": [
+      "src:us-national-archives",
+      "wp:George_Washington",
+      "brit:George Washington"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  },
+  {
+    "id": "james-watt",
+    "name": "James Watt",
+    "roles": [
+      "Scientist"
+    ],
+    "region": "Europe",
+    "born": {
+      "y": 1736,
+      "md": "01-19"
+    },
+    "died": {
+      "y": 1819,
+      "md": "08-25"
+    },
+    "origin": "Greenock, Scotland",
+    "coords": [
+      -4.76,
+      55.95
+    ],
+    "summary": "Scottish engineer whose separate condenser (patented 1769) greatly improved the efficiency of steam engines.",
+    "achievements": [
+      "Separate condenser",
+      "Rotary-motion steam engines with Matthew Boulton"
+    ],
+    "significance": "Central to steam power in the Industrial Revolution; the unit of power is named after him.",
+    "events": [
+      "industrial-revolution"
+    ],
+    "sources": [
+      "wp:James_Watt",
+      "brit:James Watt"
+    ],
+    "confidence": "established",
+    "review": "editorial-draft",
+    "updated": "2026-12-06"
+  }
+]

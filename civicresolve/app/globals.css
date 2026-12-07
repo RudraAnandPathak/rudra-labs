@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Manrope Variable", "Noto Sans Devanagari Variable", system-ui, sans-serif;
+  --font-sans: "Manrope Variable", "Noto Sans Devanagari Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* CivicResolve palette from the design brief */
+  --color-navy: #101b35;
+  --color-navy-2: #1a2a50;
+  --color-royal: #315eca;
+  --color-royal-deep: #2548a3;
+  --color-electric: #548bff;
+  --color-cyan: #48c6d9;
+  --color-mist: #f5f7fb;
+  --color-charcoal: #252d3b;
+
+  --color-ink: #252d3b;
+  --color-paper: #f5f7fb;
+  --color-surface: #ffffff;
+  --color-line: #d5dbe8;
+  --color-hair: #e6eaf3;
+  --color-muted: #4b566b;
+  --color-blue-wash: #e8eefc;
+
+  --color-ok: #17683a;
+  --color-ok-wash: #e2f3e8;
+  --color-warn: #7a4f00;
+  --color-warn-wash: #fbf0d3;
+  --color-bad: #a8262a;
+  --color-bad-wash: #fbe9e7;
+  --color-info: #24509f;
+  --color-info-wash: #e6eefc;
+
+  /* Chart series, in fixed order */
+  --color-s1: #315eca;
+  --color-s2: #1f9fb3;
+  --color-s3: #c4881a;
+  --color-s4: #a23b72;
+  --color-s5: #5a6b3a;
+  --color-s6: #6b4fd1;
+}
+
+:root { color-scheme: light; }
+html { background: var(--color-paper); scroll-behavior: smooth; }
+body { font-family: var(--font-sans); color: var(--color-ink); background: var(--color-paper); -webkit-font-smoothing: antialiased; line-height: 1.55; }
+h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.014em; text-wrap: balance; line-height: 1.18; }
+html[lang="hi"] h1, html[lang="hi"] h2, html[lang="hi"] h3 { letter-spacing: 0; line-height: 1.35; }
+html[lang="hi"] body { line-height: 1.7; }
+p { text-wrap: pretty; }
+:focus-visible { outline: 3px solid #548bff; outline-offset: 2px; border-radius: 4px; }
+.dark-surface :focus-visible { outline-color: #48c6d9; }
+input, select, textarea { font: inherit; }
+.num { font-variant-numeric: tabular-nums; }
+
+/* Accessibility settings (Settings page) */
+html[data-text="large"] { font-size: 118%; }
+html[data-contrast="high"] { --color-muted: #1c2433; --color-line: #5a6578; --color-hair: #8b95a8; --color-royal: #1d3f9c; --color-royal-deep: #142d75; }
+html[data-contrast="high"] body { background: #fff; }
+
+@keyframes settle { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.settle { animation: settle 420ms ease-out both; }
+@keyframes pulseRing { 0% { transform: scale(.8); opacity: .7; } 100% { transform: scale(2.2); opacity: 0; } }
+
+/* Premium CSS 3D cards (used with and without WebGL) */
+.scene3d { perspective: 1000px; }
+.card3d { transform-style: preserve-3d; transition: transform 180ms ease-out, box-shadow 180ms ease-out; will-change: transform; }
+.card3d > .lift { transform: translateZ(26px); }
+.card3d:hover, .card3d:focus-within { box-shadow: 0 22px 40px -18px rgba(16,27,53,.45); }
+.glass { background: linear-gradient(145deg, rgba(255,255,255,.10), rgba(255,255,255,.03)); border: 1px solid rgba(255,255,255,.16); backdrop-filter: blur(8px); }
+.grid-bg { background-image: linear-gradient(rgba(84,139,255,.10) 1px, transparent 1px), linear-gradient(90deg, rgba(84,139,255,.10) 1px, transparent 1px); background-size: 44px 44px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .card3d { transform: none !important; }
+}
+@media print { aside, .no-print { display: none !important; } body { background: white; } }

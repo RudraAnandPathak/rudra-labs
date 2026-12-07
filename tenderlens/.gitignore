@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.wrangler
+.dev.vars
+.env
+test-results
+*.tsbuildinfo
+public/pdf.worker.min.mjs

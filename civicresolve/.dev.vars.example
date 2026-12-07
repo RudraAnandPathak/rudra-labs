@@ -1,0 +1,7 @@
+# Copy to .dev.vars for local `wrangler pages dev`. Never commit .dev.vars.
+# Without a key the assistant and form explainer still work from verified data only; no AI text is produced.
+GEMINI_API_KEY=
+# Optional: extra browser origins allowed to call /api (comma separated). Empty = same origin only.
+# ALLOWED_ORIGINS=https://civicresolve.example.in
+# Optional: point Gemini calls at a stand-in service for local testing only.
+# GEMINI_BASE_URL=http://localhost:8790/v1beta

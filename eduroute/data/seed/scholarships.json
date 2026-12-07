@@ -1,0 +1,934 @@
+[
+  {
+    "universityId": "oxford",
+    "hostCountryCode": "GB",
+    "providerType": "foundation",
+    "categories": [
+      "fully_funded",
+      "research"
+    ],
+    "levels": [
+      "masters",
+      "doctoral"
+    ],
+    "subjects": null,
+    "fundingType": "full",
+    "fundingPercent": null,
+    "tuitionCoverage": "Covers University of Oxford course fees.",
+    "livingAllowance": "Annual stipend of £20,400 (£1,700 a month) for 2025–26; scholars pay all living expenses from it. Not sufficient to cover partners or dependants.",
+    "otherBenefits": "Also covers the Oxford application fee, student visa and Immigration Health Surcharge. Up to three years of fees and stipend for a DPhil.",
+    "eligibility": [
+      "Eligibility, constituencies and selection rules are on the Rhodes Trust site; EduRoute has not extracted them."
+    ],
+    "nationalityRule": "unspecified",
+    "eligibleNationalities": null,
+    "excludedNationalityCodes": [],
+    "needBased": false,
+    "meritBased": false,
+    "documents": null,
+    "deadlineText": "Information unavailable",
+    "deadlineIso": null,
+    "link": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
+    "sourceId": "rhodes",
+    "note": null,
+    "id": "rhodes",
+    "name": "Rhodes Scholarship",
+    "provider": "Rhodes Trust"
+  },
+  {
+    "universityId": "cambridge",
+    "hostCountryCode": "GB",
+    "providerType": "foundation",
+    "categories": [
+      "fully_funded",
+      "research"
+    ],
+    "levels": [
+      "masters",
+      "doctoral"
+    ],
+    "subjects": null,
+    "fundingType": "full",
+    "fundingPercent": null,
+    "tuitionCoverage": "University Composition Fee at the appropriate rate.",
+    "livingAllowance": "Maintenance allowance for a single student: £23,152 for 12 months at the 2026–27 rate (pro rata for shorter courses; up to 4 years for a PhD).",
+    "otherBenefits": "Economy airfare at the start and end of the course, plus discretionary funding such as academic development funding (up to £750–£4,000) and a dependent children allowance.",
+    "eligibility": [
+      "Citizen of any country outside the United Kingdom.",
+      "Applying for a PhD, MLitt or a one-year full-time postgraduate course at the University of Cambridge (some exceptions).",
+      "Not available for undergraduate degrees, MASt courses, or part-time degrees other than the PhD."
+    ],
+    "nationalityRule": "any_except",
+    "eligibleNationalities": null,
+    "excludedNationalityCodes": [
+      "GB"
+    ],
+    "needBased": false,
+    "meritBased": false,
+    "documents": null,
+    "deadlineText": "Information unavailable (see the official timeline page)",
+    "deadlineIso": null,
+    "link": "https://www.gatescambridge.org/apply/eligibility/",
+    "sourceId": "gates-scholarship",
+    "note": "Funding details from the 'The Scholarship' page; eligibility from the 'Eligibility' page.",
+    "id": "gates-cambridge",
+    "name": "Gates Cambridge Scholarship",
+    "provider": "Gates Cambridge Trust"
+  },
+  {
+    "universityId": null,
+    "hostCountryCode": "GB",
+    "providerType": "government",
+    "categories": [
+      "government"
+    ],
+    "levels": [
+      "masters"
+    ],
+    "subjects": null,
+    "fundingType": null,
+    "fundingPercent": null,
+    "tuitionCoverage": null,
+    "livingAllowance": null,
+    "otherBenefits": null,
+    "eligibility": [
+      "Candidates from eligible low and middle income Commonwealth countries.",
+      "Full-time taught Master's study at a UK university.",
+      "Candidates apply through a nominating agency, which may set its own eligibility criteria and closing dates."
+    ],
+    "nationalityRule": "group",
+    "eligibleNationalities": "Eligible low and middle income Commonwealth countries (the list is on the CSC site; EduRoute has not extracted it).",
+    "excludedNationalityCodes": [],
+    "needBased": false,
+    "meritBased": false,
+    "documents": null,
+    "deadlineText": "Closed: the 2027/28 closing date was 16:00 BST on Tuesday 20 October. Nominators nominate candidates to the CSC by December 2026.",
+    "deadlineIso": null,
+    "link": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+    "sourceId": "csc-masters",
+    "note": "The funding package was not extracted; see the 'Financial assistance' page on the CSC site.",
+    "id": "csc-commonwealth-masters",
+    "name": "Commonwealth Master's Scholarship",
+    "provider": "Commonwealth Scholarship Commission in the UK"
+  },
+  {
+    "universityId": "stanford",
+    "hostCountryCode": "US",
+    "providerType": "university",
+    "categories": [
+      "university"
+    ],
+    "levels": [
+      "masters",
+      "doctoral"
+    ],
+    "subjects": null,
+    "fundingType": null,
+    "fundingPercent": null,
+    "tuitionCoverage": null,
+    "livingAllowance": null,
+    "otherBenefits": null,
+    "eligibility": [
+      "You must also apply to, be accepted by and enrol in a full-time Stanford graduate degree programme, with a separate concurrent application."
+    ],
+    "nationalityRule": "unspecified",
+    "eligibleNationalities": null,
+    "excludedNationalityCodes": [],
+    "needBased": false,
+    "meritBased": false,
+    "documents": null,
+    "deadlineText": "The 2027 cohort deadline was 6 October 2026, 1:00 PM PT (closed). The application for the 2028 cohort opens in summer 2027.",
+    "deadlineIso": "2026-10-06",
+    "link": "https://knight-hennessy.stanford.edu/admission/preparing-your-applications/application-deadlines",
+    "sourceId": "khs-deadlines",
+    "note": "Funding and nationality rules were not extracted from this page.",
+    "id": "knight-hennessy",
+    "name": "Knight-Hennessy Scholars",
+    "provider": "Knight-Hennessy Scholars, Stanford University"
+  },
+  {
+    "universityId": null,
+    "hostCountryCode": null,
+    "providerType": "government",
+    "categories": [
+      "fully_funded",
+      "government"
+    ],
+    "levels": [
+      "masters"
+    ],
+    "subjects": null,
+    "fundingType": "full",
+    "fundingPercent": null,
+    "tuitionCoverage": "Scholarships cover your participation costs.",
+    "livingAllowance": "Includes a contribution to a living allowance.",
+    "otherBenefits": "Also contribute to travel and visa costs.",
+    "eligibility": [
+      "Bachelor's degree (first degree), or in the last year of bachelor studies and graduating before the master's starts; an officially recognised equivalent level of learning also qualifies.",
+      "Apply directly to the institution running the chosen programme.",
+      "Full scholarships are offered by individual masters to their best-ranked students worldwide; availability varies by programme."
+    ],
+    "nationalityRule": "unspecified",
+    "eligibleNationalities": null,
+    "excludedNationalityCodes": [],
+    "needBased": false,
+    "meritBased": false,
+    "documents": null,
+    "deadlineText": "Varies by programme",
+    "deadlineIso": null,
+    "link": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+    "sourceId": "erasmus-mundus",
+    "note": null,
+    "id": "erasmus-mundus",
+    "name": "Erasmus Mundus Joint Masters scholarships",
+    "provider": "European Commission (Erasmus+)"
+  },
+  {
+    "universityId": "ubc",
+    "hostCountryCode": "CA",
+    "providerType": "university",
+    "categories": [
+      "university"
+    ],
+    "levels": [
+      "bachelors"
+    ],
+    "subjects": null,
+    "fundingType": null,
+    "fundingPercent": null,
+    "tuitionCoverage": null,
+    "livingAllowance": null,
+    "otherBenefits": null,
+    "eligibility": [
+      "International applicants who apply to UBC and submit an award application by the deadline."
+    ],
+    "nationalityRule": "unspecified",
+    "eligibleNationalities": null,
+    "excludedNationalityCodes": [],
+    "needBased": false,
+    "meritBased": false,
+    "documents": null,
+    "deadlineText": "2 December 2026, 12:00 PM PT (extended from 15 November 2026)",
+    "deadlineIso": "2026-12-02",
+    "link": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
+    "sourceId": "ubc-scholars",
+    "note": "Award amounts and selection criteria were not extracted; see the source page. The dates page also lists a 31 January 2027 deadline to meet the English Language Admission Standard for International Scholars Program applicants.",
+    "id": "ubc-international-scholars",
+    "name": "UBC International Scholars Program",
+    "provider": "University of British Columbia"
+  },
+  {
+    "universityId": "aalto",
+    "hostCountryCode": "FI",
+    "providerType": "university",
+    "categories": [
+      "university",
+      "merit"
+    ],
+    "levels": [
+      "bachelors",
+      "masters"
+    ],
+    "subjects": null,
+    "fundingType": null,
+    "fundingPercent": null,
+    "tuitionCoverage": "Tuition fee waiver; the share of the fee waived is not stated in the extracted text.",
+    "livingAllowance": null,
+    "otherBenefits": null,
+    "eligibility": [
+      "Fee-paying students (non-EU/EEA/Switzerland citizens in English-taught programmes).",
+      "A limited number of scholarships, highly competitive and granted to the top applicants."
+    ],
+    "nationalityRule": "group",
+    "eligibleNationalities": "Students who must pay tuition fees (citizens of countries outside the EU, EEA and Switzerland).",
+    "excludedNationalityCodes": [],
+    "needBased": false,
+    "meritBased": true,
+    "documents": null,
+    "deadlineText": "Information unavailable",
+    "deadlineIso": null,
+    "link": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+    "sourceId": "aalto-fees",
+    "note": null,
+    "id": "aalto-tuition-waiver",
+    "name": "Aalto University Scholarship (tuition fee waiver)",
+    "provider": "Aalto University"
+  },
+  {
+    "universityId": "mit",
+    "hostCountryCode": "US",
+    "providerType": "university",
+    "categories": [
+      "need",
+      "university"
+    ],
+    "levels": [
+      "bachelors"
+    ],
+    "subjects": null,
+    "fundingType": null,
+    "fundingPercent": null,
+    "tuitionCoverage": "Covers at least the cost of tuition for families with income under $200,000 (typical assets).",
+    "livingAllowance": null,
+    "otherBenefits": null,
+    "eligibility": [
+      "MIT states it meets 100% of demonstrated financial need for all four years of undergraduate study.",
+      "Students whose family income is under $200,000 a year (with typical assets) attend MIT tuition-free."
+    ],
+    "nationalityRule": "unspecified",
+    "eligibleNationalities": null,
+    "excludedNationalityCodes": [],
+    "needBased": true,
+    "meritBased": false,
+    "documents": null,
+    "deadlineText": "See the MIT admissions deadlines",
+    "deadlineIso": null,
+    "link": "https://mitadmissions.org/afford/cost-aid-basics/access-affordability/",
+    "sourceId": "mit-afford",
+    "note": "Whether the aid applies identically to international applicants is not stated on this page; check the MIT international applicants page.",
+    "id": "mit-financial-aid",
+    "name": "MIT Scholarship (need-based aid)",
+    "provider": "Massachusetts Institute of Technology"
+  },
+  {
+    "universityId": "harvard",
+    "hostCountryCode": "US",
+    "providerType": "university",
+    "categories": [
+      "need",
+      "university"
+    ],
+    "levels": [
+      "bachelors"
+    ],
+    "subjects": null,
+    "fundingType": null,
+    "fundingPercent": null,
+    "tuitionCoverage": null,
+    "livingAllowance": null,
+    "otherBenefits": null,
+    "eligibility": [
+      "Family income of $100,000 and below with typical assets: free (aid covers all billed expenses and more).",
+      "Family income of $200,000 and below with typical assets: free tuition plus additional support.",
+      "Above $200,000: aid depends on individual circumstances."
+    ],
+    "nationalityRule": "unspecified",
+    "eligibleNationalities": null,
+    "excludedNationalityCodes": [],
+    "needBased": true,
+    "meritBased": false,
+    "documents": null,
+    "deadlineText": "Apply by the Harvard admissions deadlines (1 November Restrictive Early Action, 1 January Regular Decision)",
+    "deadlineIso": null,
+    "link": "https://college.harvard.edu/admissions/why-harvard/affordability",
+    "sourceId": "harvard-afford",
+    "note": "Whether these tiers apply identically to international applicants is not stated in the extracted text; check the Harvard site.",
+    "id": "harvard-financial-aid",
+    "name": "Harvard College financial aid",
+    "provider": "Harvard College"
+  },
+  {
+    "universityId": null,
+    "hostCountryCode": "GB",
+    "providerType": "government",
+    "categories": [
+      "government",
+      "merit"
+    ],
+    "levels": [
+      "masters"
+    ],
+    "subjects": null,
+    "fundingType": null,
+    "fundingPercent": null,
+    "tuitionCoverage": null,
+    "livingAllowance": null,
+    "otherBenefits": "The page says the scholarships are fully funded but does not list which costs are included.",
+    "eligibility": [
+      "One-year master's degrees in the UK for emerging leaders.",
+      "Eligible countries and work-experience rules are on separate Chevening pages that EduRoute has not extracted."
+    ],
+    "nationalityRule": "unspecified",
+    "eligibleNationalities": null,
+    "excludedNationalityCodes": [],
+    "needBased": false,
+    "meritBased": true,
+    "documents": null,
+    "deadlineText": "Information unavailable",
+    "deadlineIso": null,
+    "note": "The page calls the scholarships fully funded but does not list which costs are covered, so EduRoute does not mark them as fully funded. Check the official eligibility and timeline pages.",
+    "academicYear": null,
+    "applicationUrl": null,
+    "minAcademic": null,
+    "id": "chevening",
+    "name": "Chevening Scholarships",
+    "provider": "UK Government (FCDO) and partner organisations",
+    "link": "https://www.chevening.org/scholarships/",
+    "sourceId": "sch-chevening"
+  },
+  {
+    "universityId": null,
+    "hostCountryCode": "FR",
+    "providerType": "government",
+    "categories": [
+      "government",
+      "merit"
+    ],
+    "levels": [
+      "masters",
+      "doctoral"
+    ],
+    "subjects": null,
+    "fundingType": null,
+    "fundingPercent": null,
+    "tuitionCoverage": null,
+    "livingAllowance": null,
+    "otherBenefits": null,
+    "eligibility": [
+      "Applicants must be from foreign countries.",
+      "Age limit: up to 29 at master's level and up to 35 at PhD level.",
+      "Only applications submitted by French higher education institutions are accepted, so you apply through an institution."
+    ],
+    "nationalityRule": "any_except",
+    "eligibleNationalities": "Foreign (non-French) nationals",
+    "excludedNationalityCodes": [
+      "FR"
+    ],
+    "needBased": false,
+    "meritBased": true,
+    "documents": null,
+    "deadlineText": "Campus France must receive applications by 6 January 2027 (2027 session).",
+    "deadlineIso": "2027-01-06",
+    "note": "Monthly amount, coverage and duration are not stated on the page.",
+    "academicYear": "2027 session",
+    "applicationUrl": null,
+    "minAcademic": null,
+    "id": "eiffel",
+    "name": "Eiffel Excellence Scholarship",
+    "provider": "French Ministry for Europe and Foreign Affairs (via Campus France)",
+    "link": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+    "sourceId": "sch-eiffel"
+  },
+  {
+    "universityId": null,
+    "hostCountryCode": "HU",
+    "providerType": "government",
+    "categories": [
+      "government"
+    ],
+    "levels": [
+      "bachelors",
+      "masters",
+      "doctoral"
+    ],
+    "subjects": null,
+    "fundingType": null,
+    "fundingPercent": null,
+    "tuitionCoverage": "The page states all tuition fees are covered.",
+    "livingAllowance": null,
+    "otherBenefits": "Accommodation costs are supported; the page gives no amount. Stipend and insurance are not stated.",
+    "eligibility": [
+      "Eligible partner countries are listed on a separate Partners page that EduRoute has not extracted."
+    ],
+    "nationalityRule": "unspecified",
+    "eligibleNationalities": null,
+    "excludedNationalityCodes": [],
+    "needBased": false,
+    "meritBased": false,
+    "documents": null,
+    "deadlineText": "2027/28 applications \"will open soon\"; no dates stated. The 2026/27 round is closed.",
+    "deadlineIso": null,
+    "note": null,
+    "academicYear": "2027/28",
+    "applicationUrl": null,
+    "minAcademic": null,
+    "id": "stipendium-hungaricum",
+    "name": "Stipendium Hungaricum",
+    "provider": "Hungarian Government (Tempus Public Foundation)",
+    "link": "https://stipendiumhungaricum.hu/",
+    "sourceId": "sch-sh"
+  },
+  {
+    "universityId": null,
+    "hostCountryCode": "TR",
+    "providerType": "government",
+    "categories": [
+      "government",
+      "merit"
+    ],
+    "levels": [
+      "bachelors",
+      "masters",
+      "doctoral"
+    ],
+    "subjects": null,
+    "fundingType": null,
+    "fundingPercent": null,
+    "tuitionCoverage": "Tuition fee covered.",
+    "livingAllowance": "Monthly stipend (amount not stated) and accommodation.",
+    "otherBenefits": "Health insurance, Turkish language course, one-time flight ticket and placement at a university and department.",
+    "eligibility": [
+      "The programme is competitive and merit-based; specific eligibility requirements are not stated on the page."
+    ],
+    "nationalityRule": "unspecified",
+    "eligibleNationalities": null,
+    "excludedNationalityCodes": [],
+    "needBased": false,
+    "meritBased": true,
+    "documents": null,
+    "deadlineText": "Information unavailable",
+    "deadlineIso": null,
+    "note": "Application is online and free of charge. Dates and academic year are not stated.",
+    "academicYear": null,
+    "applicationUrl": null,
+    "minAcademic": null,
+    "id": "turkiye-scholarships",
+    "name": "Türkiye Scholarships",
+    "provider": "Government of Türkiye",
+    "link": "https://www.turkiyeburslari.gov.tr/en",
+    "sourceId": "sch-turkiye"
+  },
+  {
+    "universityId": null,
+    "hostCountryCode": "CH",
+    "providerType": "government",
+    "categories": [
+      "government",
+      "research",
+      "merit"
+    ],
+    "levels": [
+      "doctoral"
+    ],
+    "subjects": null,
+    "fundingType": null,
+    "fundingPercent": null,
+    "tuitionCoverage": null,
+    "livingAllowance": "CHF 2,450 per month, as listed in the overview without saying which scholarship type it applies to.",
+    "otherBenefits": "Tuition, insurance and travel coverage are not stated.",
+    "eligibility": [
+      "Mainly early-career researchers from abroad who have completed a master's degree; open to applicants from 183 countries.",
+      "Research applications need an academic supervisor in Switzerland.",
+      "Maximum age 35, as listed in the overview.",
+      "Art scholarships (initial master's in an artistic field) exist for a limited set of countries."
+    ],
+    "nationalityRule": "unspecified",
+    "eligibleNationalities": "Applicants from 183 countries",
+    "excludedNationalityCodes": [],
+    "needBased": false,
+    "meritBased": true,
+    "documents": null,
+    "deadlineText": "Applications open 20 August 2026; country-specific deadlines are published by Swiss representations.",
+    "deadlineIso": null,
+    "note": "Apply through the Swiss diplomatic representation in your country. Beware of fake offers that ask for money; the application is free.",
+    "academicYear": "2027–2028",
+    "applicationUrl": null,
+    "minAcademic": null,
+    "id": "swiss-government-excellence",
+    "name": "Swiss Government Excellence Scholarships",
+    "provider": "Swiss Confederation (FCS/ESKAS)",
+    "link": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+    "sourceId": "sch-swiss"
+  },
+  {
+    "universityId": null,
+    "hostCountryCode": "NL",
+    "providerType": "government",
+    "categories": [
+      "partially_funded",
+      "government"
+    ],
+    "levels": [
+      "bachelors",
+      "masters"
+    ],
+    "subjects": null,
+    "fundingType": "partial",
+    "fundingPercent": null,
+    "tuitionCoverage": "Not a full-tuition scholarship.",
+    "livingAllowance": null,
+    "otherBenefits": "A one-off amount of €5,000 paid in the first year of study.",
+    "eligibility": [
+      "Non-EEA nationality.",
+      "Full-time bachelor's or master's programme at a participating Dutch institution.",
+      "Must not already hold a degree from a Dutch institution.",
+      "Must meet the institution's own requirements; apply through the institution."
+    ],
+    "nationalityRule": "group",
+    "eligibleNationalities": "Non-EEA nationals",
+    "excludedNationalityCodes": [],
+    "needBased": false,
+    "meritBased": false,
+    "documents": null,
+    "deadlineText": "Set by each institution; check the institution's site for the 2027–2028 rounds.",
+    "deadlineIso": null,
+    "note": null,
+    "academicYear": "2027–2028",
+    "applicationUrl": null,
+    "minAcademic": null,
+    "id": "nl-scholarship",
+    "name": "NL Scholarship",
+    "provider": "Dutch Ministry of Education, Culture and Science and participating institutions",
+    "link": "https://www.studyinnl.org/finances/nl-scholarship",
+    "sourceId": "sch-nl"
+  },
+  {
+    "universityId": "tsinghua",
+    "hostCountryCode": "CN",
+    "providerType": "foundation",
+    "categories": [
+      "merit"
+    ],
+    "levels": [
+      "masters"
+    ],
+    "subjects": null,
+    "fundingType": null,
+    "fundingPercent": null,
+    "tuitionCoverage": null,
+    "livingAllowance": null,
+    "otherBenefits": null,
+    "eligibility": [
+      "Aged at least 18 and under 29 on 1 August of the enrolment year.",
+      "Must hold an undergraduate degree, or be on track to finish before 1 August of the enrolment year; no specific field required.",
+      "English proficiency required (test minimums or a waiver for English-medium study)."
+    ],
+    "nationalityRule": "unspecified",
+    "eligibleNationalities": null,
+    "excludedNationalityCodes": [],
+    "needBased": false,
+    "meritBased": true,
+    "documents": null,
+    "deadlineText": "Class of 2028–29: US/global applicants apply April–September 2027; applicants with Chinese citizenship apply March–May 2027.",
+    "deadlineIso": null,
+    "note": "The page describes a year-long programme; the degree level and coverage are not stated. The level is recorded as master's by EduRoute and should be confirmed on the official site.",
+    "academicYear": "Class of 2028–2029",
+    "applicationUrl": null,
+    "minAcademic": null,
+    "id": "schwarzman",
+    "name": "Schwarzman Scholars",
+    "provider": "Schwarzman Scholars",
+    "link": "https://www.schwarzmanscholars.org/admissions/",
+    "sourceId": "sch-schwarzman"
+  },
+  {
+    "universityId": null,
+    "hostCountryCode": null,
+    "providerType": "foundation",
+    "categories": [
+      "fully_funded",
+      "merit"
+    ],
+    "levels": [
+      "masters"
+    ],
+    "subjects": null,
+    "fundingType": null,
+    "fundingPercent": null,
+    "tuitionCoverage": "Tuition and fees covered.",
+    "livingAllowance": null,
+    "otherBenefits": "Room and board, round-trip transportation, and internship and field-study expenses.",
+    "eligibility": [
+      "Master's: leaders with work experience in peace and development; detailed requirements not stated on the page.",
+      "A one-year professional development certificate is also offered for working professionals."
+    ],
+    "nationalityRule": "unspecified",
+    "eligibleNationalities": null,
+    "excludedNationalityCodes": [],
+    "needBased": false,
+    "meritBased": true,
+    "documents": null,
+    "deadlineText": "2028–29 application opens in February 2027; the submission deadline is not stated.",
+    "deadlineIso": null,
+    "note": "Host universities are not recorded here.",
+    "academicYear": "2028–2029",
+    "applicationUrl": null,
+    "minAcademic": null,
+    "id": "rotary-peace",
+    "name": "Rotary Peace Fellowships",
+    "provider": "Rotary Foundation",
+    "link": "https://www.rotary.org/en/our-programs/peace-fellowships",
+    "sourceId": "sch-rotary"
+  },
+  {
+    "universityId": null,
+    "hostCountryCode": "CA",
+    "providerType": "government",
+    "categories": [
+      "government",
+      "merit",
+      "research"
+    ],
+    "levels": [
+      "doctoral"
+    ],
+    "subjects": null,
+    "fundingType": "partial",
+    "fundingPercent": null,
+    "tuitionCoverage": null,
+    "livingAllowance": "$50,000 per year for three years.",
+    "otherBenefits": null,
+    "eligibility": [
+      "Candidates are nominated by a Canadian institution with a Vanier quota; you do not apply directly.",
+      "Eligible research areas: health; natural sciences and engineering; social sciences and humanities.",
+      "Canadian citizens, permanent residents and foreign citizens are listed as eligible."
+    ],
+    "nationalityRule": "unspecified",
+    "eligibleNationalities": null,
+    "excludedNationalityCodes": [],
+    "needBased": false,
+    "meritBased": true,
+    "documents": null,
+    "deadlineText": "Not accepting applications; the page points to the NSERC Canada Graduate Research Scholarship – Doctoral programme.",
+    "deadlineIso": null,
+    "note": "The programme is closed to new applications, so treat it as historical reference.",
+    "academicYear": null,
+    "applicationUrl": null,
+    "minAcademic": null,
+    "id": "vanier",
+    "name": "Vanier Canada Graduate Scholarships",
+    "provider": "Government of Canada",
+    "link": "https://www.vanier.gc.ca/en/home-accueil.html",
+    "sourceId": "sch-vanier"
+  },
+  {
+    "universityId": "toronto",
+    "hostCountryCode": "CA",
+    "providerType": "university",
+    "categories": [
+      "fully_funded",
+      "university",
+      "merit"
+    ],
+    "levels": [
+      "bachelors"
+    ],
+    "subjects": null,
+    "fundingType": "full",
+    "fundingPercent": null,
+    "tuitionCoverage": "Tuition covered.",
+    "livingAllowance": "Full residence support for four years.",
+    "otherBenefits": "Books and incidental fees are also covered.",
+    "eligibility": [
+      "International student who needs a study permit.",
+      "In the final year of secondary school in 2026/27, or graduated no earlier than June 2026.",
+      "Beginning studies at the University of Toronto in September 2027.",
+      "Nominated by your school (one nominee per school per year); about 37 scholars are named each year."
+    ],
+    "nationalityRule": "any_except",
+    "eligibleNationalities": "International (non-Canadian) students",
+    "excludedNationalityCodes": [
+      "CA"
+    ],
+    "needBased": false,
+    "meritBased": true,
+    "documents": null,
+    "deadlineText": "School nomination 9 Oct 2026; OUAC application 16 Oct 2026; scholarship application and documents 6 Nov 2026.",
+    "deadlineIso": "2026-11-06",
+    "note": "Generative AI tools are prohibited for creating application content.",
+    "academicYear": "2027/28 entry",
+    "applicationUrl": null,
+    "minAcademic": null,
+    "id": "pearson-toronto",
+    "name": "Lester B. Pearson International Scholarship",
+    "provider": "University of Toronto",
+    "link": "https://future.utoronto.ca/pearson/about/",
+    "sourceId": "sch-pearson"
+  },
+  {
+    "universityId": null,
+    "hostCountryCode": "SG",
+    "providerType": "government",
+    "categories": [
+      "government",
+      "research",
+      "merit"
+    ],
+    "levels": [
+      "doctoral"
+    ],
+    "subjects": null,
+    "fundingType": null,
+    "fundingPercent": null,
+    "tuitionCoverage": null,
+    "livingAllowance": null,
+    "otherBenefits": null,
+    "eligibility": [
+      "Open to international students with excellent undergraduate and/or master's results and a strong interest in research.",
+      "PhD or EngD in science and engineering at a Singapore university; NUS and NTU offer PhD only, SMU and SUTD offer PhD and EngD, SIT offers EngD only.",
+      "The page describes it as a bond-free award."
+    ],
+    "nationalityRule": "unspecified",
+    "eligibleNationalities": null,
+    "excludedNationalityCodes": [],
+    "needBased": false,
+    "meritBased": true,
+    "documents": null,
+    "deadlineText": "Information unavailable",
+    "deadlineIso": null,
+    "note": "Coverage, stipend, duration and dates are not stated on the page.",
+    "academicYear": null,
+    "applicationUrl": null,
+    "minAcademic": null,
+    "id": "singa",
+    "name": "Singapore International Graduate Award (SINGA)",
+    "provider": "A*STAR",
+    "link": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+    "sourceId": "sch-singa"
+  },
+  {
+    "universityId": null,
+    "hostCountryCode": "HK",
+    "providerType": "government",
+    "categories": [
+      "government",
+      "research",
+      "merit"
+    ],
+    "levels": [
+      "doctoral"
+    ],
+    "subjects": null,
+    "fundingType": null,
+    "fundingPercent": null,
+    "tuitionCoverage": null,
+    "livingAllowance": "Annual stipend of HK$344,400 for 2026/27, as stated by the scheme.",
+    "otherBenefits": "Conference and travel allowance of HK$14,400 per year. Up to three years; universities may offer extra support if the PhD takes longer.",
+    "eligibility": [
+      "New full-time PhD students at one of eight listed Hong Kong universities, irrespective of country of origin, work experience or ethnic background."
+    ],
+    "nationalityRule": "unspecified",
+    "eligibleNationalities": "Any country of origin",
+    "excludedNationalityCodes": [],
+    "needBased": false,
+    "meritBased": true,
+    "documents": null,
+    "deadlineText": "Application deadline is not stated on the page.",
+    "deadlineIso": null,
+    "note": null,
+    "academicYear": "2026/27 stipend; 400 fellowships awarded in 2027/28",
+    "applicationUrl": null,
+    "minAcademic": null,
+    "id": "hkpfs",
+    "name": "Hong Kong PhD Fellowship Scheme",
+    "provider": "Research Grants Council, Hong Kong",
+    "link": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+    "sourceId": "sch-hkpfs"
+  },
+  {
+    "universityId": "ntu",
+    "hostCountryCode": "SG",
+    "providerType": "university",
+    "subjects": null,
+    "fundingPercent": null,
+    "eligibleNationalities": "Citizens of Asian countries or regions except Singapore",
+    "excludedNationalityCodes": [],
+    "documents": null,
+    "deadlineIso": null,
+    "id": "ntu-stu",
+    "name": "NTU Science and Technology Undergraduate Scholarship",
+    "categories": [
+      "merit",
+      "university",
+      "partially_funded"
+    ],
+    "levels": [
+      "bachelors"
+    ],
+    "fundingType": "partial",
+    "tuitionCoverage": "Subsidised tuition plus compulsory miscellaneous fees.",
+    "livingAllowance": "S$6,000 per academic year. Accommodation allowance at the lowest double-room rate (amount not stated). S$200 settling-in allowance.",
+    "otherBenefits": "One-off computer allowance of S$1,750. Six-year bond.",
+    "eligibility": [
+      "Citizens of Asian countries or regions except Singapore, which includes India.",
+      "Full-time Computing, Engineering or Science first degree (not Renaissance Engineering or Medicine).",
+      "Minimum CGPA 3.5/5.0.",
+      "Personal essay of up to 250 words and a teacher appraisal."
+    ],
+    "nationalityRule": "group",
+    "needBased": false,
+    "meritBased": true,
+    "deadlineText": "Information unavailable",
+    "link": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/ntu-science-and-technology-undergraduate-scholarship",
+    "sourceId": "ntu-sch-stu",
+    "note": "Academic year is not stated on the page. Check the source for the current round.",
+    "provider": "Nanyang Technological University"
+  },
+  {
+    "universityId": "ntu",
+    "hostCountryCode": "SG",
+    "providerType": "university",
+    "subjects": null,
+    "fundingPercent": null,
+    "eligibleNationalities": "ASEAN citizens or PRs except Singapore",
+    "excludedNationalityCodes": [],
+    "documents": null,
+    "deadlineIso": null,
+    "id": "ntu-asean",
+    "name": "ASEAN Undergraduate Scholarship",
+    "categories": [
+      "merit",
+      "university",
+      "partially_funded"
+    ],
+    "levels": [
+      "bachelors"
+    ],
+    "fundingType": "partial",
+    "tuitionCoverage": "Tuition after the Tuition Grant.",
+    "livingAllowance": "S$5,800 per academic year; accommodation allowance S$3,000 per academic year.",
+    "otherBenefits": "One-off computer allowance of S$1,750. No bond beyond the 3-year Tuition Grant bond.",
+    "eligibility": [
+      "ASEAN citizens or permanent residents except Singapore. Not open to Indian citizens.",
+      "Minimum CGPA 3.5/5.0."
+    ],
+    "nationalityRule": "group",
+    "needBased": false,
+    "meritBased": true,
+    "deadlineText": "Information unavailable",
+    "link": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/asean-undergraduate-scholarship",
+    "sourceId": "ntu-sch-asean",
+    "academicYear": "2026",
+    "note": "Terms PDF says \"Offered in 2026\".",
+    "provider": "Nanyang Technological University"
+  },
+  {
+    "universityId": "ntu",
+    "hostCountryCode": "SG",
+    "providerType": "university",
+    "subjects": null,
+    "fundingPercent": null,
+    "eligibleNationalities": null,
+    "excludedNationalityCodes": [],
+    "documents": null,
+    "deadlineIso": null,
+    "id": "ntu-nanyang",
+    "name": "Nanyang Global Scholarship",
+    "categories": [
+      "merit",
+      "university",
+      "partially_funded"
+    ],
+    "levels": [
+      "bachelors"
+    ],
+    "fundingType": "partial",
+    "tuitionCoverage": "Full coverage of subsidised tuition fees after the Tuition Grant.",
+    "livingAllowance": "S$6,500 per academic year. Accommodation allowance of up to S$2,000 per academic year, for students living in NTU hostels only.",
+    "otherBenefits": "One-off computer allowance of S$2,000; travel grant of up to S$8,000 for an overseas programme (new cohorts from AY2025); enrolment in the NTU Honours College.",
+    "eligibility": [
+      "Incoming freshmen of all nationalities pursuing a full-time undergraduate degree.",
+      "Outstanding results in Singapore-Cambridge GCE A-Level, a Singapore polytechnic diploma, NUS High School Diploma, IB Diploma or a Year 12 equivalent; excellent co-curricular record and strong leadership potential.",
+      "Renewal: keep a CGPA of at least 3.5 out of 5.0, reviewed every semester, and good conduct; do not hold other scholarships, bursaries or loans without university approval; serve as a student ambassador when asked. Early withdrawal can require repayment.",
+      "Application: submit the admission application first, then the scholarship form in the portal, with a personal essay of up to 250 words, a photo and a teacher's online appraisal. Interviews for Singapore qualifications run March to May; Year 12 applicants are interviewed within 2 months of an offer."
+    ],
+    "nationalityRule": "unspecified",
+    "needBased": false,
+    "meritBased": true,
+    "deadlineText": "Matches the admission period for your qualification; late applications are not considered. No separate date is stated.",
+    "link": "https://www.ntu.edu.sg/admissions/undergraduate/scholarships-and-awards/scholarship-opportunities/detail/nanyang-scholarship",
+    "sourceId": "ntu-sch-nanyang",
+    "note": "No scholarship bond. The 3-year service bond that applies to Singapore PRs and international students under the MOE Tuition Grant still applies; it is not a scholarship bond.",
+    "provider": "Nanyang Technological University"
+  }
+]

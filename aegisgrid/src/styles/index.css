@@ -1,0 +1,87 @@
+@import "tailwindcss";
+@import "@fontsource-variable/archivo/wdth.css";
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
+
+@theme {
+  --font-display: "Archivo Variable", "Geist Variable", system-ui, sans-serif;
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, monospace;
+
+  --color-abyss: #04070d;
+  --color-navy: #070c16;
+  --color-graphite: #0e131c;
+  --color-panel: #121925;
+  --color-panel-2: #18212f;
+  --color-rule: #1f2a3a;
+  --color-rule-2: #2b384b;
+  --color-volt: #3d8bff;
+  --color-volt-2: #6aa9ff;
+  --color-volt-dim: #1f4f99;
+  --color-amber: #ffb020;
+  --color-amber-dim: #a66f0d;
+  --color-snow: #f2f5fa;
+  --color-steel: #c3ccd9;
+  --color-fog: #8592a6;
+  --color-ok: #3ccf91;
+  --color-warn: #f2b84b;
+  --color-bad: #ff6b5e;
+  --color-violet: #a48bff;
+
+  --animate-in: fade-in 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-blink: blink 1.2s steps(2, start) infinite;
+  @keyframes fade-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @keyframes blink { to { visibility: hidden; } }
+}
+
+@layer base {
+  html { color-scheme: dark; background: var(--color-abyss); }
+  body {
+    @apply bg-abyss text-snow font-sans antialiased;
+    background-image:
+      linear-gradient(rgb(61 139 255 / 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(61 139 255 / 0.035) 1px, transparent 1px);
+    background-size: 48px 48px;
+    background-attachment: fixed;
+  }
+  ::selection { background: rgb(61 139 255 / 0.35); }
+  :focus-visible { outline: 2px solid var(--color-volt-2); outline-offset: 2px; border-radius: 3px; }
+  h1, h2, h3 { text-wrap: balance; font-family: var(--font-display); }
+  p { text-wrap: pretty; }
+  table { font-variant-numeric: tabular-nums; }
+}
+
+@layer components {
+  .panel { @apply rounded-lg border border-rule bg-panel/90; }
+  .panel-pad { @apply p-4 md:p-5; }
+  .label { @apply font-mono text-[10.5px] uppercase tracking-[0.14em] text-fog; }
+  .kicker { @apply font-mono text-[11px] uppercase tracking-[0.2em] text-volt-2; }
+  .num { @apply font-mono tabular-nums; }
+  .wide { font-stretch: 112%; }
+  .btn { @apply inline-flex items-center gap-2 rounded-md border border-rule-2 bg-panel-2 px-3.5 py-2 text-sm text-steel transition hover:border-volt/60 hover:text-snow disabled:cursor-not-allowed disabled:opacity-40; }
+  .btn-primary { @apply inline-flex items-center gap-2 rounded-md bg-volt px-4 py-2 text-sm font-medium text-white transition hover:bg-volt-2 disabled:opacity-40; }
+  .btn-amber { @apply inline-flex items-center gap-2 rounded-md bg-amber px-4 py-2 text-sm font-semibold text-abyss transition hover:brightness-110; }
+  .tag { @apply inline-flex items-center gap-1.5 rounded border border-rule-2 px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-steel; }
+  .chip { @apply inline-flex items-center gap-1.5 rounded-md border border-rule-2 bg-graphite px-2.5 py-1 text-xs text-steel transition hover:border-volt/50 hover:text-snow; }
+  .chip-on { @apply border-volt bg-volt/15 text-snow; }
+  .field { @apply w-full rounded-md border border-rule-2 bg-graphite px-3 py-2 text-sm text-snow placeholder:text-fog focus:border-volt focus:outline-none; }
+  .link { @apply text-volt-2 underline decoration-volt/40 underline-offset-2 hover:decoration-volt-2; }
+  .th { @apply px-3 py-2 text-left font-mono text-[10.5px] font-normal uppercase tracking-wider text-fog; }
+  .td { @apply border-t border-rule px-3 py-2; }
+}
+
+.maplibregl-popup-content { background: var(--color-panel) !important; color: var(--color-snow); border: 1px solid var(--color-rule-2); border-radius: 8px !important; padding: 10px 12px !important; font-family: var(--font-sans); }
+.maplibregl-popup-tip { border-top-color: var(--color-panel) !important; border-bottom-color: var(--color-panel) !important; }
+.maplibregl-ctrl-group { background: var(--color-panel) !important; border: 1px solid var(--color-rule-2); }
+.maplibregl-ctrl-group button + button { border-top-color: var(--color-rule) !important; }
+.maplibregl-ctrl-icon { filter: invert(0.85); }
+.maplibregl-ctrl-attrib { background: rgb(4 7 13 / 0.8) !important; color: var(--color-fog) !important; font-size: 10px; }
+.maplibregl-ctrl-attrib a { color: var(--color-steel) !important; }
+
+@media print {
+  body { background: white !important; color: black !important; }
+  .no-print { display: none !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

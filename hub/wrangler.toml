@@ -1,0 +1,10 @@
+name = "rudra-labs"
+compatibility_date = "2026-11-01"
+pages_build_output_dir = "./out"
+
+# Contact form storage. Create it once with:  npx wrangler d1 create rudra-labs-contact
+# then paste the printed database_id below.
+[[d1_databases]]
+binding = "DB"
+database_name = "rudra-labs-contact"
+database_id = "2bcf9079-cb4b-434f-a0b5-bb22997e1279"

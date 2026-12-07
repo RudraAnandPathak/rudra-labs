@@ -1,0 +1,55 @@
+/*
+  VOICE   precise engineering workstation — calm, dense, legible
+  IDEA    an instrument bench at night: a dark bench, a lit graticule, cyan probe traces
+  PICTURE the live circuit canvas and 3D part inspector are the pictures; everything else is quiet chrome
+  COLOUR  near-black charcoal ground, electric blue + cyan signal accents, amber/red only for warnings
+  TYPE    IBM Plex Sans for UI, JetBrains Mono for values and pin names
+*/
+@import 'tailwindcss';
+
+@theme {
+  --color-bg: #07090c;
+  --color-base: #0b0f14;
+  --color-panel: #0f141b;
+  --color-raised: #141b24;
+  --color-line: #1d2631;
+  --color-line2: #2a3644;
+  --color-ink: #e6edf3;
+  --color-dim: #9aa7b6;
+  --color-mute: #66748a;
+  --color-cyan: #22d3ee;
+  --color-blue: #3b82f6;
+  --color-ok: #34d399;
+  --color-warn: #fbbf24;
+  --color-err: #f87171;
+  --font-sans: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root { color-scheme: dark; }
+html, body, #root { height: 100%; }
+body { margin: 0; background: var(--color-bg); color: var(--color-ink); font-family: var(--font-sans); font-size: 14px; -webkit-font-smoothing: antialiased; }
+* { min-width: 0; }
+::selection { background: #22d3ee44; }
+:focus-visible { outline: 2px solid var(--color-cyan); outline-offset: 2px; }
+
+.grid-bg {
+  background-image:
+    linear-gradient(to right, #ffffff08 1px, transparent 1px),
+    linear-gradient(to bottom, #ffffff08 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.glass { background: linear-gradient(180deg, #141b24cc, #0f141bcc); backdrop-filter: blur(10px); }
+.scroll-thin { scrollbar-width: thin; scrollbar-color: #2a3644 transparent; }
+.tabular { font-variant-numeric: tabular-nums; }
+
+input[type='range'] { accent-color: var(--color-cyan); }
+
+@keyframes flow { to { stroke-dashoffset: -24; } }
+.wire-live { stroke-dasharray: 6 6; animation: flow 0.9s linear infinite; }
+@keyframes fadein { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.fade-in { animation: fadein 0.18s ease-out; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

@@ -1,0 +1,12 @@
+name = "eduroute"
+compatibility_date = "2025-07-01"
+pages_build_output_dir = "dist"
+
+[vars]
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "eduroute"
+database_id = "ba614d2c-be21-4db0-a8d4-c06c3e531469"
+migrations_dir = "migrations"

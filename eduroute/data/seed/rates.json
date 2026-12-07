@@ -1,0 +1,29 @@
+[
+  {
+    "id": "fx-eur-inr",
+    "base": "EUR",
+    "quote": "INR",
+    "rate": 101.904,
+    "asOf": "2026-11-27",
+    "method": "ECB euro foreign exchange reference rate",
+    "sourceId": "ecb-fx"
+  },
+  {
+    "id": "fx-eur-sgd",
+    "base": "EUR",
+    "quote": "SGD",
+    "rate": 1.4132,
+    "asOf": "2026-11-27",
+    "method": "ECB euro foreign exchange reference rate",
+    "sourceId": "ecb-fx"
+  },
+  {
+    "id": "fx-sgd-inr",
+    "base": "SGD",
+    "quote": "INR",
+    "rate": 72.1087,
+    "asOf": "2026-11-27",
+    "method": "Derived: EUR/INR divided by EUR/SGD, both ECB reference rates of that date. A planning figure, not a rate any bank will give.",
+    "sourceId": "ecb-fx"
+  }
+]

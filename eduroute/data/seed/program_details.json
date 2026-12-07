@@ -1,0 +1,443 @@
+[
+  {
+    "programId": "pg-ntu-ai-society",
+    "duration": null,
+    "school": "College of Computing and Data Science (CCDS)",
+    "overview": "Bachelor of Computing in Artificial Intelligence and Society.",
+    "entrySummary": null,
+    "careers": null,
+    "curriculum": null,
+    "academicYear": null,
+    "sourceId": "ntu-ccds-curriculum",
+    "accessedOn": "2026-11-30"
+  },
+  {
+    "programId": "pg-ntu-cs",
+    "duration": "4 years, direct honours",
+    "school": "College of Computing and Data Science (CCDS)",
+    "overview": "Bachelor of Computing (Hons) in Computer Science, with a mandatory industrial attachment according to NTU search results.",
+    "entrySummary": null,
+    "careers": null,
+    "curriculum": null,
+    "academicYear": null,
+    "sourceId": "ntu-ccds-curriculum",
+    "accessedOn": "2026-11-30"
+  },
+  {
+    "programId": "pg-ntu-dsai",
+    "duration": "4 years, direct honours",
+    "school": "College of Computing and Data Science (CCDS) jointly with the School of Physical and Mathematical Sciences (SPMS)",
+    "overview": "Bachelor of Computing (Hons) in Data Science and Artificial Intelligence: a 4-year, full-time direct honours degree jointly offered by CCDS and SPMS. NTU describes four areas: Artificial Intelligence, Data Science Fundamentals, Data Analytics & Mining, and Applied Learning, including ethics and responsible AI. NTU's comparison page describes DSAI as mathematically intensive, with grounding in statistics, probability, optimisation and machine learning theory.",
+    "entrySummary": "GCE A-Level pass in H2 Mathematics; IB pass in HL Mathematics; NUS High School major CAP of 2.0 in Mathematics. For Indian Standard 12, see the India admissions facts; the page states no DSAI-specific rule.",
+    "careers": [
+      "Machine Learning Engineer",
+      "Data Scientist",
+      "Research Scientist",
+      "R&D Engineer",
+      "Business Intelligence Developer",
+      "Computer Vision Research Engineer",
+      "Data Analyst",
+      "Data Architect",
+      "AI Engineer",
+      "AI Scientist"
+    ],
+    "curriculum": [
+      {
+        "label": "Academic-unit structure (131 AU)",
+        "modules": [],
+        "note": "University Core (ICC + CSL) 17 AU; College Core (Professional Series) 16 AU; Programme Core 60 AU; Major Prescribed Electives 18 AU; Broadening and Deepening Electives 20 AU. Source: CCDS curriculum page, which states no cohort year. The AY2025-26 PDF gives year totals of 31, 36, 32 and 32 AU."
+      },
+      {
+        "label": "Courses printed in the AY2025-26 curriculum: mathematics and programming",
+        "note": "Codes, AU and prerequisites as printed in the NTU PDF. Semester placement is not reproduced because EduRoute could not read it reliably.",
+        "modules": [
+          {
+            "code": "SC1003",
+            "title": "Introduction to Computational Thinking & Programming",
+            "au": 3,
+            "prerequisite": "Nil",
+            "kind": "Programming"
+          },
+          {
+            "code": "MH1805",
+            "title": null,
+            "au": 4,
+            "prerequisite": "Nil",
+            "kind": "Mathematics"
+          },
+          {
+            "code": "MH1812",
+            "title": null,
+            "au": 3,
+            "prerequisite": "Nil",
+            "kind": "Mathematics"
+          },
+          {
+            "code": "SC1007",
+            "title": "Data Structures & Algorithms",
+            "au": 3,
+            "prerequisite": "SC1003",
+            "kind": "Programming"
+          },
+          {
+            "code": "SC2002",
+            "title": "Object Oriented Design & Programming",
+            "au": 3,
+            "prerequisite": "SC1003 or SC1007",
+            "kind": "Programming"
+          },
+          {
+            "code": "SC2001",
+            "title": "Algorithms Design and Analysis",
+            "au": 3,
+            "prerequisite": "SC1007 and MH1812",
+            "kind": "Programming"
+          },
+          {
+            "code": "MH2500",
+            "title": null,
+            "au": 4,
+            "prerequisite": "MH1805",
+            "kind": "Mathematics / statistics"
+          },
+          {
+            "code": "MH2802",
+            "title": null,
+            "au": 3,
+            "prerequisite": "Nil",
+            "kind": "Mathematics"
+          },
+          {
+            "code": "MH3500",
+            "title": null,
+            "au": 4,
+            "prerequisite": "MH2500",
+            "kind": "Mathematics / statistics"
+          },
+          {
+            "code": "MH3511",
+            "title": null,
+            "au": 3,
+            "prerequisite": "MH2500",
+            "kind": "Mathematics / statistics"
+          },
+          {
+            "code": "MH2100",
+            "title": null,
+            "au": 4,
+            "prerequisite": "MH1805",
+            "kind": "Mathematics"
+          }
+        ]
+      },
+      {
+        "label": "Courses printed in the AY2025-26 curriculum: computing, AI and data",
+        "note": "Codes, AU and prerequisites as printed in the NTU PDF. Semester placement is not reproduced because EduRoute could not read it reliably.",
+        "modules": [
+          {
+            "code": "SC2207",
+            "title": "Introduction to Databases",
+            "au": 3,
+            "prerequisite": "SC2001 (co-requisite)",
+            "kind": "Data"
+          },
+          {
+            "code": "SC2006",
+            "title": "Software Engineering",
+            "au": 3,
+            "prerequisite": "SC2002 (co-requisite)",
+            "kind": "Software"
+          },
+          {
+            "code": "SC3000",
+            "title": "Artificial Intelligence",
+            "au": 3,
+            "prerequisite": "SC1007 and MH2500",
+            "kind": "AI"
+          },
+          {
+            "code": "SC3021",
+            "title": null,
+            "au": 3,
+            "prerequisite": "SC1003",
+            "kind": "Not identified"
+          },
+          {
+            "code": "SC4000",
+            "title": "Machine Learning",
+            "au": 3,
+            "prerequisite": "SC1004, SC1007 and SC2000, or MH2808, SC1007 and SC2000",
+            "kind": "AI / machine learning"
+          },
+          {
+            "code": "SC4020",
+            "title": "Data Analytics and Mining",
+            "au": 3,
+            "prerequisite": "SC2001",
+            "kind": "Data"
+          }
+        ]
+      },
+      {
+        "label": "Courses printed in the AY2025-26 curriculum: university, professional and project",
+        "note": "Codes, AU and prerequisites as printed in the NTU PDF. Semester placement is not reproduced because EduRoute could not read it reliably.",
+        "modules": [
+          {
+            "code": "CC0001",
+            "title": "Inquiry and Communication in an interdisciplinary World",
+            "au": 2,
+            "prerequisite": "Nil",
+            "kind": "University core"
+          },
+          {
+            "code": "CC0003",
+            "title": "Ethics & Civics in a Multi-Cultural World",
+            "au": 2,
+            "prerequisite": "Nil",
+            "kind": "University core"
+          },
+          {
+            "code": "CC0015",
+            "title": "Health & Wellbeing",
+            "au": 2,
+            "prerequisite": "Nil",
+            "kind": "University core"
+          },
+          {
+            "code": "CC0006",
+            "title": "Sustainability: Society, Economy & Environment",
+            "au": 3,
+            "prerequisite": "Nil",
+            "kind": "University core"
+          },
+          {
+            "code": "CC0007",
+            "title": "Science & Technology for Humanity",
+            "au": 3,
+            "prerequisite": "Nil",
+            "kind": "University core"
+          },
+          {
+            "code": "ML0004",
+            "title": null,
+            "au": 2,
+            "prerequisite": "Nil",
+            "kind": "Professional series"
+          },
+          {
+            "code": "HW0218",
+            "title": "Communication Across the Sciences",
+            "au": 2,
+            "prerequisite": "CC0001",
+            "kind": "Professional series"
+          },
+          {
+            "code": "ML0015",
+            "title": null,
+            "au": 1,
+            "prerequisite": "Nil",
+            "kind": "Professional series"
+          },
+          {
+            "code": "SD3920",
+            "title": "Professional Internship (Graded)",
+            "au": 10,
+            "prerequisite": "Year 3 standing",
+            "kind": "Internship, 10 AU"
+          },
+          {
+            "code": "SC4079",
+            "title": "Final Year Project",
+            "au": 4,
+            "prerequisite": "Year 4 standing",
+            "kind": "Final year project: printed twice, 4 AU each (two parts)"
+          }
+        ]
+      },
+      {
+        "label": "Prescribed electives list, AY2021 and later cohorts (undated list)",
+        "note": "Two DSAI core courses and 23 DSAI Major Prescribed Electives are listed, all requiring Year 3 standing. Semester columns could not be read reliably. Offerings change each semester; this list can differ from the current one.",
+        "modules": [
+          {
+            "code": "SC4020",
+            "title": "Data Analytics and Mining",
+            "au": 3,
+            "prerequisite": "SC2001",
+            "kind": "DSAI core"
+          },
+          {
+            "code": "SC4000",
+            "title": "Machine Learning",
+            "au": 3,
+            "prerequisite": "SC1004, SC1007, SC2000",
+            "kind": "DSAI core"
+          },
+          {
+            "code": "SC3020",
+            "title": "Database System Principles",
+            "au": 3,
+            "prerequisite": "SC2207",
+            "kind": "MPE"
+          },
+          {
+            "code": "SC4001",
+            "title": "Neural Networks & Deep Learning",
+            "au": 3,
+            "prerequisite": "SC1007 and MH2802, or SC1004 and SC1007",
+            "kind": "MPE"
+          },
+          {
+            "code": "SC4010",
+            "title": "Applied Cryptography",
+            "au": 3,
+            "prerequisite": "SC2000 or MH2500",
+            "kind": "MPE"
+          },
+          {
+            "code": "SC4021",
+            "title": "Information Retrieval",
+            "au": 3,
+            "prerequisite": "SC2001 or MH1403",
+            "kind": "MPE"
+          },
+          {
+            "code": "SC4002",
+            "title": "Natural Language Processing",
+            "au": 3,
+            "prerequisite": "SC2001 or MH1403",
+            "kind": "MPE"
+          },
+          {
+            "code": "SC4003",
+            "title": "Intelligent Agents",
+            "au": 3,
+            "prerequisite": "SC1007 and MH2500, or SC1007 and SC2000",
+            "kind": "MPE"
+          },
+          {
+            "code": "SC4023",
+            "title": "Big Data Management",
+            "au": 3,
+            "prerequisite": "SC2207",
+            "kind": "MPE"
+          },
+          {
+            "code": "SC4024",
+            "title": "Data Visualization",
+            "au": 3,
+            "prerequisite": "SC1003 and MH2500, or SC1003 and SC2000",
+            "kind": "MPE"
+          },
+          {
+            "code": "SC4025",
+            "title": "Developing Data Products",
+            "au": 3,
+            "prerequisite": "SC1015 and MH2500",
+            "kind": "MPE"
+          },
+          {
+            "code": "SC4022",
+            "title": "Network Science",
+            "au": 3,
+            "prerequisite": "SC2001 or MH1403",
+            "kind": "MPE"
+          },
+          {
+            "code": "SC4052",
+            "title": "Cloud Computing",
+            "au": 3,
+            "prerequisite": "SC1004 or MH2802",
+            "kind": "MPE"
+          },
+          {
+            "code": "MH3510",
+            "title": "Regression Analysis",
+            "au": 4,
+            "prerequisite": "MH2500 and MH3500",
+            "kind": "MPE"
+          },
+          {
+            "code": "MH3701",
+            "title": "Basic Optimization",
+            "au": 4,
+            "prerequisite": "MH1201, MH2800 or MH2802",
+            "kind": "MPE"
+          },
+          {
+            "code": "MH4500",
+            "title": "Time Series Analysis",
+            "au": 4,
+            "prerequisite": "MH2500, MH3500 and MH3510",
+            "kind": "MPE"
+          },
+          {
+            "code": "MH4501",
+            "title": "Multivariate Analysis",
+            "au": 4,
+            "prerequisite": "MH2500, MH3500 and MH3510",
+            "kind": "MPE"
+          },
+          {
+            "code": "MH4511",
+            "title": "Sampling & Survey",
+            "au": 4,
+            "prerequisite": "MH2500 and MH3500",
+            "kind": "MPE"
+          },
+          {
+            "code": "MH4513",
+            "title": "Survival Analysis",
+            "au": 4,
+            "prerequisite": "MH2500, MH3500 and MH3510",
+            "kind": "MPE"
+          },
+          {
+            "code": "MH4515",
+            "title": "Applied Bayesian Statistics",
+            "au": 4,
+            "prerequisite": "To be confirmed",
+            "kind": "MPE"
+          },
+          {
+            "code": "MH4516",
+            "title": "Applied Categorical Data Analysis",
+            "au": 4,
+            "prerequisite": "To be confirmed",
+            "kind": "MPE"
+          },
+          {
+            "code": "MH4517",
+            "title": "Data Applications in Natural Sciences",
+            "au": 4,
+            "prerequisite": "MH1402, MH1403 or SC2001",
+            "kind": "MPE"
+          },
+          {
+            "code": "MH4518",
+            "title": "Simulation Techniques in Finance",
+            "au": 4,
+            "prerequisite": "MH2500 and MH3511",
+            "kind": "MPE"
+          },
+          {
+            "code": "CS4022",
+            "title": "Social Media Mining",
+            "au": 4,
+            "prerequisite": "SC4020",
+            "kind": "MPE"
+          },
+          {
+            "code": "CS4031",
+            "title": "Media Planning and Strategies",
+            "au": 4,
+            "prerequisite": "Nil",
+            "kind": "MPE"
+          }
+        ]
+      }
+    ],
+    "academicYear": "AY2025-26 (curriculum PDF); structure page undated",
+    "sourceId": "ntu-dsai-ccds",
+    "accessedOn": "2026-11-30"
+  }
+]

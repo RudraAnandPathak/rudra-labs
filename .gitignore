@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.next/
+.wrangler/
+.venv/
+__pycache__/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.env
+.env.*
+.dev.vars
+*.log
+.DS_Store
