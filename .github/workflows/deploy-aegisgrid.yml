@@ -5,7 +5,6 @@ on:
     branches: [main]
     paths:
       - 'aegisgrid/**'
-      - '.github/workflows/deploy-aegisgrid.yml'
   workflow_dispatch:
 
 concurrency:
@@ -14,12 +13,49 @@ concurrency:
 
 jobs:
   deploy:
+    runs-on: ubuntu-latest
     permissions:
       contents: read
       deployments: write
-    uses: ./.github/workflows/_deploy.yml
-    with:
-      folder: aegisgrid
-      project: aegisgrid
-      out_dir: dist
-    secrets: inherit
+    defaults:
+      run:
+        working-directory: aegisgrid
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: aegisgrid/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      - name: Find the production branch
+        id: prod
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          branch=$(curl -fsS -H "Authorization: Bearer $CF_TOKEN" \
+            "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT/pages/projects/aegisgrid" \
+            | jq -r '.result.production_branch')
+          if [ -z "$branch" ] || [ "$branch" = "null" ]; then
+            echo "Could not read the production branch for aegisgrid" >&2
+            exit 1
+          fi
+          echo "Production branch: $branch"
+          echo "branch=$branch" >> "$GITHUB_OUTPUT"
+
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: aegisgrid
+          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
+          command: pages deploy dist --project-name=aegisgrid --branch=${{ steps.prod.outputs.branch }} --commit-dirty=true

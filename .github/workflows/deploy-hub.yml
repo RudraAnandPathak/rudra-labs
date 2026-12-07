@@ -5,7 +5,6 @@ on:
     branches: [main]
     paths:
       - 'hub/**'
-      - '.github/workflows/deploy-hub.yml'
   workflow_dispatch:
 
 concurrency:
@@ -14,12 +13,49 @@ concurrency:
 
 jobs:
   deploy:
+    runs-on: ubuntu-latest
     permissions:
       contents: read
       deployments: write
-    uses: ./.github/workflows/_deploy.yml
-    with:
-      folder: hub
-      project: rudra-labs
-      out_dir: out
-    secrets: inherit
+    defaults:
+      run:
+        working-directory: hub
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: hub/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      - name: Find the production branch
+        id: prod
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          branch=$(curl -fsS -H "Authorization: Bearer $CF_TOKEN" \
+            "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT/pages/projects/rudra-labs" \
+            | jq -r '.result.production_branch')
+          if [ -z "$branch" ] || [ "$branch" = "null" ]; then
+            echo "Could not read the production branch for rudra-labs" >&2
+            exit 1
+          fi
+          echo "Production branch: $branch"
+          echo "branch=$branch" >> "$GITHUB_OUTPUT"
+
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: hub
+          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
+          command: pages deploy out --project-name=rudra-labs --branch=${{ steps.prod.outputs.branch }} --commit-dirty=true

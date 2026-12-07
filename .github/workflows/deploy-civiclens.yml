@@ -5,7 +5,6 @@ on:
     branches: [main]
     paths:
       - 'civiclens/**'
-      - '.github/workflows/deploy-civiclens.yml'
   workflow_dispatch:
 
 concurrency:
@@ -14,13 +13,37 @@ concurrency:
 
 jobs:
   deploy:
+    runs-on: ubuntu-latest
     permissions:
       contents: read
       deployments: write
-    uses: ./.github/workflows/_deploy.yml
-    with:
-      folder: civiclens
-      project: civic-lens
-      out_dir: .
-      static: true
-    secrets: inherit
+    defaults:
+      run:
+        working-directory: civiclens
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Find the production branch
+        id: prod
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          branch=$(curl -fsS -H "Authorization: Bearer $CF_TOKEN" \
+            "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT/pages/projects/civic-lens" \
+            | jq -r '.result.production_branch')
+          if [ -z "$branch" ] || [ "$branch" = "null" ]; then
+            echo "Could not read the production branch for civic-lens" >&2
+            exit 1
+          fi
+          echo "Production branch: $branch"
+          echo "branch=$branch" >> "$GITHUB_OUTPUT"
+
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: civiclens
+          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
+          command: pages deploy . --project-name=civic-lens --branch=${{ steps.prod.outputs.branch }} --commit-dirty=true
