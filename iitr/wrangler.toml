@@ -1,0 +1,19 @@
+# IITR - International Institute of Thing Research (Rudra Labs Project 019)
+# Cloudflare Pages project config. Deploy: npx wrangler pages deploy
+name = "iitr"
+pages_build_output_dir = "./public"
+compatibility_date = "2026-12-01"
+
+# KV stores the Repository of Documented Things and the global Nothing counter.
+# Create it once with:  npx wrangler kv namespace create IITR_KV
+# then paste the id it prints below.
+[[kv_namespaces]]
+binding = "IITR_KV"
+id = "3a6aab41c616458485c9ece80e625271"
+
+[vars]
+# Optional: override the Gemini model without changing code.
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+
+# GEMINI_API_KEY is a secret, never put it here:
+#   npx wrangler pages secret put GEMINI_API_KEY --project-name iitr
