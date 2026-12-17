@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Disha · Admin</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+  <header class="site-head"><div class="wrap"><a class="brand" href="/"><img src="/favicon.svg" alt="" width="30" height="30">Disha <span class="pill" style="margin-left:6px">Admin</span></a></div></header>
+  <main class="wrap" style="padding-top:40px">
+    <section id="login" class="card" style="max-width:440px; margin:40px auto">
+      <h2>Usage dashboard</h2>
+      <p class="muted small">Enter your ADMIN_KEY. It's kept only for this browser tab.</p>
+      <form id="loginForm"><label for="key">Admin key</label><input type="password" id="key" autocomplete="current-password" required>
+      <button class="btn btn-primary" style="margin-top:14px" type="submit">Open dashboard</button></form>
+      <p id="loginErr" class="notice error" hidden style="margin-top:12px"></p>
+    </section>
+
+    <section id="dash" hidden>
+      <div style="display:flex; justify-content:space-between; align-items:end; flex-wrap:wrap; gap:12px">
+        <div><div class="eyebrow">Disha · live usage</div><h1 style="font-size:2.2rem; margin:4px 0 0">How many students use it</h1></div>
+        <div style="display:flex; gap:8px; align-items:center">
+          <select id="range" style="width:auto"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option></select>
+          <button class="btn btn-ghost" id="refresh" type="button">Refresh</button>
+        </div>
+      </div>
+      <p class="tiny muted" id="updated" style="margin-top:6px"></p>
+      <div class="admin-grid" id="tiles" style="margin-top:18px; grid-template-columns:repeat(3,1fr)"></div>
+      <div class="card chart" style="margin-top:18px"><h3>Visits per day</h3><div id="chart"></div></div>
+      <div class="grid grid-3" style="margin-top:18px">
+        <div class="card"><h3>All events</h3><div class="list-rows" id="events"></div></div>
+        <div class="card"><h3>Countries</h3><div class="list-rows" id="countries"></div></div>
+        <div class="card"><h3>Subjects</h3><div class="list-rows" id="subjects"></div></div>
+      </div>
+      <p class="small muted" style="margin-top:18px">Visitors = first-time browsers (anonymous, no cookies). Detailed traffic, referrers and devices: Cloudflare dashboard → your Pages project → Web Analytics.</p>
+    </section>
+  </main>
+  <script type="module" src="/assets/js/admin.js"></script>
+</body>
+</html>

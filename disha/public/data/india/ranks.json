@@ -1,0 +1,41 @@
+{
+  "jeeMain": {
+    "year": 2026,
+    "appeared": 1538468,
+    "appearedNote": "Unique candidates who appeared in Paper 1 across both sessions (NTA press release, 20 April 2026).",
+    "percentileNote": "NTA percentile = share of candidates scoring at or below you, so CRL rank ≈ (100 − percentile) / 100 × candidates appeared.",
+    "categories": {
+      "OPEN":    { "label": "General",  "qualifyingPercentile": 93.4123549, "qualified": 96873, "pool": 538239 },
+      "EWS":     { "label": "Gen-EWS",  "qualifyingPercentile": 82.4164528, "qualified": 25009, "pool": 180086 },
+      "OBC-NCL": { "label": "OBC-NCL",  "qualifyingPercentile": 80.9232583, "qualified": 67597, "pool": 611953 },
+      "SC":      { "label": "SC",       "qualifyingPercentile": 63.9172792, "qualified": 37522, "pool": 156038 },
+      "ST":      { "label": "ST",       "qualifyingPercentile": 52.0174712, "qualified": 18790, "pool": 52152 }
+    },
+    "categoryNote": "Category rank is estimated from each category's share of candidates at its JEE Advanced qualifying percentile (NTA 2026). This slightly overestimates category rank for high scorers, so it is on the safe side. Use the category rank on your scorecard if you have it.",
+    "marksBands": [
+      [291, 300, 99.999, 100], [280, 290, 99.996, 99.999], [271, 279, 99.992, 99.994], [259, 270, 99.977, 99.990],
+      [250, 258, 99.952, 99.974], [240, 249, 99.915, 99.950], [230, 239, 99.871, 99.914], [220, 229, 99.782, 99.862],
+      [210, 219, 99.692, 99.775], [200, 209, 99.575, 99.685], [190, 199, 99.409, 99.560], [180, 189, 99.173, 99.393],
+      [170, 179, 98.880, 99.157], [160, 169, 98.528, 98.851], [150, 159, 98.093, 98.498], [140, 149, 97.543, 98.075],
+      [130, 139, 96.878, 97.493], [120, 129, 96.069, 96.809], [110, 119, 95.056, 95.983], [100, 109, 93.802, 94.967],
+      [90, 99, 92.219, 93.679], [80, 89, 90.276, 92.058], [70, 79, 87.518, 90.045], [60, 69, 83.891, 87.337],
+      [50, 59, 78.351, 83.512], [40, 49, 69.580, 77.819], [30, 39, 56.091, 68.802], [20, 29, 36.585, 54.010],
+      [10, 19, 18.166, 35.289], [0, 9, 5.715, 17.146]
+    ],
+    "marksNote": "Marks → percentile bands come from published post-result analyses of JEE Main 2026. Your real percentile depends on your shift's difficulty, so marks give a range; your scorecard percentile is exact."
+  },
+  "neet": {
+    "year": 2026,
+    "exam": "Re-NEET UG 2026 (held 21 June 2026, result 16 July 2026)",
+    "appeared": 1999895,
+    "qualified": 1121185,
+    "anchors": [
+      [715, 1], [700, 19], [690, 138], [681, 253], [660, 883], [650, 1492], [640, 2235], [631, 3318], [622, 4667],
+      [608, 7700], [600, 10469], [590, 13608], [579, 18600], [571, 22826], [560, 29500], [549, 37500], [540, 45200],
+      [523, 62000], [510, 77000], [500, 90000], [483, 114000], [460, 150000], [451, 165000], [419, 229000], [400, 270000],
+      [386, 307000], [355, 400000], [299, 600000], [253, 800000], [202, 1050000], [150, 1350000], [38, 1950000]
+    ],
+    "anchorsNote": "Ranks at 700, 690 and 650 marks are from NTA's score distribution (19, 138 and 1,492 candidates at or above). Other points are from marks-vs-rank tables compiled from reported 2026 results, so treat them as approximate (about ±10%).",
+    "marksSplit": { "Physics": 180, "Chemistry": 180, "Biology": 360 }
+  }
+}

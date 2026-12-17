@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boards · CBSE Class 10 & 12 planner — Disha</title>
+  <meta name="description" content="Free CBSE board-exam blueprint, high-yield topics per chapter and a personal study plan with an in-depth AI report. Class 10 and 12.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <meta name="theme-color" content="#15161d">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/favicon.svg" alt="" width="30" height="30">Disha</a>
+      <nav class="nav" aria-label="Sections">
+        <a href="/boards/" aria-current="page">Boards</a>
+        <a href="/india/">JEE / NEET</a>
+        <a href="/abroad/">Abroad</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="page-head">
+      <div class="eyebrow">Section 01 · CBSE Boards</div>
+      <h1 style="font-size:clamp(2rem,4.4vw,3.1rem)">Plan your board exam like an examiner would.</h1>
+      <p class="muted" style="max-width:680px">See where the marks really are, get high-yield topics for any chapter, and build a study plan from your own strengths — with an in-depth AI report explaining exactly what to do.</p>
+      <div class="seg" role="group" aria-label="Class">
+        <button type="button" data-class="10" aria-pressed="false">Class 10</button>
+        <button type="button" data-class="12" aria-pressed="true">Class 12</button>
+      </div>
+      <div id="subjects" class="subjects" aria-label="Subjects"></div>
+      <p class="tiny muted" id="dataNote" style="margin-top:14px"></p>
+    </section>
+
+    <section id="workspace" hidden>
+      <div class="tabs" role="tablist" aria-label="Tools">
+        <button role="tab" data-tab="blueprint" aria-selected="true">Marks blueprint</button>
+        <button role="tab" data-tab="likely" aria-selected="false">High-yield topics</button>
+        <button role="tab" data-tab="plan" aria-selected="false">My study plan</button>
+      </div>
+      <div id="panel"></div>
+    </section>
+
+    <section id="empty" class="card" style="margin-top:30px; text-align:center; padding:44px">
+      <h3>Pick a subject to begin</h3>
+      <p class="muted" style="margin:0">Everything here is free and needs no login. Your chapter ratings stay on your device.</p>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <span>Disha · a Rudra Labs project</span>
+      <span>Unit marks: CBSE curriculum 2026-27. Predictions are study guidance, not the actual paper.</span>
+    </div>
+  </footer>
+
+  <script type="module" src="/assets/js/boards.js"></script>
+</body>
+</html>

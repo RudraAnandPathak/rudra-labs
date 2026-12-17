@@ -1,0 +1,41 @@
+{
+  "id": "c10-science",
+  "class": 10,
+  "name": "Science",
+  "code": "086",
+  "theory": 80,
+  "duration": "3 hours",
+  "hoursPerMark": 0.6,
+  "pattern": [
+    { "section": "A", "count": 20, "marks": 1, "type": "MCQs, including assertion-reason" },
+    { "section": "B", "count": 6, "marks": 2, "type": "Very short answer" },
+    { "section": "C", "count": 7, "marks": 3, "type": "Short answer" },
+    { "section": "D", "count": 3, "marks": 5, "type": "Long answer" },
+    { "section": "E", "count": 3, "marks": 4, "type": "Source / case-based (with sub-parts)" }
+  ],
+  "units": [
+    { "name": "Chemical Substances – Nature and Behaviour", "marks": 25, "chapters": [
+      { "name": "Chemical Reactions and Equations", "topics": ["Balancing equations", "Types: combination, decomposition, displacement, double displacement", "Oxidation and reduction", "Corrosion and rancidity"] },
+      { "name": "Acids, Bases and Salts", "topics": ["Indicators and pH scale", "Reactions of acids and bases", "Common salts: NaOH, bleaching powder, baking soda, washing soda, Plaster of Paris"] },
+      { "name": "Metals and Non-metals", "topics": ["Physical and chemical properties", "Reactivity series", "Ionic compounds", "Extraction of metals and corrosion"] },
+      { "name": "Carbon and its Compounds", "topics": ["Covalent bonding", "Homologous series and functional groups", "Ethanol and ethanoic acid", "Soaps and detergents"] }
+    ]},
+    { "name": "World of Living", "marks": 25, "chapters": [
+      { "name": "Life Processes", "topics": ["Nutrition", "Respiration", "Transportation in plants and animals", "Excretion"] },
+      { "name": "Control and Coordination", "topics": ["Nervous system and reflex action", "Human brain", "Plant hormones and tropisms", "Animal hormones"] },
+      { "name": "How do Organisms Reproduce?", "topics": ["Asexual modes", "Sexual reproduction in flowering plants", "Human reproductive system", "Reproductive health"] },
+      { "name": "Heredity", "topics": ["Mendel's experiments", "Inheritance of traits", "Sex determination"] }
+    ]},
+    { "name": "Natural Phenomena", "marks": 12, "chapters": [
+      { "name": "Light – Reflection and Refraction", "topics": ["Spherical mirrors, mirror formula, magnification", "Refraction and refractive index", "Lenses, lens formula, power"] },
+      { "name": "The Human Eye and the Colourful World", "topics": ["Defects of vision and correction", "Refraction through a prism and dispersion", "Scattering of light"] }
+    ]},
+    { "name": "Effects of Current", "marks": 13, "chapters": [
+      { "name": "Electricity", "topics": ["Ohm's law", "Resistance and resistivity", "Series and parallel combinations", "Heating effect and electric power"] },
+      { "name": "Magnetic Effects of Electric Current", "topics": ["Magnetic field lines", "Field due to straight wire, loop and solenoid", "Force on a current-carrying conductor", "Domestic electric circuits"] }
+    ]},
+    { "name": "Natural Resources", "marks": 5, "chapters": [
+      { "name": "Our Environment", "topics": ["Ecosystem and food chains", "Ozone depletion", "Waste management, biodegradable and non-biodegradable substances"] }
+    ]}
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "c12-biology",
+  "class": 12,
+  "name": "Biology",
+  "code": "044",
+  "theory": 70,
+  "duration": "3 hours",
+  "hoursPerMark": 0.6,
+  "pattern": [
+    { "section": "A", "count": 16, "marks": 1, "type": "MCQs, including assertion-reason" },
+    { "section": "B", "count": 5, "marks": 2, "type": "Very short answer" },
+    { "section": "C", "count": 7, "marks": 3, "type": "Short answer" },
+    { "section": "D", "count": 2, "marks": 4, "type": "Case-based" },
+    { "section": "E", "count": 3, "marks": 5, "type": "Long answer" }
+  ],
+  "units": [
+    { "name": "Reproduction", "marks": 16, "chapters": [
+      { "name": "Sexual Reproduction in Flowering Plants", "topics": ["Flower structure", "Development of gametophytes", "Pollination and outbreeding devices", "Double fertilisation, seed and fruit"] },
+      { "name": "Human Reproduction", "topics": ["Reproductive systems", "Gametogenesis", "Menstrual cycle", "Fertilisation and embryo development"] },
+      { "name": "Reproductive Health", "topics": ["Contraception", "STIs", "Infertility and ART"] }
+    ]},
+    { "name": "Genetics and Evolution", "marks": 20, "chapters": [
+      { "name": "Principles of Inheritance and Variation", "topics": ["Mendelian inheritance", "Deviations: incomplete and co-dominance", "Sex determination", "Pedigree analysis and genetic disorders"] },
+      { "name": "Molecular Basis of Inheritance", "topics": ["DNA structure and replication", "Transcription and translation", "Lac operon", "Human Genome Project and DNA fingerprinting"] },
+      { "name": "Evolution", "topics": ["Origin of life", "Evidence for evolution", "Hardy–Weinberg principle", "Human evolution"] }
+    ]},
+    { "name": "Biology and Human Welfare", "marks": 12, "chapters": [
+      { "name": "Human Health and Disease", "topics": ["Pathogens and common diseases", "Immunity and vaccines", "Cancer, HIV/AIDS", "Drug and alcohol abuse"] },
+      { "name": "Microbes in Human Welfare", "topics": ["Household and industrial products", "Sewage treatment", "Biogas", "Biocontrol agents and biofertilisers"] }
+    ]},
+    { "name": "Biotechnology and its Applications", "marks": 12, "chapters": [
+      { "name": "Biotechnology: Principles and Processes", "topics": ["Recombinant DNA technology", "Restriction enzymes, vectors", "PCR and gel electrophoresis"] },
+      { "name": "Biotechnology and its Applications", "topics": ["Bt crops and RNAi", "Genetically engineered insulin", "Gene therapy", "Biosafety and biopiracy"] }
+    ]},
+    { "name": "Ecology and Environment", "marks": 10, "chapters": [
+      { "name": "Organisms and Populations", "topics": ["Population attributes and growth", "Population interactions"] },
+      { "name": "Ecosystem", "topics": ["Productivity and decomposition", "Energy flow", "Ecological pyramids"] },
+      { "name": "Biodiversity and its Conservation", "topics": ["Patterns of biodiversity", "Causes of loss", "In-situ and ex-situ conservation"] }
+    ]}
+  ]
+}

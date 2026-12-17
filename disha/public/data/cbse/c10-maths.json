@@ -1,0 +1,46 @@
+{
+  "id": "c10-maths",
+  "class": 10,
+  "name": "Mathematics (Standard)",
+  "code": "041",
+  "theory": 80,
+  "duration": "3 hours",
+  "hoursPerMark": 0.7,
+  "pattern": [
+    { "section": "A", "count": 20, "marks": 1, "type": "MCQs, including 2 assertion-reason" },
+    { "section": "B", "count": 5, "marks": 2, "type": "Very short answer" },
+    { "section": "C", "count": 6, "marks": 3, "type": "Short answer" },
+    { "section": "D", "count": 4, "marks": 5, "type": "Long answer" },
+    { "section": "E", "count": 3, "marks": 4, "type": "Case-study / source-based (with sub-parts)" }
+  ],
+  "units": [
+    { "name": "Number Systems", "marks": 6, "chapters": [
+      { "name": "Real Numbers", "topics": ["Fundamental Theorem of Arithmetic", "HCF and LCM using prime factorisation", "Proofs of irrationality (√2, √3, √5)"] }
+    ]},
+    { "name": "Algebra", "marks": 20, "chapters": [
+      { "name": "Polynomials", "topics": ["Zeroes of a polynomial", "Relationship between zeroes and coefficients of quadratics", "Graphical meaning of zeroes"] },
+      { "name": "Pair of Linear Equations in Two Variables", "topics": ["Graphical method and consistency", "Substitution and elimination methods", "Word problems"] },
+      { "name": "Quadratic Equations", "topics": ["Standard form", "Solution by factorisation and quadratic formula", "Nature of roots (discriminant)", "Word problems"] },
+      { "name": "Arithmetic Progressions", "topics": ["nth term", "Sum of first n terms", "Daily-life applications"] }
+    ]},
+    { "name": "Coordinate Geometry", "marks": 6, "chapters": [
+      { "name": "Coordinate Geometry", "topics": ["Distance formula", "Section formula (internal division)", "Points dividing segments, collinearity checks"] }
+    ]},
+    { "name": "Geometry", "marks": 15, "chapters": [
+      { "name": "Triangles", "topics": ["Similar triangles", "Basic Proportionality Theorem (proof) and converse", "AA, SSS, SAS similarity criteria"] },
+      { "name": "Circles", "topics": ["Tangent perpendicular to radius (proof)", "Lengths of tangents from an external point are equal (proof)"] }
+    ]},
+    { "name": "Trigonometry", "marks": 12, "chapters": [
+      { "name": "Introduction to Trigonometry", "topics": ["Trigonometric ratios", "Values at 0°, 30°, 45°, 60°, 90°", "Identities (sin²A + cos²A = 1 etc.) and proofs"] },
+      { "name": "Some Applications of Trigonometry", "topics": ["Heights and distances", "Angles of elevation and depression (up to two right triangles)"] }
+    ]},
+    { "name": "Mensuration", "marks": 10, "chapters": [
+      { "name": "Areas Related to Circles", "topics": ["Area of sectors and segments (60°, 90°, 120°)", "Combination of plane figures"] },
+      { "name": "Surface Areas and Volumes", "topics": ["Combinations of cubes, cuboids, spheres, hemispheres, cylinders and cones"] }
+    ]},
+    { "name": "Statistics & Probability", "marks": 11, "chapters": [
+      { "name": "Statistics", "topics": ["Mean, median and mode of grouped data", "Choosing an appropriate method"] },
+      { "name": "Probability", "topics": ["Classical definition", "Problems on dice, coins and cards"] }
+    ]}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "session": "2026-27",
+  "verifiedOn": "2026-12-17",
+  "note": "Unit-wise marks are from the CBSE curriculum for 2026-27. Question-paper sections follow the CBSE sample-paper structure; re-check them when CBSE releases each year's sample papers.",
+  "classes": {
+    "10": [
+      { "id": "c10-maths", "name": "Mathematics (Standard)", "code": "041", "theory": 80 },
+      { "id": "c10-science", "name": "Science", "code": "086", "theory": 80 }
+    ],
+    "12": [
+      { "id": "c12-physics", "name": "Physics", "code": "042", "theory": 70 },
+      { "id": "c12-chemistry", "name": "Chemistry", "code": "043", "theory": 70 },
+      { "id": "c12-maths", "name": "Mathematics", "code": "041", "theory": 80 },
+      { "id": "c12-biology", "name": "Biology", "code": "044", "theory": 70 }
+    ]
+  },
+  "comingSoon": ["Social Science (Class 10)", "English", "Computer Science (Class 12)", "Accountancy, Business Studies, Economics"]
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JEE & NEET rank and college predictor (free) — Disha</title>
+  <meta name="description" content="Free JEE Main/Advanced and NEET rank estimate and college chances from official JoSAA and MCC closing ranks, with an in-depth AI counselling report. No login.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <meta name="theme-color" content="#15161d">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/favicon.svg" alt="" width="30" height="30">Disha</a>
+      <nav class="nav" aria-label="Sections">
+        <a href="/boards/">Boards</a>
+        <a href="/india/" aria-current="page">JEE / NEET</a>
+        <a href="/abroad/">Abroad</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="page-head">
+      <div class="eyebrow">Section 02 · JEE &amp; NEET</div>
+      <h1 style="font-size:clamp(2rem,4.4vw,3.1rem)">Your rank, your real chances — free.</h1>
+      <p class="muted" style="max-width:700px">Every chance on this page is calculated from official closing ranks: <b>JoSAA</b> for IITs, NITs, IIITs and GFTIs, and <b>MCC</b> for All-India medical seats. Then an AI counsellor explains your list and builds your choice-filling strategy.</p>
+      <div class="seg" role="group" aria-label="Exam">
+        <button type="button" data-exam="jee" aria-pressed="true">JEE</button>
+        <button type="button" data-exam="neet" aria-pressed="false">NEET</button>
+      </div>
+    </section>
+
+    <section id="form" class="card" style="margin-top:8px"></section>
+    <section id="results"></section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <span>Disha · a Rudra Labs project</span>
+      <span id="srcNote">Data: JoSAA opening &amp; closing ranks, MCC allotment lists, NTA result notices. Estimates, not guarantees.</span>
+    </div>
+  </footer>
+  <script type="module" src="/assets/js/india.js"></script>
+</body>
+</html>

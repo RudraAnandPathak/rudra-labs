@@ -1,0 +1,42 @@
+{
+  "id": "c12-physics",
+  "class": 12,
+  "name": "Physics",
+  "code": "042",
+  "theory": 70,
+  "duration": "3 hours",
+  "hoursPerMark": 0.9,
+  "pattern": [
+    { "section": "A", "count": 16, "marks": 1, "type": "MCQs, including 4 assertion-reason" },
+    { "section": "B", "count": 5, "marks": 2, "type": "Short answer" },
+    { "section": "C", "count": 7, "marks": 3, "type": "Short answer" },
+    { "section": "D", "count": 2, "marks": 4, "type": "Case-based" },
+    { "section": "E", "count": 3, "marks": 5, "type": "Long answer" }
+  ],
+  "units": [
+    { "name": "Electrostatics + Current Electricity (Units I–II)", "marks": 16, "chapters": [
+      { "name": "Electric Charges and Fields", "topics": ["Coulomb's law", "Electric field and field lines", "Electric dipole", "Gauss's law and its applications"] },
+      { "name": "Electrostatic Potential and Capacitance", "topics": ["Potential due to charges and dipole", "Equipotential surfaces", "Capacitors in series and parallel", "Energy stored, dielectrics"] },
+      { "name": "Current Electricity", "topics": ["Drift velocity and Ohm's law", "Resistivity and temperature dependence", "Cells, EMF, internal resistance", "Kirchhoff's laws and Wheatstone bridge"] }
+    ]},
+    { "name": "Magnetic Effects of Current and Magnetism + EMI & AC (Units III–IV)", "marks": 17, "chapters": [
+      { "name": "Moving Charges and Magnetism", "topics": ["Biot–Savart law", "Ampère's circuital law", "Force on moving charges and conductors", "Moving coil galvanometer"] },
+      { "name": "Magnetism and Matter", "topics": ["Bar magnet as a solenoid", "Magnetic dipole in uniform field", "Para-, dia- and ferromagnetic substances"] },
+      { "name": "Electromagnetic Induction", "topics": ["Faraday's and Lenz's laws", "Motional EMF", "Self- and mutual inductance"] },
+      { "name": "Alternating Current", "topics": ["Reactance and impedance", "LCR series circuit and resonance", "Power and power factor", "Transformers"] }
+    ]},
+    { "name": "Electromagnetic Waves + Optics (Units V–VI)", "marks": 18, "chapters": [
+      { "name": "Electromagnetic Waves", "topics": ["Displacement current", "Characteristics of EM waves", "EM spectrum and uses"] },
+      { "name": "Ray Optics and Optical Instruments", "topics": ["Mirror and lens formulae", "Refraction, total internal reflection", "Prism", "Microscopes and telescopes"] },
+      { "name": "Wave Optics", "topics": ["Huygens' principle", "Young's double-slit experiment", "Single-slit diffraction"] }
+    ]},
+    { "name": "Dual Nature + Atoms and Nuclei (Units VII–VIII)", "marks": 12, "chapters": [
+      { "name": "Dual Nature of Radiation and Matter", "topics": ["Photoelectric effect and Einstein's equation", "de Broglie wavelength"] },
+      { "name": "Atoms", "topics": ["Rutherford's model", "Bohr model and hydrogen spectrum"] },
+      { "name": "Nuclei", "topics": ["Mass defect and binding energy", "Nuclear fission and fusion"] }
+    ]},
+    { "name": "Electronic Devices (Unit IX)", "marks": 7, "chapters": [
+      { "name": "Semiconductor Electronics", "topics": ["Energy bands", "Intrinsic and extrinsic semiconductors", "p-n junction and its I–V characteristics", "Diode as a rectifier"] }
+    ]}
+  ]
+}

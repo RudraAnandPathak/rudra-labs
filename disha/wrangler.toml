@@ -1,0 +1,19 @@
+# Disha — Cloudflare Pages project
+name = "disha"
+pages_build_output_dir = "public"
+compatibility_date = "2026-12-01"
+
+# Usage counters (Workers Analytics Engine, free tier: 100k data points/day)
+[[analytics_engine_datasets]]
+binding = "EVENTS"
+dataset = "disha_events"
+
+[vars]
+GEMINI_MODEL = "gemini-flash-latest"
+GEMINI_FALLBACK_MODEL = "gemini-flash-lite-latest"
+
+# Secrets (set with `npx wrangler pages secret put NAME`, never commit them):
+#   GEMINI_API_KEY   Google AI Studio key
+#   ADMIN_KEY        long random string for /admin
+#   CF_ACCOUNT_ID    your Cloudflare account ID
+#   CF_API_TOKEN     API token with "Account Analytics: Read"

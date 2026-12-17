@@ -1,0 +1,43 @@
+{
+  "id": "c12-maths",
+  "class": 12,
+  "name": "Mathematics",
+  "code": "041",
+  "theory": 80,
+  "duration": "3 hours",
+  "hoursPerMark": 0.8,
+  "pattern": [
+    { "section": "A", "count": 20, "marks": 1, "type": "MCQs, including 2 assertion-reason" },
+    { "section": "B", "count": 5, "marks": 2, "type": "Very short answer" },
+    { "section": "C", "count": 6, "marks": 3, "type": "Short answer" },
+    { "section": "D", "count": 4, "marks": 5, "type": "Long answer" },
+    { "section": "E", "count": 3, "marks": 4, "type": "Case-based (with sub-parts)" }
+  ],
+  "units": [
+    { "name": "Relations and Functions", "marks": 8, "chapters": [
+      { "name": "Relations and Functions", "topics": ["Types of relations (equivalence)", "One-one and onto functions"] },
+      { "name": "Inverse Trigonometric Functions", "topics": ["Domain, range and principal value branches", "Graphs of inverse trig functions"] }
+    ]},
+    { "name": "Algebra", "marks": 10, "chapters": [
+      { "name": "Matrices", "topics": ["Types and operations", "Transpose, symmetric and skew-symmetric", "Invertible matrices"] },
+      { "name": "Determinants", "topics": ["Determinants up to 3×3", "Minors, cofactors, adjoint and inverse", "Solving linear equations by matrix method"] }
+    ]},
+    { "name": "Calculus", "marks": 35, "chapters": [
+      { "name": "Continuity and Differentiability", "topics": ["Continuity", "Chain rule, implicit and parametric differentiation", "Logarithmic differentiation", "Second-order derivatives"] },
+      { "name": "Application of Derivatives", "topics": ["Rate of change", "Increasing and decreasing functions", "Maxima and minima (word problems)"] },
+      { "name": "Integrals", "topics": ["Substitution, partial fractions, by parts", "Standard integrals", "Definite integrals and their properties"] },
+      { "name": "Application of Integrals", "topics": ["Area under simple curves (lines, circles, parabolas, ellipses)"] },
+      { "name": "Differential Equations", "topics": ["Order and degree", "Variable separable", "Homogeneous equations", "Linear differential equations"] }
+    ]},
+    { "name": "Vectors and Three-Dimensional Geometry", "marks": 14, "chapters": [
+      { "name": "Vector Algebra", "topics": ["Direction cosines and ratios", "Scalar (dot) product", "Vector (cross) product"] },
+      { "name": "Three Dimensional Geometry", "topics": ["Equation of a line", "Angle between lines", "Shortest distance between lines"] }
+    ]},
+    { "name": "Linear Programming", "marks": 5, "chapters": [
+      { "name": "Linear Programming", "topics": ["Formulating problems", "Graphical method for two variables", "Feasible and optimal solutions"] }
+    ]},
+    { "name": "Probability", "marks": 8, "chapters": [
+      { "name": "Probability", "topics": ["Conditional probability", "Multiplication theorem and independent events", "Total probability and Bayes' theorem", "Random variable and its distribution"] }
+    ]}
+  ]
+}

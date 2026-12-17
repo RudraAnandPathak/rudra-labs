@@ -1,0 +1,28 @@
+{
+  "id": "c12-chemistry",
+  "class": 12,
+  "name": "Chemistry",
+  "code": "043",
+  "theory": 70,
+  "duration": "3 hours",
+  "hoursPerMark": 0.8,
+  "pattern": [
+    { "section": "A", "count": 16, "marks": 1, "type": "MCQs, including assertion-reason" },
+    { "section": "B", "count": 5, "marks": 2, "type": "Short answer" },
+    { "section": "C", "count": 7, "marks": 3, "type": "Short answer" },
+    { "section": "D", "count": 2, "marks": 4, "type": "Case-based" },
+    { "section": "E", "count": 3, "marks": 5, "type": "Long answer" }
+  ],
+  "units": [
+    { "name": "Solutions", "marks": 7, "chapters": [ { "name": "Solutions", "topics": ["Concentration terms", "Raoult's law, ideal and non-ideal solutions", "Colligative properties and molar mass", "Van't Hoff factor"] } ]},
+    { "name": "Electrochemistry", "marks": 9, "chapters": [ { "name": "Electrochemistry", "topics": ["Galvanic cells and EMF", "Nernst equation", "Conductance, Kohlrausch's law", "Electrolysis, batteries, corrosion"] } ]},
+    { "name": "Chemical Kinetics", "marks": 7, "chapters": [ { "name": "Chemical Kinetics", "topics": ["Rate law and order", "Integrated rate equations (zero and first order)", "Half-life", "Arrhenius equation"] } ]},
+    { "name": "d- and f-Block Elements", "marks": 7, "chapters": [ { "name": "The d- and f-Block Elements", "topics": ["Trends in transition elements", "K₂Cr₂O₇ and KMnO₄", "Lanthanoid contraction", "Actinoids"] } ]},
+    { "name": "Coordination Compounds", "marks": 7, "chapters": [ { "name": "Coordination Compounds", "topics": ["IUPAC nomenclature", "Isomerism", "Valence bond theory", "Crystal field theory"] } ]},
+    { "name": "Haloalkanes and Haloarenes", "marks": 6, "chapters": [ { "name": "Haloalkanes and Haloarenes", "topics": ["SN1 and SN2 mechanisms", "Optical rotation and chirality", "Reactions of haloarenes"] } ]},
+    { "name": "Alcohols, Phenols and Ethers", "marks": 6, "chapters": [ { "name": "Alcohols, Phenols and Ethers", "topics": ["Preparation methods", "Acidity of phenols", "Distinguishing tests", "Named reactions"] } ]},
+    { "name": "Aldehydes, Ketones and Carboxylic Acids", "marks": 8, "chapters": [ { "name": "Aldehydes, Ketones and Carboxylic Acids", "topics": ["Nucleophilic addition", "Named reactions (aldol, Cannizzaro etc.)", "Acidity of carboxylic acids", "Distinguishing tests"] } ]},
+    { "name": "Amines", "marks": 6, "chapters": [ { "name": "Amines", "topics": ["Basicity of amines", "Preparation methods", "Diazonium salts and their reactions"] } ]},
+    { "name": "Biomolecules", "marks": 7, "chapters": [ { "name": "Biomolecules", "topics": ["Carbohydrates (glucose, fructose structures)", "Proteins and their structure", "Vitamins", "Nucleic acids"] } ]}
+  ]
+}
