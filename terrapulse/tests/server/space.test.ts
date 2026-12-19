@@ -79,13 +79,24 @@ describe("satellites", () => {
     expect(pickOmm(omm(1)[0])).not.toHaveProperty("EXTRA");
     expect(pickOmm({} as Record<string, unknown>)).toBeNull();
   });
-  it("returns the satellites CelesTrak knows and lists the missing ones", async () => {
+  it("uses group requests one at a time, fills gaps with single requests and lists the missing ones", async () => {
+    const calls: string[] = [];
     const f: FetchLike = async url => {
-      const n = Number(new URL(String(url)).searchParams.get("CATNR"));
+      const q = new URL(String(url)).searchParams;
+      calls.push(q.get("GROUP") ?? `CATNR=${q.get("CATNR")}`);
+      if (q.get("GROUP") === "stations") return jsonRes(omm(25544));
+      if (q.get("GROUP") === "weather") return jsonRes([...omm(43013), ...omm(37849), ...omm(99999)]);
+      if (q.get("GROUP") === "resource") return new Response("busy", { status: 403 });
+      const n = Number(q.get("CATNR"));
       return n === 25994 ? new Response("No GP data found", { status: 200 }) : jsonRes(omm(n));
     };
     const r = await satellites(f);
+    expect(calls.slice(0, 3)).toEqual(["stations", "weather", "resource"]);
     expect(r.satellites).toHaveLength(SATELLITES.length - 1);
     expect(r.missing).toEqual(["Terra"]);
+    expect(r.satellites.map(s => s.catnr)).not.toContain(99999);
+  });
+  it("explains the failure when nothing can be fetched", async () => {
+    await expect(satellites(async () => new Response("no", { status: 403 }))).rejects.toThrow(/HTTP 403/);
   });
 });
