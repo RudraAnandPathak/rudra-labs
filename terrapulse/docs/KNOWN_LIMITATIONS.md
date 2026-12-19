@@ -39,3 +39,10 @@
 - **Status check is configuration-only:** `/api/status` reports whether a Gemini key and the Workers AI binding are configured. It does not prove that the key is valid or that quota remains, because a real call would spend quota every 5 minutes. A rejected key shows up as a notice on the first answer.
 - **Rate limiting** is still per isolate and best-effort. A WAF rate-limiting rule on `/api/assistant` protects the Gemini quota better.
 
+
+## 1.3.0 – Student Mode and Space Observatory (19 Dec 2026)
+- Only the Student Mode parts are in Hindi (explanations, glossary, quizzes, space notes and the Student Hub). The rest of the site, chart titles and NASA's APOD text stay in English.
+- The number guard checks numbers, not meaning. An AI sentence with correct numbers can still be worded imperfectly; the note under each explanation says it was written by AI.
+- Explanations compare the first and latest values. For noisy monthly series (for example monthly temperature) the first-to-latest change can differ from the long-term trend shown in the stats row.
+- The upstream space APIs (NASA APOD, NeoWs, NOAA SWPC, CelesTrak) could not be called from the build environment. Their parsers are tested against real responses captured on 19 Dec 2026, and the pages were tested in a browser with those responses. Check `/space` after deploying.
+- Satellite positions use public orbital elements and SGP4; they are accurate to a few kilometres, which is enough for a world map but not for spotting a satellite by eye.

@@ -1,0 +1,12 @@
+{"element_count":3,"near_earth_objects":{"2026-12-19":[
+ {"id":"3701857","name":"(2014 XU6)","nasa_jpl_url":"http://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3701857","is_potentially_hazardous_asteroid":false,
+  "estimated_diameter":{"meters":{"estimated_diameter_min":42.1264610556,"estimated_diameter_max":94.1976305719}},
+  "close_approach_data":[{"close_approach_date":"2026-12-19","close_approach_date_full":"2026-Dec-19 09:52","epoch_date_close_approach":1797673920000,"miss_distance":{"kilometers":"40176904.307020808","lunar":"104.4721811576"},"relative_velocity":{"kilometers_per_second":"20.7178490976"},"orbiting_body":"Earth"}]},
+ {"id":"3802084","name":"(2018 FQ4)","nasa_jpl_url":"https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3802084","is_potentially_hazardous_asteroid":false,
+  "estimated_diameter":{"meters":{"estimated_diameter_min":10.1989385852,"estimated_diameter_max":22.8055199748}},
+  "close_approach_data":[{"close_approach_date":"2026-12-19","close_approach_date_full":"2026-Dec-19 00:36","epoch_date_close_approach":1797640560000,"miss_distance":{"kilometers":"6411950.882749215","lunar":"16.6730241105"},"relative_velocity":{"kilometers_per_second":"10.4139116758"},"orbiting_body":"Earth"}]}],
+ "2026-12-21":[
+ {"id":"3723816","name":"(2015 MN116)","is_potentially_hazardous_asteroid":true,
+  "estimated_diameter":{"meters":{"estimated_diameter_min":298.2325051535,"estimated_diameter_max":666.8681546232}},
+  "close_approach_data":[{"close_approach_date":"2026-12-21","close_approach_date_full":"2026-Dec-21 17:12","epoch_date_close_approach":1797873120000,"miss_distance":{"kilometers":"36839185.419151872","lunar":"95.7930960384"},"relative_velocity":{"kilometers_per_second":"30.5650990659"},"orbiting_body":"Earth"}]},
+ {"id":"bad","name":"(no approach)","estimated_diameter":{"meters":{"estimated_diameter_min":1,"estimated_diameter_max":2}},"close_approach_data":[]}]}}

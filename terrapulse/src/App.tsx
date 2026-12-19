@@ -16,6 +16,8 @@ const History = lazy(() => import("./pages/History"));
 const Assistant = lazy(() => import("./pages/Assistant"));
 const DataObservatory = lazy(() => import("./pages/DataObservatory"));
 const Methodology = lazy(() => import("./pages/Methodology"));
+const Space = lazy(() => import("./pages/Space"));
+const Learn = lazy(() => import("./pages/Learn"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 export default function App() {
@@ -32,6 +34,8 @@ export default function App() {
           <Route path="/climate" element={<Climate />} />
           <Route path="/water" element={<Water />} />
           <Route path="/risk" element={<Risk />} />
+          <Route path="/space" element={<Space />} />
+          <Route path="/learn" element={<Learn />} />
           <Route path="/history" element={<History />} />
           <Route path="/assistant" element={<Assistant />} />
           <Route path="/data" element={<DataObservatory />} />

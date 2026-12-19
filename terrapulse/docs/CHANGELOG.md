@@ -1,5 +1,28 @@
 # Changelog
 
+## 1.3.0 – 19 Dec 2026: Student Mode and Space Observatory
+
+**Added: Student Mode** (header switch, remembered in the browser; `?student=1&lang=hi` turns it on from a link)
+- Every chart (`SeriesPanel`) gets an **Explained simply** box: *What it shows*, *What it means*, *Think of it like this*, in **English or Hindi**.
+- Text comes from Google Gemini via `POST /api/explain` (existing `GEMINI_API_KEY`). The model gets only the chart's own facts. Every number in its answer must match a number in the data, Devanagari digits are rejected, and any failure falls back to an explanation written from the numbers by code. AI answers are cached at the edge per chart, language and data update (7 days), so each costs one Gemini call. Fallbacks are sent with status 203 and not cached.
+- **Glossary**: 27 terms with plain definitions in English and Hindi. Dotted words in explanations open a definition on tap.
+- **Quiz**: three questions per chart, built by code from the chart's numbers and source (direction of change, latest value, who measured it), so the marked answer always matches the data.
+- **Student Hub** page (`/learn`): how Student Mode works, a five-stop learning path, and a searchable glossary.
+- Homepage banner pointing to Student Mode and the Space Observatory.
+
+**Added: Space Observatory** (`/space`)
+- NASA Astronomy Picture of the Day (new `science.nasa.gov` APOD API, no key), with an AI or fallback simple explanation.
+- Asteroid close approaches for the next 7 days (NASA NeoWs; optional `NASA_API_KEY` secret, `DEMO_KEY` otherwise), with a distance scale in lunar distances, a table and a quiz.
+- Space weather (NOAA SWPC planetary K index for 7 days, NOAA G-scale forecast).
+- Live map of the ISS and 9 Earth-observing satellites (NOAA-20, Suomi NPP, Terra, Aqua, Sentinel-5P, Landsat 8/9, Sentinel-2A/B) from CelesTrak orbital elements, propagated in the browser with SGP4 (`satellite.js`), each linked to the TerraPulse pages that use its kind of data.
+- Each section has an *In simple words* note in English and Hindi when Student Mode is on.
+
+**Changed:** navigation (Space in the main bar; Students in the secondary group, which now shows in the menu below 1536 px wide), CSP `img-src` allows NASA APOD image hosts, Vite workers use ES format (needed by `satellite.js`).
+
+**New endpoints:** `POST /api/explain`, `GET /api/space/apod` (cached 3 h), `/api/space/asteroids` (6 h), `/api/space/weather` (30 min), `/api/space/satellites` (2 h, CelesTrak usage policy).
+
+**Tests:** 50 new unit tests (122 total): quiz correctness for 11 charts in both languages, the number guard, glossary matching, AI parsing and fallbacks, APOD, NeoWs, SWPC and CelesTrak parsers.
+
 ## 1.2.0 – 4 Dec 2026: "Ask TerraPulse" general assistant
 
 **Added**

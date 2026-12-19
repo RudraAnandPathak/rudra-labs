@@ -73,6 +73,9 @@
 .maplibregl-ctrl-attrib { background: rgb(8 16 18 / 0.75) !important; color: var(--color-mute) !important; font-size: 10px; }
 .maplibregl-ctrl-attrib a { color: var(--color-ink-2) !important; }
 
+/* Letter-spacing splits Devanagari letters apart, so Hindi labels use normal spacing. */
+[lang="hi"] .eyebrow { @apply font-sans text-xs normal-case tracking-normal; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }

@@ -16,7 +16,7 @@ from playwright.sync_api import sync_playwright
 BASE = sys.argv[1] if len(sys.argv) > 1 else "http://127.0.0.1:8788"
 OUT = Path("test-results")
 (OUT / "screens").mkdir(parents=True, exist_ok=True)
-ROUTES = ["/", "/explorer", "/atmosphere", "/forests", "/oceans", "/wildfires", "/climate", "/water", "/risk", "/history",
+ROUTES = ["/", "/explorer", "/atmosphere", "/forests", "/oceans", "/wildfires", "/climate", "/water", "/risk", "/space", "/history", "/learn",
           "/assistant", "/data", "/methodology", "/no-such-page"]
 results = []
 IGNORED_CONSOLE = ("Failed to load resource",)  # individual satellite tiles can 404 where no imagery exists for that tile/date

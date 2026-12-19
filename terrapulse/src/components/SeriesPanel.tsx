@@ -5,6 +5,10 @@ import { api, useAsync, useSources } from "../lib/data";
 import { fmtNum, fmtP, fmtSigned, fmtTime, KIND_META } from "../lib/format";
 import { movingAverage, olsTrend, toDecimal, yearOf } from "../lib/shared/timeseries";
 import type { Series } from "../lib/shared/types";
+import { buildQuiz, seriesFacts, templateExplanation } from "../lib/shared/student";
+import { useStudent } from "../lib/student";
+import StudentPanel from "./student/StudentPanel";
+import { GlossaryText } from "./student/GlossaryText";
 
 type Range = "all" | 50 | 30 | 10;
 
@@ -26,6 +30,7 @@ export default function SeriesPanel({ seriesId, title, color, height = 300, defa
   const sources = useSources();
   const [range, setRange] = useState<Range>(defaultRange);
   const [smooth, setSmooth] = useState<boolean>(!!smoothing);
+  const student = useStudent();
 
   const view = useMemo(() => {
     if (st.status !== "ready") return null;
@@ -40,6 +45,15 @@ export default function SeriesPanel({ seriesId, title, color, height = 300, defa
     const ov = overlay ? (s[overlay] ?? []).filter(([t]) => range === "all" || yearOf(t) > lastYear - (range as number)) : null;
     return { s, pts, trend, ma, ov, win };
   }, [st, range, smooth, smoothing, overlay]);
+
+  const learn = useMemo(() => {
+    if (!student.on || st.status !== "ready" || sources.status === "loading") return null;
+    const provider = sources.status === "ready" ? sources.data.get(st.data.source)?.provider ?? "" : "";
+    try {
+      const facts = seriesFacts(st.data, provider);
+      return { facts, quiz: buildQuiz(facts, student.lang) };
+    } catch { return null; }
+  }, [student.on, student.lang, st, sources]);
 
   if (st.status === "loading") return <div className="card card-pad"><Loading /></div>;
   if (st.status === "error") return <div className="card card-pad"><ErrorState message={st.error} onRetry={st.reload} /></div>;
@@ -82,7 +96,9 @@ export default function SeriesPanel({ seriesId, title, color, height = 300, defa
       <div className="mb-3 flex flex-wrap items-start justify-between gap-3">
         <div>
           <h3 className="text-base font-medium text-ink">{title ?? s.title}</h3>
-          <p className="mt-0.5 text-xs text-mute">{s.coverage} · {s.frequency}{s.baseline ? ` · anomaly vs ${s.baseline}` : ""}</p>
+          <p className="mt-0.5 text-xs text-mute">{student.on
+            ? <GlossaryText text={`${s.coverage} · ${s.frequency}${s.baseline ? ` · anomaly vs ${s.baseline} baseline` : ""}`} />
+            : <>{s.coverage} · {s.frequency}{s.baseline ? ` · anomaly vs ${s.baseline}` : ""}</>}</p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <Segmented label="Time period" options={opts} value={range} onChange={setRange} />
@@ -98,6 +114,10 @@ export default function SeriesPanel({ seriesId, title, color, height = 300, defa
         {trend && <Stat label="Trend per decade" value={fmtSigned(trend.slope * 10, 3)} sub={`95% CI ${fmtSigned(trend.ci95[0] * 10, 3)} to ${fmtSigned(trend.ci95[1] * 10, 3)}`} />}
         {trend && <Stat label="Significance" value={fmtP(trend.pValue)} sub={`R² ${trend.r2.toFixed(2)} · n_eff ${trend.nEff.toFixed(0)}`} />}
       </div>
+      {learn && (
+        <StudentPanel request={{ kind: "series", id: s.id }} quiz={learn.quiz}
+          fallback={() => templateExplanation(learn.facts, student.lang, title)} />
+      )}
       <SourceLine source={src} />
     </div>
   );

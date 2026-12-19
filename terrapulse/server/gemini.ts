@@ -45,7 +45,7 @@ export function geminiText(body: GeminiResponse): string {
   return text;
 }
 
-export interface GeminiOptions { apiKey: string; model?: string; fetcher?: FetchLike; timeoutMs?: number; maxOutputTokens?: number }
+export interface GeminiOptions { apiKey: string; model?: string; fetcher?: FetchLike; timeoutMs?: number; maxOutputTokens?: number; json?: boolean; temperature?: number }
 
 export async function geminiGenerate(system: string, user: string, opts: GeminiOptions): Promise<string> {
   const model = safeModelId(opts.model || GEMINI_DEFAULT_MODEL);
@@ -62,7 +62,7 @@ export async function geminiGenerate(system: string, user: string, opts: GeminiO
         systemInstruction: { parts: [{ text: system }] },
         contents: [{ role: "user", parts: [{ text: user }] }],
         // maxOutputTokens also covers any thinking tokens, so leave headroom above the ~230-word answer.
-        generationConfig: { temperature: 0.2, maxOutputTokens: opts.maxOutputTokens ?? 1200 },
+        generationConfig: { temperature: opts.temperature ?? 0.2, maxOutputTokens: opts.maxOutputTokens ?? 1200, ...(opts.json ? { responseMimeType: "application/json" } : {}) },
       }),
     });
   } catch (e) {

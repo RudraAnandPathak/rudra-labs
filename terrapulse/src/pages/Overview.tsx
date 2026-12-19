@@ -104,6 +104,21 @@ export default function Overview() {
         </div>
       </section>
 
+      {/* STUDENTS + SPACE */}
+      <section className="mx-auto max-w-7xl px-4 pt-2 md:px-8">
+        <div className="card flex flex-col gap-4 overflow-hidden border-lime/25 bg-gradient-to-r from-forest/60 via-panel/80 to-panel/80 p-5 md:flex-row md:items-center md:justify-between md:p-6">
+          <div>
+            <p className="eyebrow">New · for students</p>
+            <p className="mt-1 font-display text-2xl text-ink md:text-3xl">Every chart, explained simply – in English or हिंदी.</p>
+            <p className="mt-1 max-w-2xl text-sm text-ink-2">Student Mode adds plain-language explanations, tap-to-learn science words and a quick quiz to every chart. And the new Space Observatory shows asteroids, space weather and the satellites that watch our climate.</p>
+          </div>
+          <div className="flex shrink-0 flex-wrap gap-2">
+            <Link to="/learn" className="btn-primary">Start learning →</Link>
+            <Link to="/space" className="btn">Explore space</Link>
+          </div>
+        </div>
+      </section>
+
       {/* KPIs */}
       <Section kicker="Planetary indicators" title="The state of key environmental indicators"
         aside={<p className="max-w-md text-xs text-mute">Latest values from each dataset's most recent release. Dates differ between indicators because sources update on different schedules.</p>}>

@@ -11,6 +11,8 @@ export interface Env {
   AI?: Ai;
   AI_MODEL?: string;
   FIRMS_MAP_KEY?: string;
+  /** NASA API key (Pages secret) for the asteroid feed. Optional: DEMO_KEY is used when it is missing. */
+  NASA_API_KEY?: string;
 }
 
 export const SECURITY_HEADERS: Record<string, string> = {

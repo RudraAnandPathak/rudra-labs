@@ -68,6 +68,13 @@ A floating chat on every page, served by `POST /api/chat`. It uses the same `GEM
 - **Rate limit:** the built-in limiter is in-memory per Cloudflare isolate, so it is best effort. To enforce a hard limit, add a Cloudflare WAF rate-limiting rule on `/api/chat` (dashboard → Security → WAF → Rate limiting rules) or move the limiter to a KV namespace.
 - **No live web search:** answers come from the model's training plus TerraPulse evidence for environmental questions.
 
+## Student Mode and Space Observatory (1.3.0)
+
+- Student Mode explanations use the same `GEMINI_API_KEY`. Without it, explanations are written from the numbers by code and everything else works.
+- **Optional:** a free NASA API key raises the asteroid feed's limit (DEMO_KEY allows about 30 requests an hour per IP; the 6-hour edge cache keeps use low). Get one at https://api.nasa.gov and run:
+  `npx wrangler pages secret put NASA_API_KEY --project-name terrapulse`
+- APOD, NOAA SWPC and CelesTrak need no key.
+
 ## Optional features
 
 ### NASA FIRMS point-level fire detections
