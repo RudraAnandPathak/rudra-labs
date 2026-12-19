@@ -37,14 +37,18 @@ Analytics Engine data point: blobs = [event, section, country, path/subject], do
 | POST | /api/india/report | `{exam, profile, prefs, counts, options[≤40], whatIf}` | `{ok, report:{headline, standing, bands, strategy[], topPicks[], tradeoffs, rounds, improve, warnings[], nextSteps[]}}` |
 | POST | /api/abroad/essay | `{essay, type, prompt, college, limit}` | `{ok, stats, report:{scores, why, overall, summary, remember, strongest, weakest, flags[], replaceable, promptCheck, priorities[]}}` |
 | POST | /api/abroad/hook | `{opening, type, topic}` | `{ok, stats, report:{keepReading, verdict, hookType, scores, score, works[], hurts[], directions[], avoid[]}}` |
+| POST | /api/abroad/activities | `{activities, major}` | `{ok, cached, rating:{tier 1–4, why, spike, items[], strengths[], gaps[], raiseTier[]}}` |
 | POST | /api/abroad/report | `{student, list[≤30]}` | `{ok, report:{headline, balance, profile, edStrategy, perCollege[], improve[], aid, essays, warnings[]}}` |
 | GET | /api/admin/stats?days=30 | `Authorization: Bearer ADMIN_KEY` | totals, today, daily, countries, sections, subjects |
 
 ## Abroad engine (abroad-engine.js)
 
 - SAT position vs the college's 25th/75th percentile: above / in / below.
-- Bands: admit < 15% → Reach (always). 15–30% → Target only if SAT ≥ 75th and grades not weak, else Reach. 30–60% → Reach if SAT below 25th or grades < 80%; Likely if SAT ≥ 75th and grades ≥ 90%; else Target. ≥ 60% → Likely unless SAT below 25th and grades < 80% (Target).
-- Every band shows its reasons; no percentage is shown, because holistic admissions can't be predicted to a number.
+- Activities: Gemini rates the profile on a fixed 1–4 tier scale (/api/abroad/activities, temperature 0.1, cached 7 days per identical text). The tier changes bands only through these rules: <15% admit stays Reach but becomes "competitive" (SAT not below range, grades ≥80%, tier 1–2) or "long shot"; 15–30% admit: SAT in range + tier 1–2 → Target; 30–60% admit: tier 1–2 lifts Target → Likely, tier 4 drops Likely → Target.
+- Aid risk: public universities are flagged when the student needs aid (little or no need-based aid for internationals) and excluded from the 'affordable Target/Likely' count.
+- Estimated chance (v3.2): odds = admit-rate odds × academic factor (SAT ≥75th + grades ≥90%: ×2.0; SAT ≥75th: ×1.6; in middle 50%: ×1.0; below 25th: ×0.4; no SAT/not published: ×0.9; grades <80%: ×0.6) × activities (Exceptional ×2.0, Strong ×1.5, Solid ×1.0, Limited ×0.7) × aid (need-aware private under 30% admit and aid needed: ×0.75); chance = odds/(1+odds), capped at 85%; range uses the multiplier ×0.6 to ×1.6. Every factor is shown on the card ("How we got ≈X%") with computed "what would move this up".
+- Bands from the estimate: Likely ≥ 50%, Target 20–50%, Reach < 20% (split into "Competitive reach" ≥ 10% and "Long shot"). Guardrail: colleges admitting under 25% are never Likely. So a stellar profile (SAT ≥ 75th, 90%+, Exceptional activities) makes Brown ≈21% → Target, while Stanford (3.8%) stays a Competitive reach. Multipliers are judgement-based, not college data — stated on every card.
+- JEE/NEET tables show ≈% per row, a per-row explanation on hover, and a "How we calculate each chance" panel with a worked example from the student's own list.
 - Need-blind for internationals (meet full need) flagged for: Harvard, Yale, Princeton, MIT, Amherst, Dartmouth, Bowdoin, Brown (Brown from the Class of 2029). Re-check yearly.
 - Essay overall = Σ weight × (score − 1) / 6 over six dimensions (weights sum to 100). Gemini only supplies the 1–7 scores and reasons.
 - Server keeps only flagged quotes that actually occur in the essay (normalised match).
@@ -88,7 +92,7 @@ Boards section
 
 ## Testing record
 
-- `node tests/abroad.test.mjs` — <15% admit is Reach even at 1600; Purdue bands move correctly with SAT/grades; need-blind reason shown; essay stats (paragraphs, clichés, limit); rubric formula (all 7 → 100, all 1 → 0, all 4 → 50; weights sum to 100). **Pass.**
+- `node tests/abroad.test.mjs` — activity tiers move bands only by the fixed rules (Brown stays Reach even with tier 1; Michigan Reach→Target with tier 2; Purdue Target→Likely with tier 2, Likely→Target with tier 4); aid risk only for public universities when aid is needed; <15% admit is Reach even at 1600; Purdue bands move correctly with SAT/grades; need-blind reason shown; essay stats (paragraphs, clichés, limit); rubric formula (all 7 → 100, all 1 → 0, all 4 → 50; weights sum to 100). **Pass.**
 - Abroad end-to-end with mock Gemini: essay graded with a deliberately invented quote — the invented quote was removed, real ones highlighted; short essays rejected; hook test; list report; empty list rejected. **Pass.**
 - `node tests/india.test.mjs` — percentile→rank matches NTA's definition; marks bands monotonic; category rank < CRL; chance calibration (far better → Safe, far worse → Unlikely, equal → 50%); JEE list excludes IITs without an Advanced rank, wrong-state HS rows and female-only seats for male students; IITs appear with an Advanced rank; NEET ranks monotonic; deemed seats excluded unless chosen. **Pass.**
 - `node tests/planner.test.mjs` — for all 6 subjects: unit marks sum to theory marks, section design sums to theory marks, chapter splits sum correctly, plans are monotonic (more time → higher projection), never exceed the maximum, allocation stays within budget. **Pass.**
@@ -127,3 +131,6 @@ Boards section
 - 2026-12-17 · Boards v1.0 built and tested locally.
 - 2026-12-17 · JEE/NEET v2.0 built and tested locally (data verified, engine tests, mock-Gemini end-to-end, desktop + mobile screenshots). 
 - 2026-12-17 · Abroad v3.0 built and tested locally (data verified, engine tests, mock-Gemini end-to-end incl. invented-quote filtering, desktop + mobile screenshots). All three sections complete — ready for the single deploy.
+- 2026-12-17 · v3.1: activities rating feeds the chances bands; affordability warning for public universities when aid is needed; AI report waits up to a minute with a notice; AI told not to state unverified statistics, plus a visible disclaimer.
+
+- 2026-12-17 · v3.2: estimated chance % with full calculation on every US college; bands from the estimate (stellar profiles can reach Target at <15% colleges, never Likely under 25%); 'Competitive reach' / 'Long shot' labels and encouraging summary; JEE/NEET ≈% per row with explanations; AI report honest but encouraging.

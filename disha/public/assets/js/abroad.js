@@ -1,5 +1,5 @@
 import { trackVisit, track, esc, $, $$, store } from "./common.js";
-import { usList, US_BAND_LABEL, essayStats, RUBRIC } from "./abroad-engine.js";
+import { usList, US_BAND_LABEL, TIER_LABEL, bandLabel, essayStats, RUBRIC } from "./abroad-engine.js";
 
 trackVisit("abroad");
 
@@ -96,33 +96,64 @@ function readStudent() {
   };
 }
 
-function runChances() {
+async function runChances() {
   const student = readStudent();
   store.set("disha_abroad", JSON.stringify({ ...student, picks: [...state.picks] }));
   if (!state.picks.size) return alert("Add at least one college.");
+  track("abroad_chances", "abroad", String(state.picks.size));
+  state.rating = null;
+  const hasActivities = student.activities.length >= 30;
+  drawChances(student, hasActivities ? "loading" : "none");
+  $("#out").scrollIntoView({ behavior: "smooth", block: "start" });
+  if (!hasActivities) return;
+  try {
+    const res = await fetch("/api/abroad/activities", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ activities: student.activities, major: student.major }) });
+    const data = await res.json();
+    if (!data.ok) throw new Error(data.error || "Couldn't rate your activities.");
+    state.rating = data.rating;
+    drawChances({ ...student, ecTier: data.rating.tier }, "done");
+  } catch (e) {
+    drawChances(student, "error", e.message);
+  }
+}
+
+function drawChances(student, ecState, ecError) {
   const chosen = state.colleges.filter((c) => state.picks.has(c.n));
   const list = usList(student, chosen).sort((a, b) => a.admit - b.admit);
   state.list = list;
   state.student = student;
-  track("abroad_chances", "abroad", String(list.length));
 
-  // Suggestions: realistic targets/likelies for this profile that aren't on the list yet.
+  // Suggestions that fit this profile and aren't on the list yet (affordable ones first when aid is needed).
   const pool = usList(student, state.colleges.filter((c) => !state.picks.has(c.n) && c.sat25 && c.ug >= 1500 && (!/computer/i.test(student.major) || c.cs)));
-  const suggest = (band) => pool.filter((c) => c.band === band).sort((a, b) => a.admit - b.admit).slice(0, 6);
+  const suggest = (band) => pool.filter((c) => c.band === band).sort((a, b) => (a.aidRisk - b.aidRisk) || a.admit - b.admit).slice(0, 6);
   const count = (b) => list.filter((c) => c.band === b).length;
+  const competitive = list.filter((c) => c.sub === "competitive").length;
+  const longShot = list.filter((c) => c.band === "reach" && c.sub !== "competitive").length;
+  const risky = list.filter((c) => c.aidRisk && c.band !== "reach");
+  const affordableSafe = list.filter((c) => !c.aidRisk && c.band !== "reach").length;
 
   $("#out").innerHTML = `
-  <div class="reveal" style="margin-top:20px">
-    <div class="grid" style="grid-template-columns:repeat(3,1fr)" id="usTiles">
-      ${["reach", "target", "likely"].map((b) => `<div class="card stat band-tile band-${b === "target" ? "likely" : b === "likely" ? "safe" : "reach"}"><div class="k">${US_BAND_LABEL[b]}</div><div class="v">${count(b)}</div><div class="small muted">${{ reach: "admission unlikely for anyone, or below their range", target: "your numbers fit; the rest decides", likely: "strong chance if the application is solid" }[b]}</div></div>`).join("")}
+  <div class="${ecState === "done" ? "" : "reveal"}" style="margin-top:20px">
+    ${activitiesCard(ecState, ecError)}
+    ${competitive ? `<div class="notice good" style="margin-top:18px"><b>You're a competitive applicant at ${competitive} of the most selective colleges in the US.</b> That's what a stellar profile looks like at this level. "Reach" means nobody can count on these colleges — not that you shouldn't apply. Every year they admit students exactly like you; give yourself several shots and back them up with Targets and Likelies.</div>` : ""}
+    <div class="grid" style="grid-template-columns:repeat(4,1fr); margin-top:18px" id="usTiles">
+      ${[
+        ["competitive", "Competitive reach", competitive, "≈10–20% estimated — your profile fits who they admit", "likely"],
+        ["longshot", "Long shot", longShot, "under 10% estimated — possible, don't count on it", "reach"],
+        ["target", "Target", count("target"), "20–50% estimated", "likely"],
+        ["likely", "Likely", count("likely"), "50%+ estimated", "safe"],
+      ].map(([, label, n, hint, cls]) => `<div class="card stat band-tile band-${cls}"><div class="k">${label}</div><div class="v">${n}</div><div class="small muted">${hint}</div></div>`).join("")}
     </div>
+    ${student.ecTier ? `<p class="small muted" style="margin:10px 0 0">Bands include your activities rating: <b>${TIER_LABEL[student.ecTier]}</b> (tier ${student.ecTier} of 4).</p>` : ""}
+    ${risky.length ? `<div class="notice" style="margin-top:14px"><b>Affordability warning:</b> ${risky.length} of your Target/Likely colleges ${risky.length === 1 ? "is a public university" : "are public universities"} (${risky.map((c) => esc(c.n)).join(", ")}). They give little or no need-based aid to international students, so they are not real safeties if you need aid. Affordable Target/Likely options on your list: <b>${affordableSafe}</b>.</div>` : ""}
+    ${competitive ? "" : hopeNote(list)}
     ${!count("likely") ? `<div class="notice" style="margin-top:14px">Your list has no Likely colleges. A balanced list usually has 2–3 of each band — see the suggestions below.</div>` : ""}
 
     <div class="grid" style="margin-top:18px">${list.map(collegeCard).join("")}</div>
 
     <div class="card" style="margin-top:18px">
       <h3>Colleges that fit your numbers</h3>
-      <p class="small muted" style="margin-top:-4px">Not on your list yet · ${/computer/i.test(student.major) ? "offer Computer Science · " : ""}1,500+ undergraduates · sorted by selectivity.</p>
+      <p class="small muted" style="margin-top:-4px">Not on your list yet · ${/computer/i.test(student.major) ? "offer Computer Science · " : ""}1,500+ undergraduates${student.needAid ? " · private colleges first (more aid for internationals)" : ""}.</p>
       <div class="grid grid-2">
         <div><h4 style="font-family:var(--body); font-size:.9rem">Targets</h4>${suggest("target").map(suggestRow).join("") || '<p class="small muted">Add an SAT score to see targets.</p>'}</div>
         <div><h4 style="font-family:var(--body); font-size:.9rem">Likelies</h4>${suggest("likely").map(suggestRow).join("") || '<p class="small muted">Add an SAT score to see likelies.</p>'}</div>
@@ -132,12 +163,45 @@ function runChances() {
     <div id="aiReport" class="card ai" style="margin-top:18px">
       <div class="ai-tag">✦ AI counsellor</div>
       <p class="small" style="margin-top:8px">Get an in-depth read of your list: balance, Early Decision strategy, aid reality for internationals and what to improve in the time left.</p>
-      <button class="btn btn-primary" id="getReport" type="button">Write my counselling report →</button>
+      <button class="btn btn-primary" id="getReport" type="button">Write my counselling report →</button> <span class="tiny muted">Takes up to a minute.</span>
     </div>
   </div>`;
   $$("[data-add-s]").forEach((b) => b.addEventListener("click", () => { state.picks.add(b.dataset.addS); renderChancesKeep(); }));
   $("#getReport").addEventListener("click", requestAbroadReport);
-  $("#out").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function hopeNote(list) {
+  const reaches = list.filter((c) => c.band === "reach");
+  if (reaches.length < Math.ceil(list.length / 2)) return "";
+  const comp = reaches.filter((c) => c.sub === "competitive");
+  const best = [...reaches].sort((a, b) => b.est.pct - a.est.pct)[0];
+  return `<div class="notice info" style="margin-top:14px"><b>Read this before you lose hope.</b> "Reach" doesn't mean "no" — these colleges admit thousands of students every year, and many are from India. It means no one can count on them, however strong. ${comp.length ? `${comp.length} of your reaches are <b>competitive</b> (≈10%+ estimated) — you look like the students they admit.` : ""} ${best ? `Your best reach right now is <b>${esc(best.n)}</b> at ≈${best.est.pct}%. ` : ""}Apply to the reaches you love, and pair them with a few Targets and Likelies so you're guaranteed good options.</div>`;
+}
+
+function activitiesCard(ecState, ecError) {
+  if (ecState === "none") return `<div class="notice info">Add your activities in step 1 to include them in your bands — the AI rates them on a fixed 4-level scale.</div>`;
+  if (ecState === "loading") return `<div class="card ai"><div class="ai-tag">✦ Rating your activities</div><p class="small muted" style="margin-top:8px">Bands below use academics only until the rating arrives…</p><div class="skeleton"><i></i><i></i><i></i></div></div>`;
+  if (ecState === "error") return `<div class="notice">${esc(ecError)} Bands below use academics only.</div>`;
+  const r = state.rating;
+  const lvlPill = { international: "live", national: "live", state: "info", school: "medium", personal: "low" };
+  return `<div class="card ai">
+    <div style="display:grid; grid-template-columns:auto 1fr; gap:22px; align-items:center" class="score-head">
+      <div class="dial" style="--v:${(5 - r.tier) * 25}; --c:${r.tier <= 2 ? "var(--green)" : r.tier === 3 ? "var(--accent)" : "var(--amber)"}"><span style="font-size:1.4rem">${TIER_LABEL[r.tier]}</span><small>tier ${r.tier} of 4</small></div>
+      <div><div class="ai-tag">✦ Activities rating</div>
+        <p class="headline" style="margin:6px 0">${esc(r.spike)}</p>
+        <p class="small" style="margin:0">${esc(r.why)}</p></div>
+    </div>
+    <div class="table-scroll" style="margin-top:14px"><table class="prio-table" style="min-width:560px">
+      <thead><tr><th>Activity</th><th>Level</th><th>Evidence</th><th>Note</th></tr></thead>
+      <tbody>${r.items.map((i) => `<tr><td><b>${esc(i.activity)}</b></td><td><span class="pill ${lvlPill[i.level]}">${esc(i.level)}</span></td><td>${esc(i.evidence)}</td><td class="small">${esc(i.note)}</td></tr>`).join("")}</tbody>
+    </table></div>
+    <div class="grid grid-3" style="margin-top:14px">
+      <div><h4 style="font-family:var(--body)">Strengths</h4><ul class="small">${r.strengths.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
+      <div><h4 style="font-family:var(--body)">Gaps</h4><ul class="small">${r.gaps.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
+      <div><h4 style="font-family:var(--body)">How to raise your tier</h4><ul class="small">${r.raiseTier.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
+    </div>
+    <p class="tiny muted" style="margin:8px 0 0">The AI only gives the tier. How the tier moves each band is a fixed rule, shown in each college's reasons.</p>
+  </div>`;
 }
 
 function renderChancesKeep() {
@@ -159,13 +223,27 @@ function satBar(c, sat) {
 
 function collegeCard(c) {
   const cls = { reach: "medium", target: "info", likely: "live" }[c.band];
+  const e = c.est;
+  const shown = e.factors.filter((f) => f.kind !== "base");
   return `<div class="card college">
     <div style="display:flex; justify-content:space-between; gap:12px; align-items:start; flex-wrap:wrap">
-      <div><h3 style="margin-bottom:2px">${esc(c.n)}</h3><div class="small muted">${esc(c.city || "")}, ${esc(c.st || "")} · ${esc(c.ctl || "")} · ${fmt(c.ug)} undergrads${c.nbi ? ' · <b style="color:var(--green)">need-blind for internationals</b>' : ""}</div></div>
-      <div style="text-align:right"><span class="pill ${cls}" style="font-size:.85rem">${US_BAND_LABEL[c.band]}</span><div class="stat" style="padding:4px 0 0"><div class="v" style="font-size:1.6rem">${c.admit}%<small> admitted</small></div></div><div class="tiny muted">${esc(c.src || "")}</div></div>
+      <div><h3 style="margin-bottom:2px">${esc(c.n)}</h3><div class="small muted">${esc(c.city || "")}, ${esc(c.st || "")} · ${esc(c.ctl || "")} · ${fmt(c.ug)} undergrads · ${c.admit}% admitted (${esc(c.src || "")})${c.nbi ? ' · <b style="color:var(--green)">need-blind for internationals</b>' : ""}</div></div>
+      <div style="text-align:right"><span class="pill ${cls}" style="font-size:.85rem">${bandLabel(c)}</span>${c.aidRisk ? '<div><span class="pill high" style="margin-top:6px">Aid risk</span></div>' : ""}
+        <div class="stat" style="padding:4px 0 0"><div class="v" style="font-size:1.7rem">≈${e.pct}%<small> your chance</small></div></div><div class="tiny muted">likely range ${e.low}–${e.high}%</div></div>
     </div>
     <div style="margin-top:10px">${satBar(c, state.student.sat)}</div>
+    <details class="calc" style="margin-top:10px">
+      <summary>How we got ≈${e.pct}%</summary>
+      <div class="calc-body">
+        <div class="calc-row"><span>Start: ${c.admit}% of all applicants are admitted</span><b>${c.admit}%</b></div>
+        ${shown.map((f) => `<div class="calc-row"><span>${esc(f.label)}</span><b>${esc(f.value)}</b></div>`).join("")}
+        <div class="calc-row total"><span>Your profile multiplies the odds by</span><b>×${e.multiplier}</b></div>
+        <div class="calc-row total"><span>Estimated chance (range)</span><b>≈${e.pct}% (${e.low}–${e.high}%)</b></div>
+        <p class="tiny muted" style="margin:8px 0 0">Odds = chance ÷ (1 − chance). We multiply the college's odds by your profile factors, then convert back. Bands: Likely 50%+, Target 20–50%, Reach under 20%; colleges admitting under 25% are never shown as Likely. The factors are judgement-based estimates of how readers weigh profiles, not college data.</p>
+      </div>
+    </details>
     <ul class="small" style="margin:10px 0 0">${c.reasons.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>
+    ${c.levers.length ? `<div class="small" style="margin-top:8px"><b>What would move this up:</b> ${c.levers.map(esc).join(" · ")}</div>` : ""}
     <div class="tiny muted" style="margin-top:8px">${c.net ? `Average net price (US families): $${fmt(c.net)}/yr` : ""}${c.intlAid ? ` · Average aid to international students who got aid: $${fmt(c.intlAid)}` : ""}</div>
   </div>`;
 }
@@ -176,12 +254,12 @@ function suggestRow(c) {
 
 async function requestAbroadReport() {
   const box = $("#aiReport");
-  box.innerHTML = `<div class="ai-tag">✦ Reading your list</div><div class="skeleton" style="margin-top:12px"><i></i><i></i><i></i><i></i><i></i></div>`;
+  box.innerHTML = `<div class="ai-tag">✦ Reading your list</div><p class="small muted" style="margin-top:8px">This takes up to a minute — the counsellor is reading every college on your list.</p><div class="skeleton" style="margin-top:12px"><i></i><i></i><i></i><i></i><i></i></div>`;
   try {
     const res = await fetch("/api/abroad/report", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ student: state.student, list: state.list.map((c) => ({ n: c.n, admit: c.admit, sat25: c.sat25, sat75: c.sat75, band: c.band, ctl: c.ctl, st: c.st, nbi: c.nbi })) }),
+      body: JSON.stringify({ student: { ...state.student, ecTier: state.student.ecTier || null, spike: state.rating?.spike || "" }, list: state.list.map((c) => ({ n: c.n, admit: c.admit, sat25: c.sat25, sat75: c.sat75, band: c.band, sub: c.sub, est: c.est.pct, aidRisk: c.aidRisk, ctl: c.ctl, st: c.st, nbi: c.nbi })) }),
     });
     const data = await res.json();
     if (!data.ok) throw new Error(data.error || "Couldn't write the report.");
@@ -199,7 +277,7 @@ async function requestAbroadReport() {
         <div><h3>Do this next</h3><ol>${r.improve.map((x) => `<li>${esc(x)}</li>`).join("")}</ol></div>
         <div><h3>Avoid</h3><ul>${r.warnings.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
       </div>
-      <p class="tiny muted">Bands come from published numbers and fixed rules, not from the AI. No tool can predict a holistic admissions decision.</p>
+      <p class="tiny muted">Bands come from published numbers and fixed rules, not from the AI. Specific facts the AI mentions (e.g. how many internationals a college admits, essay requirements) are not from Disha’s data — check them on each college’s website. No tool can predict a holistic admissions decision.</p>
     </div>`;
   } catch (e) {
     box.innerHTML = `<div class="ai-tag">✦ AI counsellor</div><div class="notice" style="margin-top:12px">${esc(e.message)}</div><button class="btn btn-ghost" style="margin-top:12px" id="retryAi" type="button">Try again</button>`;

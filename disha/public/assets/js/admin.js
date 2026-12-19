@@ -19,6 +19,7 @@ const LABELS = {
   essay_graded: "Essays graded",
   hook_tested: "Hook tests",
   abroad_report: "Abroad AI reports",
+  activities_rated: "Activity ratings",
 };
 
 $("#loginForm").addEventListener("submit", (e) => {

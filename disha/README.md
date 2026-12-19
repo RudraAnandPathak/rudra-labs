@@ -31,6 +31,7 @@ Subjects: Class 10 Maths (Standard), Science · Class 12 Physics, Chemistry, Mat
 
 ## What's in Abroad v3.0
 
+- **Activities in chances:** Gemini rates your extracurriculars on a fixed 4-tier scale (with per-activity level, evidence, strengths, gaps and how to raise the tier); the tier moves bands only through published rules.
 - **Admission chances (US):** 1,451 colleges with their admit rate and middle-50% SAT from each college's own Common Data Set (442 with SAT ranges; IPEDS where no CDS). Reach / Target / Likely from transparent rules (under 15% admit = Reach for everyone) with the exact reasons shown, an SAT bar against the middle 50%, need-blind-for-internationals flag, presets (Ivy League, Strong CS, Liberal arts), suggestions of targets/likelies that fit, and a Gemini counselling report (balance, ED strategy, aid reality, what to improve).
 - **Essay review:** six-dimension rubric (Insight 25, Specificity 20, Voice 20, Structure 15, Prompt fit 10, Mechanics 10), scored 1–7 by Gemini with reasons; the overall /100 is a fixed formula. Strongest and weakest line, 8–15 line-by-line flags highlighted in the essay, "could anyone else have written this?", prompt / why-us check, top 3 revisions. Never rewrites. Quotes that don't exist in the essay are thrown away. Word, sentence, cliché and repetition checks run locally.
 - **Hook test:** keep-reading verdict, hook type, four scores, what works / hurts, three directions to try (described, not written), traps to avoid, plus a local cliché check.

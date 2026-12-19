@@ -25,6 +25,7 @@ export const EVENTS = new Set([
   "essay_graded",
   "ai_essay_fail",
   "hook_tested",
+  "activities_rated",
 ]);
 
 export const SECTIONS = new Set(["home", "boards", "india", "abroad", "admin", "other"]);

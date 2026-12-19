@@ -279,6 +279,7 @@ function renderResults() {
           <select id="bandSel" style="width:auto"><option value="all">All chances</option><option value="safe">Safe</option><option value="likely">Likely</option><option value="reach">Reach</option><option value="unlikely">Unlikely</option></select>
         </div>
       </div>
+      <details class="calc" style="margin-top:12px" id="howCalc"><summary>How we calculate each chance</summary><div class="calc-body" id="howBody"></div></details>
       <div class="table-scroll" style="margin-top:12px"><table class="prio-table" id="collegeTable"></table></div>
       <div style="margin-top:12px; display:flex; gap:10px; align-items:center"><button class="btn btn-ghost" id="more" type="button">Show more</button><span class="small muted" id="countNote"></span></div>
     </div>
@@ -291,8 +292,39 @@ function renderResults() {
   $("#bandSel").addEventListener("change", (e) => { state.filter.band = e.target.value; state.shown = PAGE; renderTable(); });
   $$("#bandTiles .band-tile").forEach((b) => b.addEventListener("click", () => { $("#bandSel").value = b.dataset.band; state.filter.band = b.dataset.band; state.shown = PAGE; renderTable(); $("#collegeTable").scrollIntoView({ behavior: "smooth", block: "start" }); }));
   $("#more").addEventListener("click", () => { state.shown += PAGE; renderTable(); });
+  renderHow();
   renderTable();
   $("#results").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function myRank(x) {
+  const p = state.profile;
+  if (state.exam === "neet") return p.air;
+  if (x.type === "IIT") return { mid: x.seat === "OPEN" ? p.advanced?.crl : p.advanced?.cat };
+  if (x.seat === "OPEN") return p.crl;
+  if (x.seat === state.prefs.category) return p.categoryRank;
+  return { mid: Number(state.prefs.pwdRank) || null };
+}
+
+function explainRow(x) {
+  const r = myRank(x)?.mid;
+  if (!r) return "";
+  const gap = Math.round((r / x.close - 1) * 100);
+  const move = x.closePrev ? Math.round(Math.abs(x.close / x.closePrev - 1) * 100) : null;
+  return `Your rank ≈ ${fmt(r)} vs closing rank ${fmt(x.close)} (${gap > 0 ? `${gap}% worse` : `${Math.abs(gap)}% better`})${move != null ? `; this cutoff moved ${move}% from last year` : ""} → chance ≈ ${Math.round(x.p * 100)}%`;
+}
+
+function renderHow() {
+  const jee = state.exam === "jee";
+  const ex = state.list.find((x) => x.band === "likely") || state.list.find((x) => x.band === "reach") || state.list[0];
+  $("#howBody").innerHTML = `
+    <p class="small" style="margin-top:0">Each chance compares <b>your rank</b> with the <b>closing rank</b> — the last rank that got that seat ${jee ? "in JoSAA" : "in MCC"}. The closer you are (or the better), the higher the chance.</p>
+    <div class="calc-row"><span>1. Gap = your rank ÷ closing rank</span><b>under 1 = you're ahead</b></div>
+    <div class="calc-row"><span>2. Uncertainty = how much this cutoff moved year to year${jee ? "" : " (Round-1 data: set at 15%)"}, plus the spread of your own rank estimate</span><b>6–35%</b></div>
+    <div class="calc-row"><span>3. Chance = probability the cutoff ends up at or beyond your rank (normal curve on the log of the gap)</span><b>0–100%</b></div>
+    <div class="calc-row total"><span>Bands</span><b>Safe 85%+ · Likely 55–85% · Reach 20–55% · Unlikely under 20%</b></div>
+    ${ex ? `<p class="small" style="margin:10px 0 0"><b>Example from your list:</b> ${esc(ex.inst)} — ${esc(ex.program || ex.course)}. ${esc(explainRow(ex))}.</p>` : ""}
+    <p class="tiny muted" style="margin:8px 0 0">Hover over (or long-press) any chance in the table to see its own calculation. Exactly at the closing rank = about 50%.</p>`;
 }
 
 function bandHint(b) {
@@ -318,7 +350,7 @@ function renderTable() {
     <thead><tr><th>Chance</th><th>${jee ? "Institute" : "College"}</th><th>${jee ? "Branch" : "Course"}</th><th>Quota / seat</th><th>Closing rank</th>${jee ? "<th>Prev. year</th>" : "<th>Seats (R1)</th>"}</tr></thead>
     <tbody>${rows
       .map((x) => `<tr>
-        <td><span class="pill ${bandPill(x.band)}">${E.BAND_LABEL[x.band]}</span><div class="chance-bar"><i style="width:${Math.round(x.p * 100)}%"></i></div></td>
+        <td title="${esc(explainRow(x))}"><span class="pill ${bandPill(x.band)}">${E.BAND_LABEL[x.band]}</span><div class="tiny" style="margin-top:4px"><b>≈${Math.round(x.p * 100)}%</b></div><div class="chance-bar"><i style="width:${Math.round(x.p * 100)}%"></i></div></td>
         <td><b>${esc(x.inst)}</b><div class="tiny muted">${esc(x.type || "")}${x.type ? " · " : ""}${esc(x.state || "")}</div></td>
         <td>${esc(x.program || x.course)}${x.degree && x.degree !== "BTECH" ? ` <span class="tiny muted">${esc(x.degree)}</span>` : ""}</td>
         <td class="small">${esc(QUOTA_LABEL[x.quota] || x.quota)} · ${esc(x.seat)}${x.gender === "F" ? " · female-only" : ""}</td>

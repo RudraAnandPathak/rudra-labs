@@ -321,3 +321,13 @@ textarea { line-height: 1.6; resize: vertical; font: 400 1rem/1.6 var(--body); }
 .essay-view mark { background: color-mix(in srgb, var(--saffron) 28%, transparent); color: inherit; border-radius: 3px; padding: 0 2px; }
 .essay-view sup { font-size: 0.65rem; color: var(--saffron); font-weight: 700; margin-left: 1px; }
 .flag-list { padding-left: 22px; display: grid; gap: 12px; margin: 0; }
+
+.notice.good { background: var(--green-soft); }
+#usTiles { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 760px) { #usTiles { grid-template-columns: 1fr 1fr !important; } }
+
+.calc summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; color: var(--accent); }
+.calc-body { margin-top: 8px; padding: 12px 14px; border-radius: 12px; background: var(--paper-2); }
+.calc-row { display: flex; justify-content: space-between; gap: 12px; font-size: 0.88rem; padding: 4px 0; border-bottom: 1px dashed var(--line-2); }
+.calc-row b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.calc-row.total { border-bottom: 0; font-weight: 600; }

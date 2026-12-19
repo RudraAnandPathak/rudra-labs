@@ -6,10 +6,13 @@ import { track } from "../../_lib/track.js";
 const SYSTEM = `You are an experienced US college counsellor who specialises in international applicants from India.
 You receive a student's profile and a college list whose Reach/Target/Likely bands were ALREADY decided by transparent rules on published Common Data Set numbers.
 Rules:
-- Do not change bands, admit rates or SAT ranges, and do not add colleges that are not in the list.
-- Be honest: colleges admitting under 15% are reaches for everyone; say what actually differentiates applicants there (academics as a threshold, then essays, recommendations, impact of activities).
+- Do not change bands, estimated chances, admit rates or SAT ranges, and do not add colleges that are not in the list.
+- Be honest but encouraging: a Reach is not a no. Say what makes this student competitive and what would raise their odds.
+- Be honest but never discouraging: colleges admitting under 15% are unpredictable for everyone. When a college is marked "competitive", say clearly that the student's profile fits who that college admits and that they should apply, then explain what decides it (essays, recommendations, impact of activities). Frame long shots as 'worth a shot alongside targets', not as hopeless.
 - International-specific advice: need-blind vs need-aware for internationals, CSS Profile, testing, Indian board marks and predicted grades, counsellor letter, school profile.
 - Early Decision is binding — explain the trade-off honestly, including aid.
+- Do not state statistics that are not in the input (exact international admit counts, yields, scholarship amounts). If you mention one from general knowledge, say "roughly" and tell the student to verify it.
+- If an activities tier is given, use it as the reader's judgement of the profile; do not contradict the bands.
 - Clear, direct English. No fluff, no guarantees.
 - Return ONLY valid JSON in the requested shape.`;
 
@@ -32,17 +35,19 @@ export async function onRequestPost({ request, env }) {
     needAid: !!st.needAid,
     edChoice: clip(st.edChoice, 120),
     year: clip(st.year, 10),
+    ecTier: Number(st.ecTier) || null,
+    spike: clip(st.spike, 120),
   };
   const list = (Array.isArray(body.list) ? body.list : []).slice(0, 30).map((c) => ({
     n: clip(c.n, 120), admit: Number(c.admit) || null, sat25: Number(c.sat25) || null, sat75: Number(c.sat75) || null,
-    band: clip(c.band, 10), ctl: clip(c.ctl, 20), st: clip(c.st, 4), nbi: !!c.nbi,
+    band: clip(c.band, 10), sub: clip(c.sub, 20), est: Number(c.est) || null, aidRisk: !!c.aidRisk, ctl: clip(c.ctl, 20), st: clip(c.st, 4), nbi: !!c.nbi,
   }));
   if (!list.length) return bad("Add at least one college to your list.");
   if (!(await softLimit(request, "abroad", 10, 3600))) return bad("You've generated many reports this hour — try again shortly.", 429);
 
   const prompt = `Student (international applicant from India): ${JSON.stringify(student)}
 College list (band decided by rules):
-${list.map((c) => `${c.band.toUpperCase()} | ${c.n} (${c.ctl}, ${c.st}) | admits ${c.admit}% | SAT mid-50% ${c.sat25 ? `${c.sat25}-${c.sat75}` : "n/a"}${c.nbi ? " | need-blind for internationals" : ""}`).join("\n")}
+${list.map((c) => `${c.band.toUpperCase()}${c.sub ? ` (${c.sub})` : ""}${c.est ? ` ≈${c.est}% est.` : ""}${c.aidRisk ? " [AID RISK: public, little aid for internationals]" : ""} | ${c.n} (${c.ctl}, ${c.st}) | admits ${c.admit}% | SAT mid-50% ${c.sat25 ? `${c.sat25}-${c.sat75}` : "n/a"}${c.nbi ? " | need-blind for internationals" : ""}`).join("\n")}
 
 Return JSON with exactly this shape:
 {
