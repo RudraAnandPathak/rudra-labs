@@ -2,6 +2,7 @@
  *  CelesTrak orbital elements for the ISS and Earth-observing satellites. Pure functions with an injectable fetcher. */
 import { fetchUpstream, UpstreamError, type FetchLike } from "./http";
 import { ValidationError } from "../src/lib/shared/validation";
+import { SNAPSHOT, SNAPSHOT_SAVED } from "./satellitesSnapshot";
 
 // ------------------------------------------------------------------ helpers
 const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", rsquo: "’", lsquo: "‘", rdquo: "”", ldquo: "“", ndash: "–", mdash: "—", hellip: "…", deg: "°" };
@@ -174,46 +175,48 @@ export function pickOmm(o: Record<string, unknown>): Record<string, unknown> | n
   return out;
 }
 
-const CELESTRAK_GROUPS = ["stations", "weather", "resource"] as const;
+const CELESTRAK_GROUPS = ["stations", "resource", "weather"] as const;
 
-async function celestrakJson(url: string, fetcher?: FetchLike): Promise<Record<string, unknown>[]> {
-  const r = await fetchUpstream(url, { fetcher, name: "CelesTrak", retries: 0, timeoutMs: 15000,
+async function celestrakJson(url: string, fetcher?: FetchLike, timeoutMs = 6000): Promise<Record<string, unknown>[]> {
+  const r = await fetchUpstream(url, { fetcher, name: "CelesTrak", retries: 0, timeoutMs,
     init: { headers: { accept: "application/json", "user-agent": "TerraPulse/1.3 (Rudra Labs; Cloudflare Pages)" } } });
   const text = await r.text();
   if (!text.trim().startsWith("[")) throw new UpstreamError("CelesTrak has no data for this request.", "CelesTrak");
   return JSON.parse(text) as Record<string, unknown>[];
 }
 
-/** One request per CelesTrak group (like OrbitWatch), made one after another; CelesTrak blocks bursts of small requests.
- *  Any listed satellite missing from the groups gets a single CATNR request. */
-export async function satellites(fetcher?: FetchLike) {
-  const wanted = new Map(SATELLITES.map(s => [s.catnr, s]));
+const SOURCE = "CelesTrak general perturbations (GP) orbital elements, from US Space Force tracking data";
+const NOTE = "Positions are calculated in your browser with the SGP4 model from the orbital elements; they are accurate to a few kilometres, enough for a world map.";
+
+/** Three CelesTrak group requests at once, each with a short time limit, so the page never waits long.
+ *  If CelesTrak is slow or blocks the request, saved real elements are used instead and the page says so. */
+export async function satellites(fetcher?: FetchLike, timeoutMs = 6000) {
+  const wanted = new Set(SATELLITES.map(s => s.catnr));
   const found = new Map<number, Record<string, unknown>>();
+  const results = await Promise.allSettled(CELESTRAK_GROUPS.map(g =>
+    celestrakJson(`https://celestrak.org/NORAD/elements/gp.php?GROUP=${g}&FORMAT=JSON`, fetcher, timeoutMs)));
   const errors: string[] = [];
-  for (const g of CELESTRAK_GROUPS) {
-    if (found.size === wanted.size) break;
-    try {
-      for (const o of await celestrakJson(`https://celestrak.org/NORAD/elements/gp.php?GROUP=${g}&FORMAT=JSON`, fetcher)) {
-        const id = Number(o.NORAD_CAT_ID);
-        if (wanted.has(id) && !found.has(id)) { const omm = pickOmm(o); if (omm) found.set(id, omm); }
-      }
-    } catch (e) { errors.push(`${g}: ${(e as Error).message}`); }
-  }
-  for (const s of SATELLITES) {
-    if (found.has(s.catnr)) continue;
-    try {
-      const omm = pickOmm((await celestrakJson(`https://celestrak.org/NORAD/elements/gp.php?CATNR=${s.catnr}&FORMAT=JSON`, fetcher))[0]);
-      if (omm) found.set(s.catnr, omm);
-    } catch (e) { errors.push(`${s.name}: ${(e as Error).message}`); }
+  results.forEach((r, i) => {
+    if (r.status === "rejected") { errors.push(`${CELESTRAK_GROUPS[i]}: ${(r.reason as Error).message}`); return; }
+    for (const o of r.value) {
+      const id = Number(o.NORAD_CAT_ID);
+      if (wanted.has(id) && !found.has(id)) { const omm = pickOmm(o); if (omm) found.set(id, omm); }
+    }
+  });
+  const live = found.size > 0;
+  if (errors.length) console.warn("celestrak", errors.join(" | "));
+  // Fill gaps (or everything, if CelesTrak failed) from the saved snapshot.
+  let fromSnapshot = 0;
+  for (const o of SNAPSHOT) {
+    const id = Number(o.NORAD_CAT_ID);
+    if (wanted.has(id) && !found.has(id)) { const omm = pickOmm(o); if (omm) { found.set(id, omm); fromSnapshot++; } }
   }
   const sats = SATELLITES.filter(s => found.has(s.catnr)).map(s => ({ ...s, omm: found.get(s.catnr)! }));
-  if (!sats.length) {
-    console.warn("celestrak failures", errors.join(" | "));
-    throw new UpstreamError(`CelesTrak could not be reached (${errors[0] ?? "no data"}).`, "CelesTrak");
-  }
+  if (!sats.length) throw new UpstreamError(`CelesTrak could not be reached (${errors[0] ?? "no data"}).`, "CelesTrak");
   return {
-    satellites: sats, missing: SATELLITES.filter(s => !found.has(s.catnr)).map(s => s.name), kind: "observed",
-    source: "CelesTrak general perturbations (GP) orbital elements, from US Space Force tracking data", source_url: "https://celestrak.org/",
-    note: "Positions are calculated in your browser with the SGP4 model from the latest orbital elements; they are accurate to a few kilometres, enough for a world map.",
+    satellites: sats, missing: SATELLITES.filter(s => !found.has(s.catnr)).map(s => s.name),
+    kind: live ? "observed" : "snapshot", live, from_snapshot: fromSnapshot,
+    source: live ? SOURCE : `${SOURCE} – saved copy from ${SNAPSHOT_SAVED}`, source_url: "https://celestrak.org/",
+    note: live ? NOTE : `CelesTrak did not answer in time, so the map uses orbital elements saved on ${SNAPSHOT_SAVED}. ${NOTE}`,
   };
 }

@@ -6,7 +6,7 @@ export interface Asteroid { id: string; name: string; when: string; epoch: numbe
 export interface AsteroidWeek { period: { start: string; end: string }; count: number; hazardous: number; closest: string; biggest: string; asteroids: Asteroid[]; lunar_distance_km: number; source: string; source_url: string; note: string }
 export interface SpaceWeather { kp: { time: string; kp: number }[]; latest: { time: string; kp: number }; latest_g: number; max24: number; max24_g: number; forecast: { date: string; g: number }[]; source: string; source_url: string; note: string }
 export interface SatEntry { catnr: number; name: string; role: string; link: string | null; group: "station" | "earth"; omm: Record<string, unknown> }
-export interface SatResponse { satellites: SatEntry[]; missing: string[]; source: string; source_url: string; note: string }
+export interface SatResponse { satellites: SatEntry[]; missing: string[]; source: string; source_url: string; note: string; live?: boolean; kind?: "observed" | "snapshot" }
 
 export const fmtInt = (n: number) => Math.round(n).toLocaleString("en-US");
 export const fmt1 = (n: number) => (n >= 10 ? Math.round(n).toString() : n.toFixed(1));

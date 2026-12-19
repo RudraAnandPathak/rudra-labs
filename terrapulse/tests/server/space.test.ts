@@ -79,24 +79,37 @@ describe("satellites", () => {
     expect(pickOmm(omm(1)[0])).not.toHaveProperty("EXTRA");
     expect(pickOmm({} as Record<string, unknown>)).toBeNull();
   });
-  it("uses group requests one at a time, fills gaps with single requests and lists the missing ones", async () => {
+  it("asks three CelesTrak groups at once and fills gaps from the saved snapshot", async () => {
     const calls: string[] = [];
     const f: FetchLike = async url => {
       const q = new URL(String(url)).searchParams;
       calls.push(q.get("GROUP") ?? `CATNR=${q.get("CATNR")}`);
       if (q.get("GROUP") === "stations") return jsonRes(omm(25544));
       if (q.get("GROUP") === "weather") return jsonRes([...omm(43013), ...omm(37849), ...omm(99999)]);
-      if (q.get("GROUP") === "resource") return new Response("busy", { status: 403 });
-      const n = Number(q.get("CATNR"));
-      return n === 25994 ? new Response("No GP data found", { status: 200 }) : jsonRes(omm(n));
+      return new Response("busy", { status: 403 });
     };
     const r = await satellites(f);
-    expect(calls.slice(0, 3)).toEqual(["stations", "weather", "resource"]);
-    expect(r.satellites).toHaveLength(SATELLITES.length - 1);
-    expect(r.missing).toEqual(["Terra"]);
+    expect(calls.sort()).toEqual(["resource", "stations", "weather"]);
+    expect(r.live).toBe(true);
+    expect(r.kind).toBe("observed");
+    expect(r.satellites).toHaveLength(SATELLITES.length);
+    expect(r.from_snapshot).toBe(SATELLITES.length - 3);
+    expect(r.satellites.find(s => s.catnr === 25544)!.omm.OBJECT_NAME).toBe("SAT 25544");
     expect(r.satellites.map(s => s.catnr)).not.toContain(99999);
   });
-  it("explains the failure when nothing can be fetched", async () => {
-    await expect(satellites(async () => new Response("no", { status: 403 }))).rejects.toThrow(/HTTP 403/);
+  it("uses the saved snapshot and says so when CelesTrak blocks every request", async () => {
+    const r = await satellites(async () => new Response("no", { status: 403 }));
+    expect(r.live).toBe(false);
+    expect(r.kind).toBe("snapshot");
+    expect(r.satellites).toHaveLength(SATELLITES.length);
+    expect(r.missing).toEqual([]);
+    expect(r.note).toMatch(/saved on 2026-12-19/);
+  });
+  it("does not wait long for a CelesTrak request that hangs", async () => {
+    const hang: FetchLike = (_u, init) => new Promise((_, rej) => (init?.signal as AbortSignal)?.addEventListener("abort", () => rej(new DOMException("aborted", "AbortError"))));
+    const t = Date.now();
+    const r = await satellites(hang, 200);
+    expect(Date.now() - t).toBeLessThan(2000);
+    expect(r.kind).toBe("snapshot");
   });
 });

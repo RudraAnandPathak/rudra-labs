@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.2 – 2026-12-19
+- Satellite map: the three CelesTrak requests now run at the same time with a 6-second limit each, so the page answers in seconds instead of timing out.
+- If CelesTrak is slow or blocks Cloudflare, the map uses real orbital elements saved on 19 Dec 2026 and says so under the map. These replies are not cached, so the next visit tries CelesTrak again.
+
 ## 1.3.0 – 19 Dec 2026: Student Mode and Space Observatory
 
 **Added: Student Mode** (header switch, remembered in the browser; `?student=1&lang=hi` turns it on from a link)
