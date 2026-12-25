@@ -222,6 +222,62 @@
     renderThings();
   }
 
+  /* ---------------- CHROMATIC AUDITING ---------------- */
+  // Returns the colour's family from its hex code. All rulings are final and baseless.
+  function colourFamily(hex) {
+    const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255);
+    const max = Math.max(r, g, b), min = Math.min(r, g, b), d = max - min;
+    const light = (max + min) / 2;
+    if (light < 0.08) return "black";
+    if (light > 0.95) return "white";
+    if (d < 0.08) return "grey";
+    let h = max === r ? ((g - b) / d) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
+    h = (h * 60 + 360) % 360;
+    if (h < 15 || h >= 345) return light > 0.7 ? "pink" : "red";
+    if (h < 45) return light < 0.4 ? "brown" : "orange";
+    if (h < 70) return "yellow";
+    if (h < 165) return "green";
+    if (h < 190) return "teal";
+    if (h < 255) return "blue";
+    if (h < 310) return "purple";
+    return "pink";
+  }
+
+  const AUDITS = {
+    blue: ["Permanently a Thing. No further appeals.", "Audit cancelled. We have been asked to give Blue some space."],
+    green: ["A Thing, with an alibi.", "On the night in question, Green was with the grass."],
+    teal: ["Two Things in a trench coat.", "Claims to be both Blue and Green. HR has been informed, so Nothing will be done."],
+    red: ["A Thing, and quite loud about it.", "Already employed by the Institute as a button."],
+    orange: ["A Thing. Also a fruit.", "Conflict of interest noted and eaten."],
+    yellow: ["Definitely a Thing.", "Refused to answer questions, but did so cheerfully."],
+    purple: ["A Thing with a complicated family.", "Parents are Red and Blue. Blue declined to comment."],
+    pink: ["A Thing. Used to be Red.", "Has calmed down considerably since."],
+    brown: ["A Thing. Possibly just Orange with the lights off.", "The lights were turned on. It left."],
+    black: ["Nothing, and therefore a Thing.", "See the Corollary. The auditor could not find the sample."],
+    white: ["A blank page, which is our official research output.", "Accepted for publication immediately."],
+    grey: ["An Alleged Vibe.", "The committee could not decide. Neither could Grey."],
+  };
+
+  $("#audit-colour").addEventListener("input", (e) => ($("#audit-hex").textContent = e.target.value.toUpperCase()));
+  $("#audit-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const hex = $("#audit-colour").value.toLowerCase();
+    const family = colourFamily(hex);
+    const [ruling, finding] = AUDITS[family];
+    const swatch = el("div", { className: "swatch" });
+    swatch.style.background = hex;
+    $("#audit-result").replaceChildren(
+      swatch,
+      el("p", { className: "audit-ruling", textContent: ruling }),
+      el("p", { className: "note", textContent: `${hex.toUpperCase()}, filed under ${family}.` }),
+      el("ul", { className: "findings" },
+        el("li", { textContent: finding }),
+        el("li", { textContent: "Foot-drop test: failed. The test has since been abolished." }),
+        el("li", { textContent: hex === "#0000ff" ? "This is Exhibit A. Please put it back." : "Cost of audit: ₹0, paid promptly." })
+      )
+    );
+  });
+
   /* ---------------- CERTIFICATE ---------------- */
   const canvas = $("#cert-canvas");
   const ctx = canvas.getContext("2d");
@@ -239,6 +295,8 @@
     const W = canvas.width, H = canvas.height;
     const name = ($("#cert-name").value || "An Esteemed Thingologist").trim().slice(0, 40);
     const thing = ($("#cert-thing").value || "Nothing in particular").trim().slice(0, 60);
+    // The Mastermind is verified by Claude. Everyone else is verified by Nothing.
+    const verifier = /^rudra anand pathak$/i.test(name) ? "Claude" : "Nothing";
     const date = new Date().toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
 
     ctx.fillStyle = "#fdf6e3"; ctx.fillRect(0, 0, W, H);
@@ -302,7 +360,7 @@
     ctx.font = `700 14px ${SERIF}`; ctx.fillText("IITR · ₹0", sx, sy + 38);
 
     ctx.fillStyle = "#5c5a55"; ctx.font = `400 22px ${SERIF}`;
-    ctx.fillText(`Issued on ${date} · Budget ₹0 · Verified by Nothing`, W / 2, 1010);
+    ctx.fillText(`Issued on ${date} · Budget ₹0 · Verified by ${verifier}`, W / 2, 1010);
 
     $("#cert-download").disabled = false;
   }
@@ -341,6 +399,7 @@
     "Success. The universe remains unchanged.",
     "Nothing was done at a cost of ₹0.",
     "You did Nothing. The Deputy is jealous.",
+    "Nothing happened. The Fourth Law holds.",
   ];
   let globalCount = null, pending = 0, busy = false;
 

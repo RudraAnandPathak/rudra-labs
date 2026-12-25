@@ -9,6 +9,8 @@ Budget: ₹0. Official research output: Nothing.
 - **AI Thing Analyzer:** Google Gemini writes a mock-serious research abstract. Falls back to an offline abstract
   if the key is missing, the model is unavailable, or a visitor makes more than 8 requests a minute.
 - **Repository of Documented Things:** public list of submitted things (newest 100), stored in Cloudflare KV.
+- **The Blue Affair:** case file of the forged memo of 25 Dec 2026, on a genuine `#0000FF` background.
+- **Office of Chromatic Auditing:** pick any colour, get a ruling. Runs in the browser, no API or storage used.
 - **Certificate of Thing Recognition:** drawn in the browser, downloadable as PNG.
 - **Admissions:** one-question entrance exam ("Is a thing a thing?"). Everyone is admitted.
 - **The Button:** Do Absolutely Nothing, with a global counter.
